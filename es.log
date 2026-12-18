@@ -1,0 +1,244 @@
+D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\module.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+2026-12-05 03:56:11,871 2496 INFO ? odoo: Odoo version 17.0 
+2026-12-05 03:56:11,872 2496 INFO ? odoo: Using configuration file at D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo.conf 
+2026-12-05 03:56:11,872 2496 INFO ? odoo: addons paths: ['D:\\ODOO\\Util para poner odoo17 funcional\\odoo17_clean\\odoo\\addons', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\.odoo_data\\addons\\17.0', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\addons', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\extra_addons', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\addons_utils_17', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\odoo\\addons'] 
+2026-12-05 03:56:11,873 2496 INFO ? odoo: database: odoo@localhost:5432 
+2026-12-05 03:56:12,106 2496 INFO ? odoo.addons.base.models.ir_actions_report: You need Wkhtmltopdf to print a pdf version of the reports. 
+2026-12-05 03:56:12,451 2496 INFO test17 odoo.modules.loading: loading 1 modules... 
+2026-12-05 03:56:12,456 2496 INFO test17 odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2026-12-05 03:56:12,502 2496 INFO test17 odoo.addons.base.models.ir_module: module base: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\odoo\addons\base\i18n\es.po for language es_ES 
+2026-12-05 03:56:12,503 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\odoo\addons\base\i18n\es.po for language es_ES 
+2026-12-05 03:56:12,841 2496 INFO test17 odoo.addons.base.models.ir_module: module web: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\web\i18n\es.po for language es_ES 
+2026-12-05 03:56:12,842 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\web\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,112 2496 INFO test17 odoo.addons.base.models.ir_module: module base_setup: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\base_setup\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,114 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\base_setup\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,125 2496 INFO test17 odoo.addons.base.models.ir_module: module onboarding: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\onboarding\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,127 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\onboarding\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,138 2496 INFO test17 odoo.addons.base.models.ir_module: module bus: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\bus\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,139 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\bus\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,146 2496 INFO test17 odoo.addons.base.models.ir_module: module web_tour: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\web_tour\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,147 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\web_tour\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,153 2496 INFO test17 odoo.addons.base.models.ir_module: module mail: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,156 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,258 2496 INFO test17 odoo.addons.base.models.ir_module: module uom: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\uom\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,259 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\uom\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,269 2496 INFO test17 odoo.addons.base.models.ir_module: module product: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\product\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,274 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\product\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,308 2496 INFO test17 odoo.addons.base.models.ir_module: module analytic: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\analytic\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,310 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\analytic\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,321 2496 INFO test17 odoo.addons.base.models.ir_module: module web_editor: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\web_editor\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,326 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\web_editor\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,354 2496 INFO test17 odoo.addons.base.models.ir_module: module http_routing: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\http_routing\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,356 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\http_routing\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,361 2496 INFO test17 odoo.addons.base.models.ir_module: module auth_signup: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\auth_signup\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,362 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\auth_signup\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,375 2496 INFO test17 odoo.addons.base.models.ir_module: module portal: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\portal\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,376 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\portal\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,391 2496 INFO test17 odoo.addons.base.models.ir_module: module resource: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\resource\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,393 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\resource\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,405 2496 INFO test17 odoo.addons.base.models.ir_module: module digest: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\digest\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,407 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\digest\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,416 2496 INFO test17 odoo.addons.base.models.ir_module: module account: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\account\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,418 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\account\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,622 2496 INFO test17 odoo.addons.base.models.ir_module: module rating: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\rating\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,624 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\rating\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,635 2496 INFO test17 odoo.addons.base.models.ir_module: module project: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\project\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,643 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\project\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,705 2496 INFO test17 odoo.addons.base.models.ir_module: module date_range: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\date_range\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,706 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\date_range\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,714 2496 INFO test17 odoo.addons.base.models.ir_module: module date_range: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\date_range\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:13,714 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\date_range\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:13,721 2496 INFO test17 odoo.addons.base.models.ir_module: module report_xlsx: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\report_xlsx\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,721 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\report_xlsx\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,727 2496 INFO test17 odoo.addons.base.models.ir_module: module account_financial_report: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\account_financial_report\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,727 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\account_financial_report\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,750 2496 INFO test17 odoo.addons.base.models.ir_module: module document_knowledge: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_knowledge\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,751 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_knowledge\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,755 2496 INFO test17 odoo.addons.base.models.ir_module: module document_knowledge: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_knowledge\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:13,756 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_knowledge\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:13,761 2496 INFO test17 odoo.addons.base.models.ir_module: module mgmtsystem: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,761 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,771 2496 INFO test17 odoo.addons.base.models.ir_module: module mgmtsystem: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:13,771 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:13,779 2496 INFO test17 odoo.addons.base.models.ir_module: module spreadsheet: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\spreadsheet\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,780 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\spreadsheet\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,862 2496 INFO test17 odoo.addons.base.models.ir_module: module spreadsheet_dashboard: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\spreadsheet_dashboard\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,863 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\spreadsheet_dashboard\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,870 2496 INFO test17 odoo.addons.base.models.ir_module: module board: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\board\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,870 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\board\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,877 2496 INFO test17 odoo.addons.base.models.ir_module: module mis_builder: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mis_builder\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,878 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mis_builder\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,895 2496 INFO test17 odoo.addons.base.models.ir_module: module gamification: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\gamification\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,900 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\gamification\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,930 2496 INFO test17 odoo.addons.base.models.ir_module: module survey: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\survey\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,937 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\survey\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,986 2496 INFO test17 odoo.addons.base.models.ir_module: module project_todo: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\project_todo\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,987 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\project_todo\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,998 2496 INFO test17 odoo.addons.base.models.ir_module: module web_responsive: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\web_responsive\i18n\es.po for language es_ES 
+2026-12-05 03:56:13,998 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\web_responsive\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,004 2496 INFO test17 odoo.addons.base.models.ir_module: module account_check_printing: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\account_check_printing\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,004 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\account_check_printing\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,015 2496 INFO test17 odoo.addons.base.models.ir_module: module account_edi_ubl_cii: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\account_edi_ubl_cii\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,016 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\account_edi_ubl_cii\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,031 2496 INFO test17 odoo.addons.base.models.ir_module: module payment: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\payment\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,033 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\payment\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,057 2496 INFO test17 odoo.addons.base.models.ir_module: module account_payment: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\account_payment\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,059 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\account_payment\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,071 2496 INFO test17 odoo.addons.base.models.ir_module: module account_payment_term: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\account_payment_term\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,072 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\account_payment_term\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,078 2496 INFO test17 odoo.addons.base.models.ir_module: module auth_totp: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\auth_totp\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,080 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\auth_totp\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,089 2496 INFO test17 odoo.addons.base.models.ir_module: module auth_totp_mail: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\auth_totp_mail\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,091 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\auth_totp_mail\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,097 2496 INFO test17 odoo.addons.base.models.ir_module: module auth_totp_portal: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\auth_totp_portal\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,098 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\auth_totp_portal\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,105 2496 INFO test17 odoo.addons.base.models.ir_module: module base_import: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\base_import\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,108 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\base_import\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,122 2496 INFO test17 odoo.addons.base.models.ir_module: module base_import_module: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\base_import_module\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,124 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\base_import_module\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,132 2496 INFO test17 odoo.addons.base.models.ir_module: module base_install_request: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\base_install_request\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,134 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\base_install_request\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,143 2496 INFO test17 odoo.addons.base.models.ir_module: module bi_view_editor: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\bi_view_editor\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,144 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\bi_view_editor\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,152 2496 INFO test17 odoo.addons.base.models.ir_module: module bi_view_editor: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\bi_view_editor\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:14,153 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\bi_view_editor\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:14,159 2496 INFO test17 odoo.addons.base.models.ir_module: module document_page: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_page\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,160 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_page\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,168 2496 INFO test17 odoo.addons.base.models.ir_module: module document_page: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_page\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:14,169 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_page\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:14,177 2496 INFO test17 odoo.addons.base.models.ir_module: module document_page_approval: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_page_approval\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,178 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_page_approval\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,185 2496 INFO test17 odoo.addons.base.models.ir_module: module document_page_approval: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_page_approval\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:14,186 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_page_approval\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:14,195 2496 INFO test17 odoo.addons.base.models.ir_module: module document_page_procedure: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_page_procedure\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,196 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_page_procedure\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,200 2496 INFO test17 odoo.addons.base.models.ir_module: module document_page_project: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_page_project\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,201 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_page_project\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,205 2496 INFO test17 odoo.addons.base.models.ir_module: module document_page_quality_manual: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_page_quality_manual\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,206 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_page_quality_manual\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,211 2496 INFO test17 odoo.addons.base.models.ir_module: module document_page_work_instruction: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_page_work_instruction\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,211 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_page_work_instruction\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,215 2496 INFO test17 odoo.addons.base.models.ir_module: module document_url: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_url\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,217 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_url\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,219 2496 INFO test17 odoo.addons.base.models.ir_module: module document_url: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_url\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:14,221 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\document_url\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:14,226 2496 INFO test17 odoo.addons.base.models.ir_module: module generic_m2o: no translation for language es_ES 
+2026-12-05 03:56:14,228 2496 INFO test17 odoo.addons.base.models.ir_module: module generic_rule: no translation for language es_ES 
+2026-12-05 03:56:14,230 2496 INFO test17 odoo.addons.base.models.ir_module: module generic_mixin: no translation for language es_ES 
+2026-12-05 03:56:14,232 2496 INFO test17 odoo.addons.base.models.ir_module: module generic_condition: no translation for language es_ES 
+2026-12-05 03:56:14,233 2496 INFO test17 odoo.addons.base.models.ir_module: module google_gmail: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\google_gmail\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,236 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\google_gmail\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,242 2496 INFO test17 odoo.addons.base.models.ir_module: module iap: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\iap\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,242 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\iap\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,249 2496 INFO test17 odoo.addons.base.models.ir_module: module iap_mail: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\iap_mail\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,249 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\iap_mail\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,254 2496 INFO test17 odoo.addons.base.models.ir_module: module mail_bot: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail_bot\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,256 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail_bot\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,262 2496 INFO test17 odoo.addons.base.models.ir_module: module mgmtsystem_action: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem_action\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,263 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem_action\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,271 2496 INFO test17 odoo.addons.base.models.ir_module: module mgmtsystem_action: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem_action\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:14,271 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem_action\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:14,279 2496 INFO test17 odoo.addons.base.models.ir_module: module mgmtsystem_manual: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem_manual\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,280 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem_manual\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,284 2496 INFO test17 odoo.addons.base.models.ir_module: module mgmtsystem_nonconformity: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem_nonconformity\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,286 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem_nonconformity\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,295 2496 INFO test17 odoo.addons.base.models.ir_module: module mgmtsystem_nonconformity: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem_nonconformity\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:14,296 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem_nonconformity\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:14,304 2496 INFO test17 odoo.addons.base.models.ir_module: module mgmtsystem_review: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem_review\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,304 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem_review\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,311 2496 INFO test17 odoo.addons.base.models.ir_module: module mgmtsystem_review: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem_review\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:14,312 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem_review\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:14,319 2496 INFO test17 odoo.addons.base.models.ir_module: module mgmtsystem_survey: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem_survey\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,319 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mgmtsystem_survey\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,323 2496 INFO test17 odoo.addons.base.models.ir_module: module mis_builder_budget: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mis_builder_budget\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,326 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\mis_builder_budget\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,334 2496 INFO test17 odoo.addons.base.models.ir_module: module partner_autocomplete: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\partner_autocomplete\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,335 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\partner_autocomplete\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,343 2496 INFO test17 odoo.addons.base.models.ir_module: module portal_rating: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\portal_rating\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,344 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\portal_rating\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,349 2496 INFO test17 odoo.addons.base.models.ir_module: module privacy_lookup: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\privacy_lookup\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,350 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\privacy_lookup\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,416 2496 INFO test17 odoo.addons.base.models.ir_module: module project_account: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\project_account\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,417 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\project_account\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,421 2496 INFO test17 odoo.addons.base.models.ir_module: module phone_validation: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\phone_validation\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,423 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\phone_validation\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,431 2496 INFO test17 odoo.addons.base.models.ir_module: module sms: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\sms\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,434 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\sms\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,449 2496 INFO test17 odoo.addons.base.models.ir_module: module project_sms: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\project_sms\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,449 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\project_sms\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,455 2496 INFO test17 odoo.addons.base.models.ir_module: module report_py3o: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\report_py3o\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,455 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\report_py3o\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,461 2496 INFO test17 odoo.addons.base.models.ir_module: module report_py3o: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\report_py3o\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:14,462 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\report_py3o\i18n\es_es.po for language es_ES 
+2026-12-05 03:56:14,467 2496 INFO test17 odoo.addons.base.models.ir_module: module snailmail: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\snailmail\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,469 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\snailmail\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,479 2496 INFO test17 odoo.addons.base.models.ir_module: module snailmail_account: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\snailmail_account\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,480 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\snailmail_account\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,485 2496 INFO test17 odoo.addons.base.models.ir_module: module spreadsheet_account: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\spreadsheet_account\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,486 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\spreadsheet_account\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,492 2496 INFO test17 odoo.addons.base.models.ir_module: module spreadsheet_dashboard_account: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\spreadsheet_dashboard_account\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,493 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\spreadsheet_dashboard_account\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,501 2496 INFO test17 odoo.addons.base.models.ir_module: module web_notify: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\web_notify\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,502 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\web_notify\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,506 2496 INFO test17 odoo.addons.base.models.ir_module: module web_unsplash: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\web_unsplash\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,507 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\web_unsplash\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,513 2496 INFO test17 odoo.addons.base.models.ir_module: module web_widget_x2many_2d_matrix: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\web_widget_x2many_2d_matrix\i18n\es.po for language es_ES 
+2026-12-05 03:56:14,513 2496 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\web_widget_x2many_2d_matrix\i18n\es.po for language es_ES 
+2026-12-05 03:56:16,441 2496 INFO test17 odoo.modules.loading: loading 80 modules... 
+2026-12-05 03:56:17,131 2496 WARNING test17 py.warnings: D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\part.py:2: DeprecationWarning: 'imghdr' is deprecated and slated for removal in Python 3.13
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo-bin", line 8, in <module>
+    odoo.cli.main()
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\cli\command.py", line 66, in main
+    o.run(args)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\cli\server.py", line 184, in run
+    main(args)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\cli\server.py", line 177, in main
+    rc = odoo.service.server.start(preload=preload, stop=stop)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\service\server.py", line 1429, in start
+    rc = server.run(preload, stop)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\service\server.py", line 596, in run
+    rc = preload_registries(preload)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\service\server.py", line 1329, in preload_registries
+    registry = Registry.new(dbname, update_module=update_module)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\tools\func.py", line 87, in locked
+    return func(inst, *args, **kwargs)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\registry.py", line 110, in new
+    odoo.modules.load_modules(registry, force_demo, status, update_module)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\loading.py", line 478, in load_modules
+    processed_modules += load_marked_modules(env, graph,
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\loading.py", line 366, in load_marked_modules
+    loaded, processed = load_module_graph(
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\loading.py", line 187, in load_module_graph
+    load_openerp_module(package.name)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\module.py", line 395, in load_openerp_module
+    __import__(qualname)
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\__init__.py", line 4, in <module>
+    from . import models
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\models\__init__.py", line 7, in <module>
+    from . import models
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\models\models.py", line 9, in <module>
+    from odoo.addons.mail.tools.alias_error import AliasError
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\tools\__init__.py", line 7, in <module>
+    from . import mail_validation
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\tools\mail_validation.py", line 12, in <module>
+    from flanker.addresslib import address
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\addresslib\address.py", line 56, in <module>
+    from flanker.mime.message.headers.encodedword import mime_to_unicode
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\__init__.py", line 62, in <module>
+    from flanker.mime.message.errors import DecodingError, EncodingError, MimeError
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\__init__.py", line 1, in <module>
+    from flanker.mime.message.scanner import ContentType
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\scanner.py", line 10, in <module>
+    from flanker.mime.message.part import MimePart, Stream
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\part.py", line 2, in <module>
+    import imghdr
+ 
+2026-12-05 03:56:18,429 2496 INFO test17 odoo.modules.loading: 80 modules loaded in 1.99s, 0 queries (+0 extra) 
+2026-12-05 03:56:18,560 2496 INFO test17 odoo.modules.loading: Modules loaded. 
+2026-12-05 03:56:18,570 2496 INFO test17 odoo.modules.registry: Registry loaded in 6.168s 
+2026-12-05 03:56:18,570 2496 INFO test17 odoo.service.server: Initiating shutdown 
+2026-12-05 03:56:18,570 2496 INFO test17 odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-05 03:56:18,571 2496 INFO test17 odoo.sql_db: ConnectionPool(used=0/count=0/max=64): Closed 1 connections  

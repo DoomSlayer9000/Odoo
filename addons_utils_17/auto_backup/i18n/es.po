@@ -1,0 +1,294 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. module: auto_backup
+#: model:ir.model.fields,field_description:auto_backup.field_db_backup__host
+msgid "Host"
+msgstr "Servidor"
+
+#. module: auto_backup
+#: model:ir.model.fields,field_description:auto_backup.field_db_backup__port
+msgid "Port"
+msgstr "Puerto"
+
+#. module: auto_backup
+#: model:ir.model.fields,field_description:auto_backup.field_db_backup__name
+msgid "Database"
+msgstr "Base de datos"
+
+#. module: auto_backup
+#: model:ir.model.fields,help:auto_backup.field_db_backup__name
+msgid "Database you want to schedule backups for"
+msgstr "Base de datos de la que se quieren programar copias de seguridad"
+
+#. module: auto_backup
+#: model:ir.model.fields,field_description:auto_backup.field_db_backup__folder
+msgid "Backup Directory"
+msgstr "Carpeta de copias de seguridad"
+
+#. module: auto_backup
+#: model:ir.model.fields,help:auto_backup.field_db_backup__folder
+msgid "Absolute path for storing the backups"
+msgstr "Ruta absoluta donde guardar las copias de seguridad"
+
+#. module: auto_backup
+#: model:ir.model.fields,field_description:auto_backup.field_db_backup__backup_type
+msgid "Backup Type"
+msgstr "Tipo de copia de seguridad"
+
+#. module: auto_backup
+#: model:ir.model.fields.selection,name:auto_backup.selection__db_backup__backup_type__zip
+msgid "Zip"
+msgstr "Zip"
+
+#. module: auto_backup
+#: model:ir.model.fields.selection,name:auto_backup.selection__db_backup__backup_type__dump
+msgid "Dump"
+msgstr "Volcado"
+
+#. module: auto_backup
+#: model:ir.model.fields,field_description:auto_backup.field_db_backup__autoremove
+msgid "Auto. Remove Backups"
+msgstr "Eliminar copias automáticamente"
+
+#. module: auto_backup
+#: model:ir.model.fields,help:auto_backup.field_db_backup__autoremove
+msgid "If you check this option you can choose to automaticly remove the backup after xx days"
+msgstr "Si marca esta opción, puede hacer que las copias se eliminen automáticamente después de xx días"
+
+#. module: auto_backup
+#: model:ir.model.fields,field_description:auto_backup.field_db_backup__days_to_keep
+msgid "Remove after x days"
+msgstr "Eliminar después de x días"
+
+#. module: auto_backup
+#: model:ir.model.fields,help:auto_backup.field_db_backup__days_to_keep
+msgid "Choose after how many days the backup should be deleted. For example:\nIf you fill in 5 the backups will be removed after 5 days."
+msgstr "Elija después de cuántos días se debe eliminar la copia. Por ejemplo:\nSi escribe 5, las copias se eliminarán a los 5 días."
+
+#. module: auto_backup
+#: model:ir.model.fields,field_description:auto_backup.field_db_backup__sftp_write
+msgid "Write to external server with sftp"
+msgstr "Escribir en un servidor externo por SFTP"
+
+#. module: auto_backup
+#: model:ir.model.fields,help:auto_backup.field_db_backup__sftp_write
+msgid "If you check this option you can specify the details needed to write to a remote server with SFTP."
+msgstr "Si marca esta opción, puede indicar los datos necesarios para escribir en un servidor remoto por SFTP."
+
+#. module: auto_backup
+#: model:ir.model.fields,field_description:auto_backup.field_db_backup__sftp_path
+msgid "Path external server"
+msgstr "Ruta en el servidor externo"
+
+#. module: auto_backup
+#: model:ir.model.fields,help:auto_backup.field_db_backup__sftp_path
+msgid "The location to the folder where the dumps should be written to. For example /odoo/backups/.\nFiles will then be written to /odoo/backups/ on your remote server."
+msgstr "Ubicación de la carpeta donde se escribirán los volcados. Por ejemplo /odoo/backups/.\nLos archivos se escribirán en /odoo/backups/ en su servidor remoto."
+
+#. module: auto_backup
+#: model:ir.model.fields,field_description:auto_backup.field_db_backup__sftp_host
+msgid "IP Address SFTP Server"
+msgstr "Dirección IP del servidor SFTP"
+
+#. module: auto_backup
+#: model:ir.model.fields,help:auto_backup.field_db_backup__sftp_host
+msgid "The IP address from your remote server. For example 192.168.0.1"
+msgstr "Dirección IP de su servidor remoto. Por ejemplo 192.168.0.1"
+
+#. module: auto_backup
+#: model:ir.model.fields,field_description:auto_backup.field_db_backup__sftp_port
+msgid "SFTP Port"
+msgstr "Puerto SFTP"
+
+#. module: auto_backup
+#: model:ir.model.fields,help:auto_backup.field_db_backup__sftp_port
+msgid "The port on the FTP server that accepts SSH/SFTP calls."
+msgstr "Puerto del servidor que acepta llamadas SSH/SFTP."
+
+#. module: auto_backup
+#: model:ir.model.fields,field_description:auto_backup.field_db_backup__sftp_user
+msgid "Username SFTP Server"
+msgstr "Usuario del servidor SFTP"
+
+#. module: auto_backup
+#: model:ir.model.fields,help:auto_backup.field_db_backup__sftp_user
+msgid "The username where the SFTP connection should be made with. This is the user on the external server."
+msgstr "Nombre de usuario para la conexión SFTP. Es el usuario del servidor externo."
+
+#. module: auto_backup
+#: model:ir.model.fields,field_description:auto_backup.field_db_backup__sftp_password
+msgid "Password User SFTP Server"
+msgstr "Contraseña del usuario del servidor SFTP"
+
+#. module: auto_backup
+#: model:ir.model.fields,help:auto_backup.field_db_backup__sftp_password
+msgid "The password from the user where the SFTP connection should be made with. This is the password from the user on the external server."
+msgstr "Contraseña del usuario para la conexión SFTP. Es la contraseña del usuario en el servidor externo."
+
+#. module: auto_backup
+#: model:ir.model.fields,field_description:auto_backup.field_db_backup__days_to_keep_sftp
+msgid "Remove SFTP after x days"
+msgstr "Eliminar del SFTP después de x días"
+
+#. module: auto_backup
+#: model:ir.model.fields,help:auto_backup.field_db_backup__days_to_keep_sftp
+msgid "Choose after how many days the backup should be deleted from the FTP server. For example:\nIf you fill in 5 the backups will be removed after 5 days from the FTP server."
+msgstr "Elija después de cuántos días se debe eliminar la copia del servidor FTP. Por ejemplo:\nSi escribe 5, las copias se eliminarán del servidor FTP a los 5 días."
+
+#. module: auto_backup
+#: model:ir.model.fields,field_description:auto_backup.field_db_backup__send_mail_sftp_fail
+msgid "Auto. E-mail on backup fail"
+msgstr "Correo automático si falla la copia"
+
+#. module: auto_backup
+#: model:ir.model.fields,help:auto_backup.field_db_backup__send_mail_sftp_fail
+msgid "If you check this option you can choose to automaticly get e-mailed when the backup to the external server failed."
+msgstr "Si marca esta opción, puede recibir un correo automático cuando falle la copia en el servidor externo."
+
+#. module: auto_backup
+#: model:ir.model.fields,field_description:auto_backup.field_db_backup__email_to_notify
+msgid "E-mail to notify"
+msgstr "Correo para notificaciones"
+
+#. module: auto_backup
+#: model:ir.model.fields,help:auto_backup.field_db_backup__email_to_notify
+msgid "Fill in the e-mail where you want to be notified that the backup failed on the FTP."
+msgstr "Correo en el que quiere recibir el aviso de que la copia en el FTP ha fallado."
+
+#. module: auto_backup
+#. odoo-python
+#: code:addons/auto_backup/models/db_backup.py:0
+#, python-format
+msgid "Connection Test Succeeded!\nEverything seems properly set up for FTP back-ups!"
+msgstr "¡La prueba de conexión tuvo éxito!\n¡Todo parece estar bien configurado para las copias por FTP!"
+
+#. module: auto_backup
+#. odoo-python
+#: code:addons/auto_backup/models/db_backup.py:0
+#, python-format
+msgid "Connection Test Failed!"
+msgstr "¡La prueba de conexión falló!"
+
+#. module: auto_backup
+#. odoo-python
+#: code:addons/auto_backup/models/db_backup.py:0
+#, python-format
+msgid "Here is what we got instead:\n"
+msgstr "Esto es lo que se obtuvo:\n"
+
+#. module: auto_backup
+#: model_terms:ir.ui.view,arch_db:auto_backup.view_backup_config_form
+msgid "Local backup configuration"
+msgstr "Configuración de copias locales"
+
+#. module: auto_backup
+#: model_terms:ir.ui.view,arch_db:auto_backup.view_backup_config_form
+msgid "SFTP"
+msgstr "SFTP"
+
+#. module: auto_backup
+#: model_terms:ir.ui.view,arch_db:auto_backup.view_backup_config_form
+msgid "<b>Warning:</b>\n                        Use SFTP with caution! This writes files to external servers under the path you specify."
+msgstr "<b>Advertencia:</b>\n¡Use SFTP con precaución! Escribe archivos en servidores externos en la ruta que usted indique."
+
+#. module: auto_backup
+#: model_terms:ir.ui.view,arch_db:auto_backup.view_backup_config_form
+msgid "For example: /odoo/backups/"
+msgstr "Por ejemplo: /odoo/backups/"
+
+#. module: auto_backup
+#: model_terms:ir.ui.view,arch_db:auto_backup.view_backup_config_form
+msgid "Test SFTP Connection"
+msgstr "Probar conexión SFTP"
+
+#. module: auto_backup
+#: model_terms:ir.ui.view,arch_db:auto_backup.view_backup_config_form
+msgid "Help"
+msgstr "Ayuda"
+
+#. module: auto_backup
+#: model_terms:ir.ui.view,arch_db:auto_backup.view_backup_config_form
+msgid "This configures the scheduler for automatic backup of the given database running on given host\n                        at given port on regular intervals.\n                        <br/>\n                        Automatic backups of the database can be scheduled as follows:"
+msgstr "Aquí se configura el programador de copias automáticas de la base de datos indicada, que se ejecuta en el servidor y puerto indicados, a intervalos regulares.\n<br/>\nLas copias automáticas de la base de datos se pueden programar así:"
+
+#. module: auto_backup
+#: model_terms:ir.ui.view,arch_db:auto_backup.view_backup_config_form
+msgid "Go to Settings / Technical / Automation / Scheduled Actions."
+msgstr "Vaya a Ajustes / Técnico / Automatización / Acciones planificadas."
+
+#. module: auto_backup
+#: model_terms:ir.ui.view,arch_db:auto_backup.view_backup_config_form
+msgid "Search the action named 'Backup scheduler'."
+msgstr "Busque la acción llamada 'Programador de copias de seguridad'."
+
+#. module: auto_backup
+#: model_terms:ir.ui.view,arch_db:auto_backup.view_backup_config_form
+msgid "Set the scheduler to active and fill in how often you want backups generated."
+msgstr "Active el programador e indique con qué frecuencia quiere generar copias."
+
+#. module: auto_backup
+#: model_terms:ir.ui.view,arch_db:auto_backup.view_backup_config_form
+msgid "Need more help?"
+msgstr "¿Necesita más ayuda?"
+
+#. module: auto_backup
+#: model_terms:ir.ui.view,arch_db:auto_backup.view_backup_config_form
+msgid "Contact me!"
+msgstr "¡Contácteme!"
+
+#. module: auto_backup
+#: model_terms:ir.ui.view,arch_db:auto_backup.view_backup_config_form
+msgid "Back-up view"
+msgstr "Vista de copias de seguridad"
+
+#. module: auto_backup
+#: model:ir.model,name:auto_backup.model_db_backup
+msgid "Backup configuration record"
+msgstr "Configuración de copia de seguridad"
+
+#. module: auto_backup
+#: model:ir.actions.act_window,name:auto_backup.action_backup
+#: model:ir.ui.menu,name:auto_backup.backup_conf_menu
+msgid "Configure back-ups"
+msgstr "Configurar copias de seguridad"
+
+#. module: auto_backup
+#: model:ir.ui.menu,name:auto_backup.auto_backup_menu
+msgid "Back-ups"
+msgstr "Copias de seguridad"
+
+#. module: auto_backup
+#: model:ir.actions.server,name:auto_backup.backup_scheduler_ir_actions_server
+msgid "Backup scheduler"
+msgstr "Programador de copias de seguridad"
+
+#. module: auto_backup
+#: model:ir.module.category,name:auto_backup.module_management
+msgid "Auto backup access"
+msgstr "Acceso a copias automáticas"
+
+#. module: auto_backup
+#: model:ir.module.category,description:auto_backup.module_management
+msgid "User access level for this module"
+msgstr "Nivel de acceso de usuario para este módulo"
+
+#. module: auto_backup
+#: model:res.groups,name:auto_backup.group_manager
+msgid "Manager"
+msgstr "Responsable"
+
+#. module: auto_backup
+#: model:ir.module.module,shortdesc:base.module_auto_backup
+msgid "Database auto-backup"
+msgstr "Copia de seguridad automática de bases de datos"
+
+#. module: auto_backup
+#: model:ir.module.module,summary:base.module_auto_backup
+msgid "Automated backups"
+msgstr "Copias de seguridad automatizadas"

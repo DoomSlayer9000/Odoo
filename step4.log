@@ -1,0 +1,172 @@
+D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\module.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+2026-12-05 16:00:48,539 15592 INFO ? odoo: Odoo version 17.0 
+2026-12-05 16:00:48,540 15592 INFO ? odoo: Using configuration file at D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo.conf 
+2026-12-05 16:00:48,540 15592 INFO ? odoo: addons paths: ['D:\\ODOO\\Util para poner odoo17 funcional\\odoo17_clean\\odoo\\addons', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\.odoo_data\\addons\\17.0', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\addons', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\extra_addons', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\addons_utils_17', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\odoo\\addons'] 
+2026-12-05 16:00:48,540 15592 INFO ? odoo: database: odoo@localhost:5432 
+2026-12-05 16:00:49,020 15592 INFO ? odoo.addons.base.models.ir_actions_report: You need Wkhtmltopdf to print a pdf version of the reports. 
+2026-12-05 16:00:49,746 15592 INFO test17 odoo.modules.loading: loading 1 modules... 
+2026-12-05 16:00:49,751 15592 INFO test17 odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2026-12-05 16:00:49,781 15592 INFO test17 odoo.modules.loading: updating modules list 
+2026-12-05 16:00:49,793 15592 INFO test17 odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a 
+2026-12-05 16:00:52,227 15592 INFO test17 odoo.addons.base.models.ir_module: ALLOW access to module.button_install on ['Audit Log', 'Database auto-backup', 'External Database Sources', 'External Database Source - MySQL', 'External Database Source - SQLite', 'Password Security'] to user __system__ #1 via n/a 
+2026-12-05 16:00:52,309 15592 INFO test17 odoo.modules.loading: loading 80 modules... 
+2026-12-05 16:00:53,696 15592 WARNING test17 py.warnings: D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\part.py:2: DeprecationWarning: 'imghdr' is deprecated and slated for removal in Python 3.13
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo-bin", line 8, in <module>
+    odoo.cli.main()
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\cli\command.py", line 66, in main
+    o.run(args)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\cli\server.py", line 184, in run
+    main(args)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\cli\server.py", line 177, in main
+    rc = odoo.service.server.start(preload=preload, stop=stop)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\service\server.py", line 1429, in start
+    rc = server.run(preload, stop)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\service\server.py", line 596, in run
+    rc = preload_registries(preload)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\service\server.py", line 1329, in preload_registries
+    registry = Registry.new(dbname, update_module=update_module)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\tools\func.py", line 87, in locked
+    return func(inst, *args, **kwargs)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\registry.py", line 110, in new
+    odoo.modules.load_modules(registry, force_demo, status, update_module)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\loading.py", line 478, in load_modules
+    processed_modules += load_marked_modules(env, graph,
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\loading.py", line 366, in load_marked_modules
+    loaded, processed = load_module_graph(
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\loading.py", line 187, in load_module_graph
+    load_openerp_module(package.name)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\module.py", line 395, in load_openerp_module
+    __import__(qualname)
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\__init__.py", line 4, in <module>
+    from . import models
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\models\__init__.py", line 7, in <module>
+    from . import models
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\models\models.py", line 9, in <module>
+    from odoo.addons.mail.tools.alias_error import AliasError
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\tools\__init__.py", line 7, in <module>
+    from . import mail_validation
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\tools\mail_validation.py", line 12, in <module>
+    from flanker.addresslib import address
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\addresslib\address.py", line 56, in <module>
+    from flanker.mime.message.headers.encodedword import mime_to_unicode
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\__init__.py", line 62, in <module>
+    from flanker.mime.message.errors import DecodingError, EncodingError, MimeError
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\__init__.py", line 1, in <module>
+    from flanker.mime.message.scanner import ContentType
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\scanner.py", line 10, in <module>
+    from flanker.mime.message.part import MimePart, Stream
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\part.py", line 2, in <module>
+    import imghdr
+ 
+2026-12-05 16:00:56,163 15592 INFO test17 odoo.modules.loading: 80 modules loaded in 3.85s, 0 queries (+0 extra) 
+2026-12-05 16:00:56,165 15592 INFO test17 odoo.modules.loading: loading 89 modules... 
+2026-12-05 16:00:56,166 15592 INFO test17 odoo.modules.loading: Loading module auditlog (2/89) 
+2026-12-05 16:00:56,446 15592 INFO test17 odoo.modules.registry: module auditlog: creating or updating database tables 
+2026-12-05 16:00:56,872 15592 INFO test17 odoo.modules.loading: loading auditlog/security/res_groups.xml 
+2026-12-05 16:00:57,005 15592 INFO test17 odoo.modules.loading: loading auditlog/security/ir.model.access.csv 
+2026-12-05 16:00:57,456 15592 INFO test17 odoo.modules.loading: loading auditlog/data/ir_cron.xml 
+2026-12-05 16:00:57,479 15592 INFO test17 odoo.modules.loading: loading auditlog/views/auditlog_view.xml 
+2026-12-05 16:00:57,568 15592 INFO test17 odoo.modules.loading: loading auditlog/views/http_session_view.xml 
+2026-12-05 16:00:57,590 15592 INFO test17 odoo.modules.loading: loading auditlog/views/http_request_view.xml 
+2026-12-05 16:00:57,618 15592 INFO test17 odoo.addons.base.models.ir_module: module auditlog: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\auditlog\i18n\es.po for language es_ES 
+2026-12-05 16:00:57,618 15592 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\auditlog\i18n\es.po for language es_ES 
+2026-12-05 16:00:57,630 15592 INFO test17 odoo.addons.base.models.ir_module: module auditlog: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\auditlog\i18n\es_es.po for language es_ES 
+2026-12-05 16:00:57,631 15592 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\auditlog\i18n\es_es.po for language es_ES 
+2026-12-05 16:00:57,717 15592 INFO test17 odoo.modules.loading: Module auditlog loaded in 1.55s, 531 queries (+531 other) 
+2026-12-05 16:00:57,717 15592 INFO test17 odoo.modules.loading: Loading module auto_backup (3/89) 
+2026-12-05 16:00:58,061 15592 INFO test17 odoo.modules.registry: module auto_backup: creating or updating database tables 
+2026-12-05 16:00:58,252 15592 INFO test17 odoo.modules.loading: loading auto_backup/security/user_groups.xml 
+2026-12-05 16:00:58,283 15592 INFO test17 odoo.modules.loading: loading auto_backup/security/ir.model.access.csv 
+2026-12-05 16:00:58,296 15592 INFO test17 odoo.modules.loading: loading auto_backup/views/backup_view.xml 
+2026-12-05 16:00:58,326 15592 INFO test17 odoo.modules.loading: loading auto_backup/data/backup_data.xml 
+2026-12-05 16:00:58,346 15592 INFO test17 odoo.addons.base.models.ir_module: module auto_backup: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\auto_backup\i18n\es.po for language es_ES 
+2026-12-05 16:00:58,347 15592 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\auto_backup\i18n\es.po for language es_ES 
+2026-12-05 16:00:58,351 15592 ERROR test17 odoo.tools.translate: malformed po file: unknown occurrence: help:db.backup,name 
+2026-12-05 16:00:58,351 15592 INFO test17 odoo.tools.translate: Skipped deprecated occurrence constraint:ir.model 
+2026-12-05 16:00:58,351 15592 INFO test17 odoo.tools.translate: Skipped deprecated occurrence constraint:ir.actions.act_window 
+2026-12-05 16:00:58,351 15592 ERROR test17 odoo.tools.translate: malformed po file: unknown occurrence: view:db.backup 
+2026-12-05 16:00:58,352 15592 ERROR test17 odoo.tools.translate: malformed po file: unknown occurrence: view:db.backup 
+2026-12-05 16:00:58,352 15592 ERROR test17 odoo.tools.translate: malformed po file: unknown occurrence: view:db.backup 
+2026-12-05 16:00:58,352 15592 ERROR test17 odoo.tools.translate: malformed po file: unknown occurrence: help:db.backup,bkp_dir 
+2026-12-05 16:00:58,352 15592 ERROR test17 odoo.tools.translate: malformed po file: unknown occurrence: view:db.backup 
+2026-12-05 16:00:58,352 15592 ERROR test17 odoo.tools.translate: malformed po file: unknown occurrence: view:db.backup 
+2026-12-05 16:00:58,352 15592 ERROR test17 odoo.tools.translate: malformed po file: unknown occurrence: field:db.backup,host 
+2026-12-05 16:00:58,352 15592 ERROR test17 odoo.tools.translate: malformed po file: unknown occurrence: view:db.backup 
+2026-12-05 16:00:58,352 15592 INFO test17 odoo.tools.translate: Skipped deprecated occurrence constraint:ir.ui.view 
+2026-12-05 16:00:58,352 15592 ERROR test17 odoo.tools.translate: malformed po file: unknown occurrence: field:db.backup,bkp_dir 
+2026-12-05 16:00:58,352 15592 ERROR test17 odoo.tools.translate: malformed po file: unknown occurrence: field:db.backup,name 
+2026-12-05 16:00:58,352 15592 ERROR test17 odoo.tools.translate: malformed po file: unknown occurrence: view:db.backup 
+2026-12-05 16:00:58,352 15592 ERROR test17 odoo.tools.translate: malformed po file: unknown occurrence: view:db.backup 
+2026-12-05 16:00:58,352 15592 ERROR test17 odoo.tools.translate: malformed po file: unknown occurrence: view:db.backup 
+2026-12-05 16:00:58,352 15592 ERROR test17 odoo.tools.translate: malformed po file: unknown occurrence: view:db.backup 
+2026-12-05 16:00:58,352 15592 ERROR test17 odoo.tools.translate: malformed po file: unknown occurrence: field:db.backup,port 
+2026-12-05 16:00:58,353 15592 INFO test17 odoo.addons.base.models.ir_module: module auto_backup: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\auto_backup\i18n_extra\es.po for language es_ES 
+2026-12-05 16:00:58,353 15592 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\auto_backup\i18n_extra\es.po for language es_ES 
+2026-12-05 16:00:58,380 15592 INFO test17 odoo.modules.loading: Module auto_backup loaded in 0.66s, 146 queries (+146 other) 
+2026-12-05 16:00:58,380 15592 INFO test17 odoo.modules.loading: Loading module base_external_dbsource (4/89) 
+2026-12-05 16:00:58,529 15592 INFO test17 odoo.modules.registry: module base_external_dbsource: creating or updating database tables 
+2026-12-05 16:00:58,621 15592 INFO test17 odoo.modules.loading: loading base_external_dbsource/views/base_external_dbsource.xml 
+2026-12-05 16:00:58,643 15592 INFO test17 odoo.modules.loading: loading base_external_dbsource/security/ir.model.access.csv 
+2026-12-05 16:00:58,654 15592 INFO test17 odoo.modules.loading: loading base_external_dbsource/security/base_external_dbsource_security.xml 
+2026-12-05 16:00:58,673 15592 INFO test17 odoo.modules.loading: Module base_external_dbsource: loading demo 
+2026-12-05 16:00:58,673 15592 INFO test17 odoo.modules.loading: loading base_external_dbsource/demo/base_external_dbsource.xml 
+2026-12-05 16:00:58,689 15592 INFO test17 odoo.addons.base.models.ir_module: module base_external_dbsource: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\base_external_dbsource\i18n\es.po for language es_ES 
+2026-12-05 16:00:58,689 15592 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\base_external_dbsource\i18n\es.po for language es_ES 
+2026-12-05 16:00:58,696 15592 INFO test17 odoo.addons.base.models.ir_module: module base_external_dbsource: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\base_external_dbsource\i18n_extra\es.po for language es_ES 
+2026-12-05 16:00:58,696 15592 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\base_external_dbsource\i18n_extra\es.po for language es_ES 
+2026-12-05 16:00:58,699 15592 INFO test17 odoo.addons.base.models.ir_module: module base_external_dbsource: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\base_external_dbsource\i18n\es_es.po for language es_ES 
+2026-12-05 16:00:58,700 15592 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\base_external_dbsource\i18n\es_es.po for language es_ES 
+2026-12-05 16:00:58,728 15592 INFO test17 odoo.modules.loading: Module base_external_dbsource loaded in 0.35s, 120 queries (+120 other) 
+2026-12-05 16:00:58,728 15592 INFO test17 odoo.modules.loading: Loading module base_external_dbsource_mysql (11/89) 
+2026-12-05 16:00:59,203 15592 INFO test17 odoo.modules.registry: module base_external_dbsource_mysql: creating or updating database tables 
+2026-12-05 16:00:59,277 15592 INFO test17 odoo.modules.loading: Module base_external_dbsource_mysql: loading demo 
+2026-12-05 16:00:59,278 15592 INFO test17 odoo.modules.loading: loading base_external_dbsource_mysql/demo/base_external_dbsource.xml 
+2026-12-05 16:00:59,292 15592 INFO test17 odoo.addons.base.models.ir_module: module base_external_dbsource_mysql: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\base_external_dbsource_mysql\i18n\es.po for language es_ES 
+2026-12-05 16:00:59,293 15592 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\base_external_dbsource_mysql\i18n\es.po for language es_ES 
+2026-12-05 16:00:59,304 15592 INFO test17 odoo.modules.loading: Module base_external_dbsource_mysql loaded in 0.58s, 41 queries (+41 other) 
+2026-12-05 16:00:59,304 15592 INFO test17 odoo.modules.loading: Loading module base_external_dbsource_sqlite (12/89) 
+2026-12-05 16:00:59,423 15592 INFO test17 odoo.modules.registry: module base_external_dbsource_sqlite: creating or updating database tables 
+2026-12-05 16:00:59,472 15592 INFO test17 odoo.modules.loading: Module base_external_dbsource_sqlite: loading demo 
+2026-12-05 16:00:59,473 15592 INFO test17 odoo.modules.loading: loading base_external_dbsource_sqlite/demo/base_external_dbsource.xml 
+2026-12-05 16:00:59,483 15592 INFO test17 odoo.addons.base.models.ir_module: module base_external_dbsource_sqlite: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\base_external_dbsource_sqlite\i18n\es.po for language es_ES 
+2026-12-05 16:00:59,484 15592 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\base_external_dbsource_sqlite\i18n\es.po for language es_ES 
+2026-12-05 16:00:59,580 15592 INFO test17 odoo.modules.loading: Module base_external_dbsource_sqlite loaded in 0.28s, 45 queries (+45 other) 
+2026-12-05 16:00:59,580 15592 INFO test17 odoo.modules.loading: Loading module auth_password_policy (26/89) 
+2026-12-05 16:00:59,708 15592 INFO test17 odoo.modules.registry: module auth_password_policy: creating or updating database tables 
+2026-12-05 16:00:59,821 15592 INFO test17 odoo.modules.loading: loading auth_password_policy/data/defaults.xml 
+2026-12-05 16:00:59,831 15592 INFO test17 odoo.modules.loading: loading auth_password_policy/views/res_users.xml 
+2026-12-05 16:00:59,846 15592 INFO test17 odoo.modules.loading: loading auth_password_policy/views/res_config_settings_views.xml 
+2026-12-05 16:00:59,876 15592 INFO test17 odoo.addons.base.models.ir_module: module auth_password_policy: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\auth_password_policy\i18n\es.po for language es_ES 
+2026-12-05 16:00:59,878 15592 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\auth_password_policy\i18n\es.po for language es_ES 
+2026-12-05 16:00:59,910 15592 INFO test17 odoo.modules.loading: Module auth_password_policy loaded in 0.33s, 100 queries (+100 other) 
+2026-12-05 16:00:59,910 15592 INFO test17 odoo.modules.loading: Loading module auth_password_policy_signup (50/89) 
+2026-12-05 16:01:00,022 15592 INFO test17 odoo.modules.loading: loading auth_password_policy_signup/views/signup_templates.xml 
+2026-12-05 16:01:00,058 15592 INFO test17 odoo.addons.base.models.ir_module: module auth_password_policy_signup: no translation for language es_ES 
+2026-12-05 16:01:00,066 15592 INFO test17 odoo.modules.loading: Module auth_password_policy_signup loaded in 0.16s, 27 queries (+27 other) 
+2026-12-05 16:01:00,066 15592 INFO test17 odoo.modules.loading: Loading module auth_password_policy_portal (61/89) 
+2026-12-05 16:01:00,200 15592 INFO test17 odoo.modules.loading: loading auth_password_policy_portal/views/templates.xml 
+2026-12-05 16:01:00,248 15592 INFO test17 odoo.addons.base.models.ir_module: module auth_password_policy_portal: no translation for language es_ES 
+2026-12-05 16:01:00,255 15592 INFO test17 odoo.modules.loading: Module auth_password_policy_portal loaded in 0.19s, 29 queries (+29 other) 
+2026-12-05 16:01:00,255 15592 INFO test17 odoo.modules.loading: Loading module password_security (66/89) 
+2026-12-05 16:01:00,384 15592 INFO test17 odoo.modules.registry: module password_security: creating or updating database tables 
+2026-12-05 16:01:00,515 15592 INFO test17 odoo.modules.loading: loading password_security/views/res_config_settings_views.xml 
+2026-12-05 16:01:00,539 15592 INFO test17 odoo.modules.loading: loading password_security/security/ir.model.access.csv 
+2026-12-05 16:01:00,550 15592 INFO test17 odoo.modules.loading: loading password_security/security/res_users_pass_history.xml 
+2026-12-05 16:01:00,566 15592 INFO test17 odoo.modules.loading: Module password_security: loading demo 
+2026-12-05 16:01:00,566 15592 INFO test17 odoo.modules.loading: loading password_security/demo/res_users.xml 
+2026-12-05 16:01:00,579 15592 INFO test17 odoo.addons.base.models.ir_module: module password_security: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\password_security\i18n\es.po for language es_ES 
+2026-12-05 16:01:00,580 15592 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\password_security\i18n\es.po for language es_ES 
+2026-12-05 16:01:00,585 15592 INFO test17 odoo.addons.base.models.ir_module: module password_security: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\password_security\i18n_extra\es.po for language es_ES 
+2026-12-05 16:01:00,586 15592 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\password_security\i18n_extra\es.po for language es_ES 
+2026-12-05 16:01:00,587 15592 INFO test17 odoo.addons.base.models.ir_module: module password_security: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\password_security\i18n\es_es.po for language es_ES 
+2026-12-05 16:01:00,587 15592 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\password_security\i18n\es_es.po for language es_ES 
+2026-12-05 16:01:00,619 15592 INFO test17 odoo.modules.loading: Module password_security loaded in 0.36s, 190 queries (+190 other) 
+2026-12-05 16:01:00,619 15592 INFO test17 odoo.modules.loading: 89 modules loaded in 4.45s, 1229 queries (+1229 extra) 
+2026-12-05 16:01:01,698 15592 INFO test17 odoo.modules.loading: Modules loaded. 
+2026-12-05 16:01:01,705 15592 INFO test17 odoo.modules.registry: Registry loaded in 12.073s 
+2026-12-05 16:01:01,705 15592 INFO test17 odoo.service.server: Initiating shutdown 
+2026-12-05 16:01:01,705 15592 INFO test17 odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-05 16:01:01,705 15592 INFO test17 odoo.sql_db: ConnectionPool(used=0/count=0/max=64): Closed 1 connections  

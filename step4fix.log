@@ -1,0 +1,83 @@
+D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\module.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+2026-12-05 16:06:45,969 8996 INFO ? odoo: Odoo version 17.0 
+2026-12-05 16:06:45,970 8996 INFO ? odoo: Using configuration file at D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo.conf 
+2026-12-05 16:06:45,970 8996 INFO ? odoo: addons paths: ['D:\\ODOO\\Util para poner odoo17 funcional\\odoo17_clean\\odoo\\addons', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\.odoo_data\\addons\\17.0', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\addons', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\extra_addons', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\addons_utils_17', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\odoo\\addons'] 
+2026-12-05 16:06:45,971 8996 INFO ? odoo: database: odoo@localhost:5432 
+2026-12-05 16:06:46,292 8996 INFO ? odoo.addons.base.models.ir_actions_report: You need Wkhtmltopdf to print a pdf version of the reports. 
+2026-12-05 16:06:46,726 8996 INFO test17 odoo.modules.loading: loading 1 modules... 
+2026-12-05 16:06:46,733 8996 INFO test17 odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2026-12-05 16:06:46,759 8996 INFO test17 odoo.modules.loading: updating modules list 
+2026-12-05 16:06:46,764 8996 INFO test17 odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a 
+2026-12-05 16:06:48,546 8996 INFO test17 odoo.addons.base.models.ir_module: ALLOW access to module.button_upgrade on ['Database auto-backup'] to user __system__ #1 via n/a 
+2026-12-05 16:06:48,546 8996 INFO test17 odoo.addons.base.models.ir_module: ALLOW access to module.update_list on ['Database auto-backup'] to user __system__ #1 via n/a 
+2026-12-05 16:06:49,215 8996 INFO test17 odoo.addons.base.models.ir_module: ALLOW access to module.button_install on [] to user __system__ #1 via n/a 
+2026-12-05 16:06:49,252 8996 INFO test17 odoo.modules.loading: loading 89 modules... 
+2026-12-05 16:06:49,270 8996 INFO test17 odoo.modules.loading: Loading module auto_backup (3/89) 
+2026-12-05 16:06:49,382 8996 INFO test17 odoo.modules.registry: module auto_backup: creating or updating database tables 
+2026-12-05 16:06:49,419 8996 INFO test17 odoo.modules.loading: loading auto_backup/security/user_groups.xml 
+2026-12-05 16:06:49,442 8996 INFO test17 odoo.modules.loading: loading auto_backup/security/ir.model.access.csv 
+2026-12-05 16:06:49,770 8996 INFO test17 odoo.modules.loading: loading auto_backup/views/backup_view.xml 
+2026-12-05 16:06:49,801 8996 INFO test17 odoo.modules.loading: loading auto_backup/data/backup_data.xml 
+2026-12-05 16:06:49,811 8996 INFO test17 odoo.addons.base.models.ir_module: module auto_backup: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\auto_backup\i18n\es.po for language es_ES 
+2026-12-05 16:06:49,812 8996 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\auto_backup\i18n\es.po for language es_ES 
+2026-12-05 16:06:49,814 8996 INFO test17 odoo.addons.base.models.ir_module: module auto_backup: loading translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\auto_backup\i18n_extra\es.po for language es_ES 
+2026-12-05 16:06:49,815 8996 INFO test17 odoo.tools.translate: loading base translation file d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons_utils_17\auto_backup\i18n_extra\es.po for language es_ES 
+2026-12-05 16:06:49,838 8996 INFO test17 odoo.modules.loading: Module auto_backup loaded in 0.57s, 133 queries (+133 other) 
+2026-12-05 16:06:50,566 8996 WARNING test17 py.warnings: D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\part.py:2: DeprecationWarning: 'imghdr' is deprecated and slated for removal in Python 3.13
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo-bin", line 8, in <module>
+    odoo.cli.main()
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\cli\command.py", line 66, in main
+    o.run(args)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\cli\server.py", line 184, in run
+    main(args)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\cli\server.py", line 177, in main
+    rc = odoo.service.server.start(preload=preload, stop=stop)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\service\server.py", line 1429, in start
+    rc = server.run(preload, stop)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\service\server.py", line 596, in run
+    rc = preload_registries(preload)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\service\server.py", line 1329, in preload_registries
+    registry = Registry.new(dbname, update_module=update_module)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\tools\func.py", line 87, in locked
+    return func(inst, *args, **kwargs)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\registry.py", line 110, in new
+    odoo.modules.load_modules(registry, force_demo, status, update_module)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\loading.py", line 478, in load_modules
+    processed_modules += load_marked_modules(env, graph,
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\loading.py", line 366, in load_marked_modules
+    loaded, processed = load_module_graph(
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\loading.py", line 187, in load_module_graph
+    load_openerp_module(package.name)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\module.py", line 395, in load_openerp_module
+    __import__(qualname)
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\__init__.py", line 4, in <module>
+    from . import models
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\models\__init__.py", line 7, in <module>
+    from . import models
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\models\models.py", line 9, in <module>
+    from odoo.addons.mail.tools.alias_error import AliasError
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\tools\__init__.py", line 7, in <module>
+    from . import mail_validation
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\tools\mail_validation.py", line 12, in <module>
+    from flanker.addresslib import address
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\addresslib\address.py", line 56, in <module>
+    from flanker.mime.message.headers.encodedword import mime_to_unicode
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\__init__.py", line 62, in <module>
+    from flanker.mime.message.errors import DecodingError, EncodingError, MimeError
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\__init__.py", line 1, in <module>
+    from flanker.mime.message.scanner import ContentType
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\scanner.py", line 10, in <module>
+    from flanker.mime.message.part import MimePart, Stream
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\part.py", line 2, in <module>
+    import imghdr
+ 
+2026-12-05 16:06:51,568 8996 INFO test17 odoo.modules.loading: 89 modules loaded in 2.32s, 133 queries (+133 extra) 
+2026-12-05 16:06:52,042 8996 INFO test17 odoo.modules.registry: verifying fields for every extended model 
+2026-12-05 16:06:52,651 8996 INFO test17 odoo.modules.loading: Modules loaded. 
+2026-12-05 16:06:52,659 8996 INFO test17 odoo.modules.registry: Registry loaded in 6.094s 
+2026-12-05 16:06:52,659 8996 INFO test17 odoo.service.server: Initiating shutdown 
+2026-12-05 16:06:52,659 8996 INFO test17 odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-05 16:06:52,659 8996 INFO test17 odoo.sql_db: ConnectionPool(used=0/count=0/max=64): Closed 1 connections  

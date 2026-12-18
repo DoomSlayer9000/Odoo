@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="py3o_records_test_wizard_form" model="ir.ui.view">
+        <field name="name">py3o.records.test.wizard.form</field>
+        <field name="model">py3o.records.test.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Prueba de informe Py3o con opciones">
+                <group>
+                    <field name="title" />
+                </group>
+                <footer>
+                    <button
+                        name="action_print"
+                        type="object"
+                        string="Imprimir"
+                        class="btn-primary"
+                        data-hotkey="q"
+                    />
+                    <button
+                        string="Cancelar"
+                        class="btn-secondary"
+                        special="cancel"
+                        data-hotkey="x"
+                    />
+                </footer>
+            </form>
+        </field>
+    </record>
+    <!-- Shown in the Action menu of the contact list and form, administrators only -->
+    <record id="py3o_records_test_wizard_action" model="ir.actions.act_window">
+        <field name="name">Prueba de informe Py3o con opciones</field>
+        <field name="res_model">py3o.records.test.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="binding_model_id" ref="base.model_res_partner" />
+        <field name="binding_view_types">list,form</field>
+        <field name="groups_id" eval="[(4, ref('base.group_system'))]" />
+    </record>
+</odoo>

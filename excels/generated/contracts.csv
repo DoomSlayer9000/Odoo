@@ -1,0 +1,1511 @@
+External ID,Name,Reference,Partner/External ID,Tags/Name,Company/External ID
+ext.contract.onei_x_2_año,ONEI x 2 año,,ext.partner.136,,base.main_company
+ext.contract.onei,ONEI,,ext.partner.136,,base.main_company
+ext.contract.televisión_x_2_año,Televisión x 2 año,,ext.partner.10,,base.main_company
+ext.contract.televisión,Televisión,,ext.partner.10,,base.main_company
+ext.contract.tribunal_prov__x_4_año,Tribunal Prov. X 4 año,,ext.partner.124,,base.main_company
+ext.contract.tribunal_prov,Tribunal Prov.,,ext.partner.124,,base.main_company
+ext.contract.justicia_provincial_x_2_año,Justicia Provincial x 2 año,,ext.partner.9,,base.main_company
+ext.contract.justicia_provincial,Justicia Provincial,,ext.partner.9,,base.main_company
+ext.contract.inass_x_2_año,INASS x 2 año,,ext.partner.211,,base.main_company
+ext.contract.inass,INASS,,ext.partner.211,,base.main_company
+ext.contract.epase_x_2_año,EPASE x 2 año,,ext.partner.271,,base.main_company
+ext.contract.epase_dirección_empresa,EPASE Dirección Empresa,,ext.partner.271,,base.main_company
+ext.contract.epase_consolidadora,EPASE Consolidadora,,ext.partner.271,,base.main_company
+ext.contract.epase_ueb_const__mtto_y_servicio,"EPASE UEB Const, Mtto y Servicio",,ext.partner.271,,base.main_company
+ext.contract.epase_ueb_comercial,EPASE UEB Comercial,,ext.partner.271,,base.main_company
+ext.contract.asoc__cubana_comunicadores_soc___accs_x_1_año,"Asoc. Cubana Comunicadores Soc., ACCS x 1 año",,ext.partner.213,,base.main_company
+ext.contract.asoc__cubana_comunicadores_soc___accs,"Asoc. Cubana Comunicadores Soc., ACCS",,ext.partner.213,,base.main_company
+ext.contract.hospital_pediátrico_x_4_año,Hospital Pediátrico x 4 año,,ext.partner.160,,base.main_company
+ext.contract.hospital_pediátrico,Hospital Pediátrico,,ext.partner.160,,base.main_company
+ext.contract.instituto_cubano_de_amistad_con_los_pueblos_trinidad,Instituto Cubano de Amistad con los Pueblos Trinidad,,ext.partner.499,,base.main_company
+ext.contract.ppm_sancti_spíritus__dep__interna,PPM Sancti Spíritus (Dep. Interna),,ext.partner.46,,base.main_company
+ext.contract.ppm_sancti_spíritus__dmfp,PPM Sancti Spíritus (DMFP),,ext.partner.46,,base.main_company
+ext.contract.ueb_frutas_selectas_x_1_año,UEB Frutas Selectas x 1 año,,ext.partner.269,,base.main_company
+ext.contract.ueb_frutas_selectas,UEB Frutas Selectas,,ext.partner.269,,base.main_company
+ext.contract.ueb_frutas_selectas___zonafresk,UEB Frutas Selectas ( ZonaFresk),,ext.partner.269,,base.main_company
+ext.contract.prensa_latina,Prensa Latina,,ext.partner.507,,base.main_company
+ext.contract.empresa_agropecuaria_banao,Empresa Agropecuaria Banao,,ext.partner.434,,base.main_company
+ext.contract.empresa_agropecuaria_banao_ueb_mercados,Empresa Agropecuaria Banao UEB Mercados,,ext.partner.434,,base.main_company
+ext.contract.empresa_agropecuaria_banao_ueb_pojabo,Empresa Agropecuaria Banao UEB Pojabo,,ext.partner.434,,base.main_company
+ext.contract.emp__materias_primas__dir_emp,Emp. Materias Primas (Dir.Emp),,ext.partner.109,,base.main_company
+ext.contract.asociación_nacional_de_economistas_y_contadores_de_cuba,Asociación Nacional de Economistas y Contadores de Cuba,,ext.partner.248,,base.main_company
+ext.contract.canec,CANEC,,ext.partner.34,,base.main_company
+ext.contract.restaurante_el_gato__surl,"Restaurante El Gato, SURL",,ext.partner.635,,base.main_company
+ext.contract.construcciones__cony2_srl,Construcciones  ConY2 SRL,,ext.partner.96,,base.main_company
+ext.contract.empresa_municipal_agroindustrial_de_sancti_spíritus,Empresa Municipal Agroindustrial de Sancti Spíritus,,ext.partner.501,,base.main_company
+ext.contract.empresa_municipal_agroindustrial_de_sancti_spíritus__ueb_agricola__ganadera__agric_urbana__aseguramiento,"Empresa Municipal Agroindustrial de Sancti Spíritus (UEB Agricola, Ganadera, Agric Urbana, Aseguramiento)",,ext.partner.501,,base.main_company
+ext.contract.empresa_municipal_agroindustrial_de_sancti_spíritus__ueb_matadero,Empresa Municipal Agroindustrial de Sancti Spíritus (UEB Matadero),,ext.partner.501,,base.main_company
+ext.contract.emprova,EMPROVA,,ext.partner.20,,base.main_company
+ext.contract.emprova__dirección_empresa,EMPROVA (Dirección Empresa),,ext.partner.20,,base.main_company
+ext.contract.emprova__ueb_aseguramiento,EMPROVA (UEB Aseguramiento),,ext.partner.20,,base.main_company
+ext.contract.emprova__trinidad,EMPROVA (Trinidad),,ext.partner.20,,base.main_company
+ext.contract.emprova__cabaiguan,EMPROVA (Cabaiguan),,ext.partner.20,,base.main_company
+ext.contract.emprova__fomento,EMPROVA (Fomento),,ext.partner.20,,base.main_company
+ext.contract.emprova__jatibonico,EMPROVA (Jatibonico),,ext.partner.20,,base.main_company
+ext.contract.emprova__taguasco,EMPROVA (Taguasco),,ext.partner.20,,base.main_company
+ext.contract.emprova__yaguajay,EMPROVA (Yaguajay),,ext.partner.20,,base.main_company
+ext.contract.emprova__consolidadora,EMPROVA (Consolidadora),,ext.partner.20,,base.main_company
+ext.contract.emprova__udad_admibnistrativa_ss,EMPROVA (Udad Admibnistrativa SS),,ext.partner.20,,base.main_company
+ext.contract.emp__prov__de_alojamiento__dir_empresa,Emp. Prov. de Alojamiento (Dir.Empresa),,ext.partner.337,,base.main_company
+ext.contract.emp__prov__de_alojamiento__ueb_ss,Emp. Prov. de Alojamiento (UEB SS),,ext.partner.337,,base.main_company
+ext.contract.emp__prov__de_alojamiento__trinidad,Emp. Prov. de Alojamiento (Trinidad),,ext.partner.337,,base.main_company
+ext.contract.emp_apicola_cubana__ueb_apicola,"Emp.Apicola Cubana, UEB Apicola",,ext.partner.231,,base.main_company
+ext.contract.emga,EMGA,,ext.partner.73,,base.main_company
+ext.contract.emga_direccion_provincial,EMGA Direccion Provincial,,ext.partner.73,,base.main_company
+ext.contract.emga_consolidadora,EMGA Consolidadora,,ext.partner.73,,base.main_company
+ext.contract.emga_ueb_delicias_de_la_rotonda,EMGA UEB Delicias de la Rotonda,,ext.partner.217,,base.main_company
+ext.contract.emga_ueb_complejo_plaza_cultural,EMGA UEB Complejo Plaza Cultural,,ext.partner.752,,base.main_company
+ext.contract.emga_ueb_pio_lindo,EMGA UEB Pio Lindo,,ext.partner.73,,base.main_company
+ext.contract.asociación_de_personas_en_situación_de_discapacidad_intelectual_acpdi,Asociación de personas en situación de discapacidad intelectual.ACPDI,,ext.partner.179,,base.main_company
+ext.contract.electromecons_surl,ELECTROMECONS SURL,,ext.partner.243,,base.main_company
+ext.contract.empresa_filial_panelec,Empresa Filial Panelec,,ext.partner.79,,base.main_company
+ext.contract.emp_pecuaria_managuaco,Emp Pecuaria Managuaco,,ext.partner.102,,base.main_company
+ext.contract.emp_pecuaria_managuaco__dos_ríos_jatibonico,"Emp Pecuaria Managuaco, Dos Ríos Jatibonico",,ext.partner.102,,base.main_company
+ext.contract.avícola,Avícola,,ext.partner.339,,base.main_company
+ext.contract.avícola__ueb_vega_grande,Avícola (UEB Vega Grande),,ext.partner.339,,base.main_company
+ext.contract.avícola__dir_emp,Avícola (Dir.Emp. ),,ext.partner.339,,base.main_company
+ext.contract.avícola__consolidadora,Avícola (Consolidadora),,ext.partner.339,,base.main_company
+ext.contract.avícola__matadero,Avícola (Matadero),,ext.partner.339,,base.main_company
+ext.contract.avícola__ueb_serv__int,Avícola (UEB Serv. Int.),,ext.partner.339,,base.main_company
+ext.contract.avícola__ueb_remplazo_cabaiguán,Avícola (UEB Remplazo Cabaiguán),,ext.partner.339,,base.main_company
+ext.contract.avícola__ueb_comercializadora,Avícola (UEB Comercializadora),,ext.partner.339,,base.main_company
+ext.contract.avícola__ueb_reemplazo_jatib,Avícola (UEB Reemplazo Jatib.),,ext.partner.339,,base.main_company
+ext.contract.avícola__guasimal,Avícola (Guasimal),,ext.partner.339,,base.main_company
+ext.contract.avícola__ueb_transporte_y_control_de_flota,Avícola (UEB Transporte y Control de Flota),,ext.partner.339,,base.main_company
+ext.contract.avícola__la_botella,Avícola (La Botella),,ext.partner.339,,base.main_company
+ext.contract.avícola__ueb_aseguramiento,Avícola (UEB Aseguramiento),,ext.partner.339,,base.main_company
+ext.contract.avícola__ueb_hermanos_santos,Avícola (UEB Hermanos Santos),,ext.partner.339,,base.main_company
+ext.contract.escuela_ramal_del_minag_ss,Escuela Ramal del MINAG SS,,ext.partner.500,,base.main_company
+ext.contract.atm,ATM,,ext.partner.320,,base.main_company
+ext.contract.centro_médico_psicopedagogico,Centro Médico Psicopedagogico,,ext.partner.444,,base.main_company
+ext.contract.dir__prov__transporte,Dir. Prov. Transporte,,ext.partner.215,,base.main_company
+ext.contract.hogar_provincial_del_adulto_mayor,Hogar Provincial del Adulto Mayor,,ext.partner.510,,base.main_company
+ext.contract.comercio_militar__unidad_básic_comercial,"Comercio Militar, Unidad Básic Comercial",,ext.partner.298,,base.main_company
+ext.contract.mipyme_mch_energía_surl,MIPYME MCH Energía SURL,,ext.partner.228,,base.main_company
+ext.contract.grupo_emp_de_comercio_ss__consolidadora_fomento,"Grupo Emp de Comercio SS, Consolidadora Fomento",,ext.partner.314,,base.main_company
+ext.contract.grupo_emp_de_comercio_ss__dep_interna_fomento,"Grupo Emp de Comercio SS, Dep Interna Fomento",,ext.partner.314,,base.main_company
+ext.contract.sociedad_mercantil_o_2_s_r_l,Sociedad Mercantil O+2 S.R.L.,,ext.partner.552,,base.main_company
+ext.contract.solutel_srl,Solutel SRL,,ext.partner.658,,base.main_company
+ext.contract.delicias__del_paseo_surl,Delicias  del Paseo SURL,,ext.partner.168,,base.main_company
+ext.contract.ees_empresa_mcpal_de_gastronomía__ueb_centro_de_elab_alimentos,EES Empresa mcpal de Gastronomía. UEB Centro de Elab alimentos,,ext.partner.199,,base.main_company
+ext.contract.ees_empresa_mcpal_de_gastronomía__ueb_fábrica_helados,EES Empresa mcpal de Gastronomía. UEB Fábrica Helados,,ext.partner.268,,base.main_company
+ext.contract.ees_empresa_mcpal_de_gastronomía__ueb_restaurante_los_parados,EES Empresa mcpal de Gastronomía. UEB Restaurante Los Parados,,ext.partner.265,,base.main_company
+ext.contract.ees_empresa_mcpal_de_gastronomía__ueb_níspero_paredes,EES Empresa mcpal de Gastronomía. UEB Níspero Paredes,,ext.partner.266,,base.main_company
+ext.contract.ees_empresa_mcpal_de_gastronomía__ueb_cafetería_k_12,EES Empresa mcpal de Gastronomía. UEB Cafetería K-12,,ext.partner.259,,base.main_company
+ext.contract.emp_transp_escolar__ueb_s_s,"Emp.Transp.Escolar, UEB S.S",,ext.partner.138,,base.main_company
+ext.contract.emp_transp_escolar__base_s_s,"Emp.Transp.Escolar, Base S.S",,ext.partner.138,,base.main_company
+ext.contract.transporte_escolar__base_cabaiguán,Transporte Escolar (Base Cabaiguán),,ext.partner.138,,base.main_company
+ext.contract.transporte_escolar__base_jarahueca,Transporte Escolar (Base Jarahueca),,ext.partner.138,,base.main_company
+ext.contract.transporte_escolar__base_trinidad,Transporte Escolar (Base Trinidad),,ext.partner.138,,base.main_company
+ext.contract.transporte_escolar__taguasco,Transporte Escolar (Taguasco),,ext.partner.138,,base.main_company
+ext.contract.empresa_porcina,Empresa Porcina,,ext.partner.133,,base.main_company
+ext.contract.empresa_porcino__dir__empresa,Empresa Porcino (Dir. Empresa),,ext.partner.133,,base.main_company
+ext.contract.empresa_porcino__ueb_servicios,Empresa Porcino (UEB Servicios),,ext.partner.133,,base.main_company
+ext.contract.empresa_porcina__ueb_taguasco,Empresa Porcina (UEB Taguasco),,ext.partner.133,,base.main_company
+ext.contract.empresa_porcina__ueb_cacahual,Empresa Porcina (UEB Cacahual),,ext.partner.133,,base.main_company
+ext.contract.empresa_porcina__ueb_los_molinos,Empresa Porcina (UEB Los Molinos),,ext.partner.133,,base.main_company
+ext.contract.empresa_porcina__ueb_tamarindo,Empresa Porcina (UEB Tamarindo),,ext.partner.133,,base.main_company
+ext.contract.empresa_porcina__consolidadora,Empresa Porcina (Consolidadora),,ext.partner.133,,base.main_company
+ext.contract.empresa_porcina__ueb_ss,Empresa Porcina (UEB SS),,ext.partner.133,,base.main_company
+ext.contract.empresa_porcina__ueb_carbó_2,Empresa Porcina (UEB Carbó 2),,ext.partner.133,,base.main_company
+ext.contract.empresa_porcino__ueb_carbó,Empresa Porcino (UEB Carbó),,ext.partner.133,,base.main_company
+ext.contract.empresa_porcino__ueb_colorao,Empresa Porcino (UEB Colorao),,ext.partner.133,,base.main_company
+ext.contract.empresa_porcino__ueb_logistica,Empresa Porcino (UEB Logistica),,ext.partner.133,,base.main_company
+ext.contract.empresa_porcino__ueb_alimentación,Empresa Porcino (UEB Alimentación),,ext.partner.133,,base.main_company
+ext.contract.empresa_porcino__ueb_venegas,Empresa Porcino (UEB Venegas),,ext.partner.133,,base.main_company
+ext.contract.wny_spíritu_construcción___servicio,WNY Spíritu Construcción & Servicio,,ext.partner.676,,base.main_company
+ext.contract.unidad_de_inspección_estatal_de_la_construcción__oficina_s_s,Unidad de Inspección Estatal de la Construcción. Oficina S.S,,ext.partner.254,,base.main_company
+ext.contract.oficina_del_conservador_en_la_ciudad_patrimonial_de_sancti_spiritus,Oficina del Conservador en la Ciudad Patrimonial de Sancti Spiritus,,ext.partner.526,,base.main_company
+ext.contract.ppp_s_spiritus__dpfp,PPP S.Spiritus (DPFP),,ext.partner.15,,base.main_company
+ext.contract.ppp__dep_int,PPP (Dep.Int.),,ext.partner.15,,base.main_company
+ext.contract.dir_estatal_de_comercio_s_s,Dir.Estatal de Comercio S.S,,ext.partner.30,,base.main_company
+ext.contract.emp_udades_adm_comercial_minint,Emp.Udades Adm.Comercial MININT,,ext.partner.414,,base.main_company
+ext.contract.emp_udades_adm_comercial_minint__consolidadora__fomento,Emp.Udades Adm.Comercial MININT (Consolidadora) Fomento,,ext.partner.414,,base.main_company
+ext.contract.emp_udades_adm_comercial_minint__dir_empresa__fomento,Emp.Udades Adm.Comercial MININT (Dir.Empresa) Fomento,,ext.partner.414,,base.main_company
+ext.contract.emp_udades_adm_comercial_minint__ueb_aseguramiento__fomento,Emp.Udades Adm.Comercial MININT (UEB Aseguramiento) Fomento,,ext.partner.414,,base.main_company
+ext.contract.emp_udades_adm_comercial_minint__ueb_villa_la_boca__trinidad,Emp.Udades Adm.Comercial MININT (UEB Villa La Boca) Trinidad,,ext.partner.414,,base.main_company
+ext.contract.emp_udades_adm_comercial_minint__ueb_villa_las_palmas_fomento,Emp.Udades Adm.Comercial MININT (UEB Villa las Palmas Fomento,,ext.partner.414,,base.main_company
+ext.contract.emp_agroforestal_s_s,Emp.Agroforestal S.S,,ext.partner.219,,base.main_company
+ext.contract.emp_agroforestal_s_s__dir_empresa,Emp.Agroforestal S.S (Dir Empresa),,ext.partner.219,,base.main_company
+ext.contract.emp_agroforestal_s_s__consolidadora,Emp.Agroforestal S.S (Consolidadora),,ext.partner.219,,base.main_company
+ext.contract.emp__agroforestal_s_s__ueb_s_s,Emp. Agroforestal S.S (UEB S.S),,ext.partner.219,,base.main_company
+ext.contract.emp_agroforestal_s_s__aseguramiento,Emp.Agroforestal S.S (Aseguramiento),,ext.partner.219,,base.main_company
+ext.contract.emp_agroforestal_s_s__ueb_la_sierpe,Emp.Agroforestal S.S (UEB La Sierpe),,ext.partner.219,,base.main_company
+ext.contract.sociedad_mercantil_gruporgconst_mi_reina_s_r_l,Sociedad Mercantil GrupoRGConst Mi Reina S.R.L,,ext.partner.580,,base.main_company
+ext.contract.cna_gastronómica_la_ranchuelera,CNA Gastronómica La Ranchuelera,,ext.partner.582,,base.main_company
+ext.contract.sociedad_mercantil_el_bohemio_srl,Sociedad Mercantil El Bohemio SRL,,ext.partner.272,,base.main_company
+ext.contract.emp__de_construcción_y_montaje_de_ss,Emp. de Construcción y Montaje de SS,,ext.partner.430,,base.main_company
+ext.contract.emp__de_construcción_y_montaje_de_ss___oficina_central,"Emp. de Construcción y Montaje de SS, (Oficina Central)",,ext.partner.430,,base.main_company
+ext.contract.emp__de_construcción_y_montaje_de_ss___consolidadora,"Emp. de Construcción y Montaje de SS, (Consolidadora)",,ext.partner.430,,base.main_company
+ext.contract.emp__de_construcción_y_montaje_de_ss___ueb_capacitación,"Emp. de Construcción y Montaje de SS, (UEB Capacitación)",,ext.partner.430,,base.main_company
+ext.contract.emp__de_construcción_y_montaje_de_ss___ueb_base_de_transporte,"Emp. de Construcción y Montaje de SS, (UEB Base de Transporte)",,ext.partner.106,,base.main_company
+ext.contract.emp__de_construcción_y_montaje_de_ss___ueb_servc_trabajadores_tenis,"Emp. de Construcción y Montaje de SS, (UEB Servc Trabajadores Tenis)",,ext.partner.17,,base.main_company
+ext.contract.emp__de_construcción_y_montaje_de_ss___ueb_servc_trabajadores_alojamiento_trinidad,"Emp. de Construcción y Montaje de SS, (UEB Servc Trabajadores Alojamiento Trinidad)",,ext.partner.17,,base.main_company
+ext.contract.emp__de_construcción_y_montaje_de_ss___ueb_servc_trabajadores_dirección,"Emp. de Construcción y Montaje de SS, (UEB Servc Trabajadores Dirección)",,ext.partner.17,,base.main_company
+ext.contract.emp__de_construcción_y_montaje_de_ss___ueb_servc_trabajadores_consolidadora,"Emp. de Construcción y Montaje de SS, (UEB Servc Trabajadores Consolidadora)",,ext.partner.17,,base.main_company
+ext.contract.emp__de_construcción_y_montaje_de_ss___ueb_habana,"Emp. de Construcción y Montaje de SS, (UEB Habana)",,ext.partner.430,,base.main_company
+ext.contract.emp__de_construcción_y_montaje_de_ss___ueb_cont_no_2_obras_de_ingeniería,"Emp. de Construcción y Montaje de SS, (UEB Cont No.2 Obras de Ingeniería)",,ext.partner.328,,base.main_company
+ext.contract.emp__de_construcción_y_montaje_de_ss__ueb_constructora_no_1_obras_arquitectura_e_industriales,"Emp. de Construcción y Montaje de SS, UEB Constructora No 1 Obras arquitectura e Industriales",,ext.partner.285,,base.main_company
+ext.contract.emp__mcipal_de_comercio_ss__ueb_la_naviera,Emp. Mcipal de Comercio SS (UEB La Naviera),,ext.partner.315,,base.main_company
+ext.contract.emp__mcipal_de_comercio_ss__ueb_la_casiguaya,Emp. Mcipal de Comercio SS (UEB La Casiguaya),,ext.partner.316,,base.main_company
+ext.contract.emp__mcipal_de_comercio_ss__ueb_la_vizcaina,Emp. Mcipal de Comercio SS (UEB La Vizcaina),,ext.partner.317,,base.main_company
+ext.contract.emp__mcipal_de_comercio_ss__ueb_paraiso_infantil,Emp. Mcipal de Comercio SS (UEB Paraiso Infantil),,ext.partner.318,,base.main_company
+ext.contract.emp__mcipal_de_comercio_ss__ueb_complejo_feria_________la_bd_se_une_con_casiguaya,Emp. Mcipal de Comercio SS (UEB Complejo Feria)       (la BD se une con Casiguaya),,ext.partner.182,,base.main_company
+ext.contract.emp__mcipal_de_comercio_ss__ueb_consolidado,Emp. Mcipal de Comercio SS (UEB Consolidado),,ext.partner.182,,base.main_company
+ext.contract.emp__mcipal_de_comercio_ss__ueb_el_país,Emp. Mcipal de Comercio SS (UEB el País),,ext.partner.725,,base.main_company
+ext.contract.emp__mcipal_de_comercio_ss__ueb_color_centro,Emp. Mcipal de Comercio SS (UEB Color Centro),,ext.partner.724,,base.main_company
+ext.contract.emp__mcipal_de_comercio_ss__uebconvenio,Emp. Mcipal de Comercio SS (UEBConvenio),,ext.partner.733,,base.main_company
+ext.contract.emp__mcipal_de_comercio_ss__ueb_colón,Emp. Mcipal de Comercio SS (UEB Colón),,ext.partner.735,,base.main_company
+ext.contract.emp__mcipal_de_comercio_ss__ueb_banao,Emp. Mcipal de Comercio SS (UEB Banao),,ext.partner.738,,base.main_company
+ext.contract.emp__mcipal_de_comercio_ss__ueb_dirección_empresa,Emp. Mcipal de Comercio SS (UEB Dirección Empresa),,ext.partner.182,,base.main_company
+ext.contract.emp__mcipal_de_comercio_ss__ueb_consolidadora,Emp. Mcipal de Comercio SS (UEB Consolidadora),,ext.partner.182,,base.main_company
+ext.contract.emp__mcipal_de_comercio_ss__ueb_guasimal,Emp. Mcipal de Comercio SS (UEB Guasimal),,ext.partner.732,,base.main_company
+ext.contract.emp__mcipal_de_comercio_ss__ueb_sur,Emp. Mcipal de Comercio SS (UEB Sur),,ext.partner.737,,base.main_company
+ext.contract.emp__mcipal_de_comercio_ss__ueb_centro_especializado,Emp. Mcipal de Comercio SS (UEB Centro Especializado),,ext.partner.182,,base.main_company
+ext.contract.emp__mcipal_de_comercio_ss__ueb_garaita,Emp. Mcipal de Comercio SS (UEB Garaita),,ext.partner.736,,base.main_company
+ext.contract.emp__mcipal_de_comercio_ss__ueb_los_olivos,Emp. Mcipal de Comercio SS (UEB Los Olivos),,ext.partner.718,,base.main_company
+ext.contract.sociedad_mercantil_alcontao_s_r_l,Sociedad Mercantil ALContao S.R.L.,,ext.partner.617,,base.main_company
+ext.contract.sociedad_mercantil_ryla_bebidas_y_alimentos_s_r_l,Sociedad Mercantil RYLA Bebidas y Alimentos S.R.L.,,ext.partner.686,,base.main_company
+ext.contract.upr_mcpal_educación_física_y_recreación,UPR Mcpal Educación Física y Recreación,,ext.partner.351,,base.main_company
+ext.contract.soc_merc__construmez_s_u_r_l,Soc.Merc. Construmez S.U.R.L.,,ext.partner.700,,base.main_company
+ext.contract.emisora_municipal_radio_vitral_ssptus,Emisora Municipal Radio Vitral Ssptus,,ext.partner.764,,base.main_company
+ext.contract.radio_provincial__cabaiguán,Radio Provincial (Cabaiguán),,ext.partner.104,,base.main_company
+ext.contract.radio_provincial__fomento,Radio Provincial (Fomento),,ext.partner.104,,base.main_company
+ext.contract.radio_provincial__trinidad,Radio Provincial (Trinidad),,ext.partner.104,,base.main_company
+ext.contract.radio_provincial__yaguajay,Radio Provincial (Yaguajay),,ext.partner.104,,base.main_company
+ext.contract.radio_provincial__jatibonico,Radio Provincial (Jatibonico),,ext.partner.104,,base.main_company
+ext.contract.soc_merc__multiservicios_s_u_r_l,Soc.Merc. Multiservicios S.U.R.L.,,ext.partner.699,,base.main_company
+ext.contract.farmacias_y_opticas__dir_empresa_y_taller,Farmacias y Opticas( Dir Empresa y Taller),,ext.partner.159,,base.main_company
+ext.contract.farmacias_y_opticas__laboratorio,"Farmacias y Opticas, Laboratorio",,ext.partner.159,,base.main_company
+ext.contract.farmacias_y_opticas__almacén_optica,"Farmacias y Opticas, Almacén Optica",,ext.partner.159,,base.main_company
+ext.contract.up_provincial_instituciones_educacionales,UP Provincial Instituciones Educacionales,,ext.partner.90,,base.main_company
+ext.contract.up_provincial_instituciones_educacionales___consolidadora,UP Provincial Instituciones Educacionales  (Consolidadora),,ext.partner.90,,base.main_company
+ext.contract.sala_televisión,Sala Televisión,,ext.partner.419,,base.main_company
+ext.contract.anci,ANCI,,ext.partner.200,,base.main_company
+ext.contract.educacion_mcpal_s_spiritus,Educacion Mcpal S.Spiritus,,ext.partner.194,,base.main_company
+ext.contract.epaiss,EPAISS,,ext.partner.156,,base.main_company
+ext.contract.emp__prov__construcciones,Emp. Prov. Construcciones,,ext.partner.361,,base.main_company
+ext.contract.emp__prov__construcciones__empresa,Emp. Prov. Construcciones (Empresa),,ext.partner.361,,base.main_company
+ext.contract.emp__prov__construcciones__consolidadora,Emp. Prov. Construcciones (Consolidadora),,ext.partner.361,,base.main_company
+ext.contract.emp__prov__construcciones__ubc_ssptus,Emp. Prov. Construcciones (UBC SSptus),,ext.partner.361,,base.main_company
+ext.contract.emp__prov__construcciones__cabaiguan,Emp. Prov. Construcciones (Cabaiguan),,ext.partner.361,,base.main_company
+ext.contract.emp__prov__construcciones__fomento,Emp. Prov. Construcciones (Fomento),,ext.partner.361,,base.main_company
+ext.contract.emp__prov__construcciones__yaguajay,Emp. Prov. Construcciones (Yaguajay),,ext.partner.361,,base.main_company
+ext.contract.emp__prov__construcciones__trinidad,Emp. Prov. Construcciones (Trinidad),,ext.partner.361,,base.main_company
+ext.contract.emp__prov__construcciones__jatibonico,Emp. Prov. Construcciones (Jatibonico),,ext.partner.361,,base.main_company
+ext.contract.emp__prov__construcciones__taguasco,Emp. Prov. Construcciones (Taguasco),,ext.partner.361,,base.main_company
+ext.contract.emp__prov__construcciones__la_sierpe,Emp. Prov. Construcciones (La Sierpe),,ext.partner.361,,base.main_company
+ext.contract.emp_pecuaria_managuaco__dirección_empresa,"Emp Pecuaria Managuaco, Dirección Empresa",,ext.partner.102,,base.main_company
+ext.contract.emp_pecuaria_managuaco__consolidadora,"Emp Pecuaria Managuaco, Consolidadora",,ext.partner.102,,base.main_company
+ext.contract.emp_pecuaria_managuaco__serv_técnicos,"Emp Pecuaria Managuaco, Serv Técnicos",,ext.partner.102,,base.main_company
+ext.contract.emp_pecuaria_managuaco__búfalo_quemadito,"Emp Pecuaria Managuaco, Búfalo Quemadito",,ext.partner.102,,base.main_company
+ext.contract.emp_prod_mat_de_la_construcción,Emp Prod Mat de la Construcción,,ext.partner.323,,base.main_company
+ext.contract.emp_aseguramiento_y_logistica_hidraulica__unidad_comercial,Emp Aseguramiento y Logistica Hidraulica. Unidad Comercial,,ext.partner.258,,base.main_company
+ext.contract.centro_prov__de_vialidad,Centro Prov. De Vialidad,,ext.partner.6,,base.main_company
+ext.contract.emp__arquitecto_de_la_comunidad,Emp. Arquitecto de la Comunidad,,ext.partner.385,,base.main_company
+ext.contract.centro_prov__de_cine,Centro Prov. de Cine,,ext.partner.404,,base.main_company
+ext.contract.apoyo_a_la_activid_cultural_sancti_spíritus,Apoyo a la Activid Cultural Sancti Spíritus,,ext.partner.105,,base.main_company
+ext.contract.apoyo_a_la_activid_cultural_sancti_spíritus_escuela_de_música,Apoyo a la Activid Cultural Sancti Spíritus Escuela de música,,ext.partner.105,,base.main_company
+ext.contract.onat,ONAT,,ext.partner.238,,base.main_company
+ext.contract.consejo_electoral_provincial,Consejo Electoral Provincial,,ext.partner.212,,base.main_company
+ext.contract.ees_emp__prov_gestión_inmuebles_ssptus,EES Emp. Prov gestión Inmuebles Ssptus.,,ext.partner.288,,base.main_company
+ext.contract.restaurante_la_balanza_surl,Restaurante La Balanza SURL,,ext.partner.611,,base.main_company
+ext.contract.planificación_física,Planificación Física,,ext.partner.88,,base.main_company
+ext.contract.correos,Correos,,ext.partner.163,,base.main_company
+ext.contract.icap_sancti_spíritus,ICAP Sancti Spíritus,,ext.partner.498,,base.main_company
+ext.contract.radio,Radio,,ext.partner.104,,base.main_company
+ext.contract.empresa_de_carga_por_camiones__ueb_camiones_ss,Empresa de Carga por Camiones. UEB Camiones SS,,ext.partner.141,,base.main_company
+ext.contract.decort_3d_arte_y_lujo,Decort 3D Arte y Lujo,,ext.partner.615,,base.main_company
+ext.contract.arteconsabor,ArteConSabor,,ext.partner.619,,base.main_company
+ext.contract.mpm_embutidos_d_roque_srl,MPM Embutidos D´Roque SRL,,ext.partner.86,,base.main_company
+ext.contract.emp__alojamiento_ssp_ueb_almacen,Emp. Alojamiento SSP UEB Almacen,,ext.partner.337,,base.main_company
+ext.contract.empresa_municipal_de_gastronomía_ssptus__ueb_restaurante_la_universal,Empresa Municipal de gastronomía Ssptus. UEB Restaurante La Universal,,ext.partner.31,,base.main_company
+ext.contract.empresa_municipal_de_gastronomía_ssptus__ueb_complejo_gast_los_caneyes,Empresa Municipal de gastronomía Ssptus. UEB Complejo Gast Los Caneyes,,ext.partner.754,,base.main_company
+ext.contract.empresa_municipal_de_gastronomía_ssptus__ueb_restaurante_delicias_336,Empresa Municipal de gastronomía Ssptus. UEB Restaurante Delicias 336,,ext.partner.753,,base.main_company
+ext.contract.empresa_municipal_de_gastronomía_ssptus__ueb_restaurante_omnibus_astro,Empresa Municipal de gastronomía Ssptus. UEB Restaurante Omnibus ASTRO,,ext.partner.267,,base.main_company
+ext.contract.empresa_municipal_de_gastronomía_ssptus__ueb_café_central,Empresa Municipal de gastronomía Ssptus. UEB Café Central,,ext.partner.216,,base.main_company
+ext.contract.sociedad_mercantil_tecno_electricidad_s_u_r_l,Sociedad Mercantil Tecno-Electricidad S.U.R:L.,,ext.partner.556,,base.main_company
+ext.contract.empresa_municipal_de_gastronomía_ssptus__ueb_restaurante_1514,Empresa Municipal de Gastronomía Ssptus. UEB Restaurante 1514,,ext.partner.289,,base.main_company
+ext.contract.empresa_municipal_de_gastronomía_ssptus__ueb_complejo_servicios_garaita,Empresa Municipal de Gastronomía Ssptus. UEB Complejo Servicios Garaita,,ext.partner.208,,base.main_company
+ext.contract.empresa_municipal_de_gastronomía_ssptus__ueb_mar_y_cielo,Empresa Municipal de Gastronomía Ssptus. UEB Mar y Cielo,,ext.partner.719,,base.main_company
+ext.contract.mpm_dms_conformados_d_alambre_srl,MPM DMS Conformados D´Alambre SRL,,ext.partner.305,,base.main_company
+ext.contract.emga__ueb_restaurante_el_pensamiento,EMGA. UEB Restaurante El Pensamiento,,ext.partner.253,,base.main_company
+ext.contract.mpm_la_familia_srl,MPM La Familia SRL,,ext.partner.640,,base.main_company
+ext.contract.mipyme_sonido_iré_srl,MIPYME Sonido Iré SRL,,ext.partner.362,,base.main_company
+ext.contract.pdl_maiquel_bello_hernández,PDL Maiquel Bello Hernández,,ext.partner.249,,base.main_company
+ext.contract.mipyme_salón_p_p_surl,MIPYME Salón P&P SURL,,ext.partner.142,,base.main_company
+ext.contract.tcp_yeinery_cruz_bernal,TCP Yeinery Cruz Bernal,,ext.partner.721,,base.main_company
+ext.contract.mipyme_el_bohemio_srl,MIPYME El Bohemio SRL,,ext.partner.272,,base.main_company
+ext.contract.mipyme_belsay_surl,MIPYME BELSAY SURL,,ext.partner.659,,base.main_company
+ext.contract.fmc,FMC,,ext.partner.594,,base.main_company
+ext.contract.cpa_ramón_puerta_peña,CPA Ramón Puerta Peña,,ext.partner.569,,base.main_company
+ext.contract.ecmss_ueb_constructora_no_3_obras_trinidad,ECMSS UEB Constructora No.3 Obras Trinidad,,ext.partner.326,,base.main_company
+ext.contract.empresa_municipal_servicios_comunales_ssptus,Empresa Municipal Servicios Comunales Ssptus,,ext.partner.99,,base.main_company
+ext.contract.tcp_luis_ernesto_brunet_pérez,TCP Luis Ernesto Brunet Pérez,,ext.partner.755,,base.main_company
+ext.contract.pdl_pan_de_paseo,PDL Pan de Paseo,,ext.partner.701,,base.main_company
+ext.contract.tcp_agnié_fernández_gonzález,TCP Agnié Fernández González,,ext.partner.763,,base.main_company
+ext.contract.panelc_ssptus_surl,PANELC Ssptus SURL,,ext.partner.760,,base.main_company
+ext.contract.confort_construcciones__surl,Confort Construcciones  SURL,,ext.partner.761,,base.main_company
+ext.contract.complejomix_detalles___srl,ComplejoMix Detalles   SRL,,ext.partner.762,,base.main_company
+ext.contract.mpm_369_reformas_y_decoraciones_srl,MPM 369 Reformas y Decoraciones SRL,,ext.partner.793,,base.main_company
+ext.contract.tcp_anisley_garcía_romero________salón_d_sara,TCP Anisley García Romero       (Salón D´Sara),,ext.partner.720,,base.main_company
+ext.contract.sociedad_mercantil_m_h_santander_srl,Sociedad Mercantil M&H Santander SRL,,ext.partner.727,,base.main_company
+ext.contract.pdl__confecciones_conde,"PDL ""Confecciones Conde""",,ext.partner.796,,base.main_company
+ext.contract.2800_001_2021,2800.001.2021,2800.001.2021,ext.partner.394,Ctto Marco,base.main_company
+ext.contract.s_01,S 01,S 01,ext.partner.394,Cambio de Precios,base.main_company
+ext.contract.ce_01,CE 01,CE 01,ext.partner.394,Procesamiento de Datos Versat,base.main_company
+ext.contract.ce_02,CE 02,CE 02,ext.partner.394,Licencia Segurmatica,base.main_company
+ext.contract.ce_03,CE 03,CE 03,ext.partner.394,Soporte Segurmatica,base.main_company
+ext.contract.ce_04,CE 04,CE 04,ext.partner.394,Procesamiento de Datos Versat,base.main_company
+ext.contract.ce_05,CE 05,CE 05,ext.partner.394,PSI,base.main_company
+ext.contract.ce_06,CE 06,CE 06,ext.partner.394,Procesamiento de Datos Versat,base.main_company
+ext.contract.ce_07,CE 07,CE 07,ext.partner.394,Licencia Segurmatica,base.main_company
+ext.contract.ce_08,CE 08,CE 08,ext.partner.394,Soporte Segurmatica,base.main_company
+ext.contract.ce_09,CE 09,CE 09,ext.partner.394,Activacion Versat,base.main_company
+ext.contract.ce_010,CE 010,CE 010,ext.partner.394,Asesoramiento PSI,base.main_company
+ext.contract.ce_011,CE 011,CE 011,ext.partner.394,Procesamiento versat (Anual),base.main_company
+ext.contract.s01_ce_09,S01 CE 09,S01 CE 09,ext.partner.394,Cambio de Precios,base.main_company
+ext.contract.ce_012,CE 012,CE 012,ext.partner.394,Licencia  y soporte AV,base.main_company
+ext.contract.2800_002_2021,2800.002.2021,2800.002.2021,ext.partner.48,Ctto Marco,base.main_company
+ext.contract.s01_ce_001,S01 CE 001,S01 CE 001,ext.partner.48,Cambio de Precios,base.main_company
+ext.contract.ce_002,CE 002,CE 002,ext.partner.48,Procesamiento de Datos Versat,base.main_company
+ext.contract.ce_003,CE 003,CE 003,ext.partner.48,Suscripcion Fastos,base.main_company
+ext.contract.ce_004,CE 004,CE 004,ext.partner.48,Soporte Fastos,base.main_company
+ext.contract.ce_005,CE 005,CE 005,ext.partner.48,Soporte Myros,base.main_company
+ext.contract.ce_006,CE 006,CE 006,ext.partner.48,Suscripción Energux,base.main_company
+ext.contract.ce_007,CE 007,CE 007,ext.partner.48,Soporte Energux,base.main_company
+ext.contract.ce_008,CE 008,CE 008,ext.partner.48,Asesoramiento PSI,base.main_company
+ext.contract.ce_009,CE 009,CE 009,ext.partner.48,Desarrollo Software a la Medida. CR,base.main_company
+ext.contract.ce_013,CE 013,CE 013,ext.partner.48,Suscripción y soporte Fastos,base.main_company
+ext.contract.ce_014,CE 014,CE 014,ext.partner.48,Suscripción y soporte Energux,base.main_company
+ext.contract.ce_015,CE 015,CE 015,ext.partner.48,Suscripción y soporte Myros,base.main_company
+ext.contract.2800_003_2021,2800.003.2021,2800.003.2021,ext.partner.61,Ctto Marco,base.main_company
+ext.contract.s01_ce01,S01 CE01,S01 CE01,ext.partner.61,Cambio de Precios,base.main_company
+ext.contract.s01_ce_03,S01 CE 03,S01 CE 03,ext.partner.61,Cambio de precios de activacion,base.main_company
+ext.contract.2800_004_2021,2800.004.2021,2800.004.2021,ext.partner.241,Ctto Marco,base.main_company
+ext.contract.ce_001,CE 001,CE 001,ext.partner.241,Cobros Pendientes,base.main_company
+ext.contract.ce_016,CE 016,CE 016,ext.partner.241,Desarrollo Sitio Web (Hosting),base.main_company
+ext.contract.ce_017,CE 017,CE 017,ext.partner.241,Activación de Licencia y Soporte Versat,base.main_company
+ext.contract.ce_018,CE 018,CE 018,ext.partner.241,Suscripción y Soporte Energux,base.main_company
+ext.contract.ce_019,CE 019,CE 019,ext.partner.241,Procesamiento de Datos Versat,base.main_company
+ext.contract.ce_020,CE 020,CE 020,ext.partner.241,Licencia de Uso Segurmática,base.main_company
+ext.contract.ce_021,CE 021,CE 021,ext.partner.241,Redes Informáticas,base.main_company
+ext.contract.2800_005_2021,2800.005.2021,2800.005.2021,ext.partner.91,Ctto Marco,base.main_company
+ext.contract.s02_ce_001,S02 CE 001,S02 CE 001,ext.partner.91,Cancelar Servicio Soporte Versat,base.main_company
+ext.contract.s01_ce_008,S01 CE 008,S01 CE 008,ext.partner.91,Cambio de Precios,base.main_company
+ext.contract.2800_006_2021,2800.006.2021,2800.006.2021,ext.partner.20,Ctto Marco,base.main_company
+ext.contract.s_01_ce_01,S 01 CE 01,S 01 CE 01,ext.partner.20,Cambio de Precios,base.main_company
+ext.contract.ce_04_1,CE 04.1,CE 04.1,ext.partner.20,Asesoramiento PSI,base.main_company
+ext.contract.ce_10,CE 10,CE 10,ext.partner.20,Activación de Licencia Versat,base.main_company
+ext.contract.ce_11,CE 11,CE 11,ext.partner.20,Soporte Versat,base.main_company
+ext.contract.ce_12,CE 12,CE 12,ext.partner.20,Suscripción de Energux,base.main_company
+ext.contract.ce_13,CE 13,CE 13,ext.partner.20,Soporte de Energux,base.main_company
+ext.contract.ce_14,CE 14,CE 14,ext.partner.20,Asesoramiento PSI,base.main_company
+ext.contract.s_01_ce_10,S 01 CE 10,S 01 CE 10,ext.partner.20,Cambio de Precios de Licencias Versat,base.main_company
+ext.contract.ce_15,CE 15,CE 15,ext.partner.20,Licencia de Uso Segurmática,base.main_company
+ext.contract.ce_16,CE 16,CE 16,ext.partner.20,Procesamiento de Datos Versat,base.main_company
+ext.contract.ce_17,CE 17,CE 17,ext.partner.20,Asesoramiento PSI,base.main_company
+ext.contract.ce_18,CE 18,CE 18,ext.partner.20,Licencia de Uso Segurmática,base.main_company
+ext.contract.ce_19,CE 19,CE 19,ext.partner.20,Asesoramiento PSI,base.main_company
+ext.contract.ce_20,CE 20,CE 20,ext.partner.20,Asesoramiento PSI,base.main_company
+ext.contract.ce_21,CE 21,CE 21,ext.partner.20,Procesamiento de Datos Versat,base.main_company
+ext.contract.2800_007_2021,2800.007.2021,2800.007.2021,ext.partner.10,Ctto Marco,base.main_company
+ext.contract.2800_008_2021,2800.008.2021,2800.008.2021,ext.partner.325,Ctto Marco,base.main_company
+ext.contract.ce_022,CE 022,CE 022,ext.partner.325,Suscripción Energux,base.main_company
+ext.contract.ce_023,CE 023,CE 023,ext.partner.325,Suscripción Energux,base.main_company
+ext.contract.ce_024,CE 024,CE 024,ext.partner.325,Licencia Segurmatica,base.main_company
+ext.contract.ce_025,CE 025,CE 025,ext.partner.325,Redes Informáticas,base.main_company
+ext.contract.s1_ce12,S1 CE12,S1 CE12,ext.partner.325,Cancelar Servicio PD Versat,base.main_company
+ext.contract.ce_026,CE 026,CE 026,ext.partner.325,Soporte a Versat,base.main_company
+ext.contract.ce_027,CE 027,CE 027,ext.partner.325,Asesoramiento PSI,base.main_company
+ext.contract.s1_ce22,S1 CE22,S1 CE22,ext.partner.325,Cancelar Servicio Suscripción Energux,base.main_company
+ext.contract.s1_ce23,S1 CE23,S1 CE23,ext.partner.325,Cancelar Servicio Suscripción Energux,base.main_company
+ext.contract.ce_028,CE 028,CE 028,ext.partner.325,Desarrollo Sitio Web,base.main_company
+ext.contract.ce_029,CE 029,CE 029,ext.partner.325,Procesamiento Datos Energux,base.main_company
+ext.contract.ce_030,CE 030,CE 030,ext.partner.325,,base.main_company
+ext.contract.ce_031,CE 031,CE 031,ext.partner.325,Asesoramiento a PSI,base.main_company
+ext.contract.ce_032,CE 032,CE 032,ext.partner.325,Licencia de Uso Segurmática,base.main_company
+ext.contract.ce_033,CE 033,CE 033,ext.partner.325,Redes Informáticas Webmaster,base.main_company
+ext.contract.ce_034,CE 034,CE 034,ext.partner.325,Licencia Segurmática,base.main_company
+ext.contract.ce_035,CE 035,CE 035,ext.partner.325,Soporte Segurmática,base.main_company
+ext.contract.2800_009_2021,2800.009.2021,2800.009.2021,ext.partner.450,Ctto Marco,base.main_company
+ext.contract.s_01_ce_04,S 01 CE 04,S 01 CE 04,ext.partner.450,Cambio de Precios,base.main_company
+ext.contract.s1_ce13,S1 CE13,S1 CE13,ext.partner.450,Cancelar Sevicio Soporte Myros,base.main_company
+ext.contract.s1_ce15,S1 CE15,S1 CE15,ext.partner.450,Cambio de Precio Activación Lic Versat,base.main_company
+ext.contract.2800_010_2021,2800.010.2021,2800.010.2021,ext.partner.476,Ctto Marco,base.main_company
+ext.contract.2800_011_2021,2800.011.2021,2800.011.2021,ext.partner.320,Ctto Marco,base.main_company
+ext.contract.ce_1,CE 1,CE 1,ext.partner.320,Cobros Pendientes,base.main_company
+ext.contract.s_01_a_ce_01,S 01 a CE 01,S 01 a CE 01,ext.partner.320,Cambio de Precios,base.main_company
+ext.contract.s_01_a_ce_09,S 01 a CE 09,S 01 a CE 09,ext.partner.320,Suspención de redes Informáticas,base.main_company
+ext.contract.2800_012_2021,2800.012.2021,2800.012.2021,ext.partner.124,Ctto Marco,base.main_company
+ext.contract.2800_013_2021,2800.013.2021,2800.013.2021,ext.partner.136,Ctto Marco,base.main_company
+ext.contract.ce08,CE08,CE08,ext.partner.136,Activación de Licencia y Soporte Versat,base.main_company
+ext.contract.2800_014_2021,2800.014.2021,2800.014.2021,ext.partner.109,Ctto Marco,base.main_company
+ext.contract.2800_015_2021,2800.015.2021,2800.015.2021,ext.partner.9,Ctto Marco,base.main_company
+ext.contract.2800_016_2021,2800.016.2021,2800.016.2021,ext.partner.213,Ctto Marco,base.main_company
+ext.contract.2800_017_2021,2800.017.2021,2800.017.2021,ext.partner.160,Ctto Marco,base.main_company
+ext.contract.2800_018_2021,2800.018.2021,2800.018.2021,ext.partner.271,Ctto Marco,base.main_company
+ext.contract.2800_019_2021,2800.019.2021,2800.019.2021,ext.partner.281,Ctto Marco,base.main_company
+ext.contract.2800_020_2021,2800.020.2021,2800.020.2021,ext.partner.51,Ctto Marco,base.main_company
+ext.contract.2800_021_2021,2800.021.2021,2800.021.2021,ext.partner.133,Ctto Marco,base.main_company
+ext.contract.s01_ce11,S01 CE11,S01 CE11,ext.partner.133,Cambio de Precio,base.main_company
+ext.contract.2800_022_2021,2800.022.2021,2800.022.2021,ext.partner.181,Ctto Marco,base.main_company
+ext.contract.s_01_ce_13,S 01 CE 13,S 01 CE 13,ext.partner.181,Cambio de Precios,base.main_company
+ext.contract.s1_ce14,S1 CE14,S1 CE14,ext.partner.181,Cancelar Ctto PD Sist Operat,base.main_company
+ext.contract.2800_023_2021,2800.023.2021,2800.023.2021,ext.partner.492,Ctto Marco,base.main_company
+ext.contract.s_01_ce_03,S 01 CE 03,S 01 CE 03,ext.partner.492,Cambio de precios de activacion,base.main_company
+ext.contract.2800_024_2021,2800.024.2021,2800.024.2021,ext.partner.219,Ctto Marco,base.main_company
+ext.contract.2800_025_2021,2800.025.2021,2800.025.2021,ext.partner.295,Ctto Marco,base.main_company
+ext.contract.s01_ce_011,S01 CE 011,S01 CE 011,ext.partner.295,,base.main_company
+ext.contract.s_01_ce_016,S 01 CE 016,S 01 CE 016,ext.partner.295,,base.main_company
+ext.contract.2800_026_2021,2800.026.2021,2800.026.2021,ext.partner.306,Ctto Marco,base.main_company
+ext.contract.s_01_ce_05,S 01 CE 05,S 01 CE 05,ext.partner.306,Cambio de Precios Activac Licencia,base.main_company
+ext.contract.2800_028_2021,2800.028.2021,2800.028.2021,ext.partner.262,Ctto Marco,base.main_company
+ext.contract.2800_029_2021,2800.029.2021,2800.029.2021,ext.partner.58,Ctto Marco,base.main_company
+ext.contract.s1_ce_01,S1 CE 01,S1 CE 01,ext.partner.58,Cambio de Precios,base.main_company
+ext.contract.2800_030_2021,2800.030.2021,2800.030.2021,ext.partner.153,Ctto Marco,base.main_company
+ext.contract.2800_031_2021,2800.031.2021,2800.031.2021,ext.partner.80,Ctto Marco,base.main_company
+ext.contract.2800_032_2021,2800.032.2021,2800.032.2021,ext.partner.506,Ctto Marco,base.main_company
+ext.contract.s01_ce011,S01 CE011,S01 CE011,ext.partner.506,Cambio de precios,base.main_company
+ext.contract.s01_ce_017,S01 CE 017,S01 CE 017,ext.partner.506,Supl. Eliminando los cobros del proc. de Poli I,base.main_company
+ext.contract.2800_033_2021,2800.033.2021,2800.033.2021,ext.partner.432,Ctto Marco,base.main_company
+ext.contract.s01ce01,S01CE01,S01CE01,ext.partner.432,Cambio de precios,base.main_company
+ext.contract.2800_034_2021,2800.034.2021,2800.034.2021,ext.partner.211,Ctto Marco,base.main_company
+ext.contract.2800_035_2021,2800.035.2021,2800.035.2021,ext.partner.301,Ctto Marco,base.main_company
+ext.contract.2800_036_2021,2800.036.2021,2800.036.2021,ext.partner.422,Ctto Marco,base.main_company
+ext.contract.2800_037_2021,2800.037.2021,2800.037.2021,ext.partner.486,Ctto Marco,base.main_company
+ext.contract.2800_038_2021,2800.038.2021,2800.038.2021,ext.partner.218,Ctto Marco,base.main_company
+ext.contract.2800_039_2021,2800.039.2021,2800.039.2021,ext.partner.120,Ctto Marco,base.main_company
+ext.contract.2800_040_2021,2800.040.2021,2800.040.2021,ext.partner.354,Ctto Marco,base.main_company
+ext.contract.2800_041_2021,2800.041.2021,2800.041.2021,ext.partner.419,Ctto Marco,base.main_company
+ext.contract.2800_042_2021,2800.042.2021,2800.042.2021,ext.partner.197,Ctto Marco,base.main_company
+ext.contract.2800_043_2021,2800.043.2021,2800.043.2021,ext.partner.150,Ctto Marco,base.main_company
+ext.contract.2800_044_2021,2800.044.2021,2800.044.2021,ext.partner.177,Ctto Marco,base.main_company
+ext.contract.2800_046_2021,2800.046.2021,2800.046.2021,ext.partner.236,Ctto Marco,base.main_company
+ext.contract.2800_047_2021,2800.047.2021,2800.047.2021,ext.partner.237,Ctto Marco,base.main_company
+ext.contract.2800_049_2021,2800.049.2021,2800.049.2021,ext.partner.247,Ctto Marco,base.main_company
+ext.contract.s1_ce4,S1 CE4,S1 CE4,ext.partner.247,Cambio de Precio,base.main_company
+ext.contract.2800_050_2021,2800.050.2021,2800.050.2021,ext.partner.157,Ctto Marco,base.main_company
+ext.contract.2800_051_2021,2800.051.2021,2800.051.2021,ext.partner.484,Ctto Marco,base.main_company
+ext.contract.2800_053_2021,2800.053.2021,2800.053.2021,ext.partner.401,Ctto Marco,base.main_company
+ext.contract.2800_054_2021,2800.054.2021,2800.054.2021,ext.partner.545,Ctto Marco,base.main_company
+ext.contract.2800_055_2021,2800.055.2021,2800.055.2021,ext.partner.345,Ctto Marco,base.main_company
+ext.contract.2800_056_2021,2800.056.2021,2800.056.2021,ext.partner.509,Ctto Marco,base.main_company
+ext.contract.2800_057_2021,2800.057.2021,2800.057.2021,ext.partner.504,Ctto Marco,base.main_company
+ext.contract.2800_058_2021,2800.058.2021,2800.058.2021,ext.partner.460,Ctto Marco,base.main_company
+ext.contract.s01_ce_04,S01 CE 04,S01 CE 04,ext.partner.460,Cambio de precios de activacion,base.main_company
+ext.contract.2800_059_2021,2800.059.2021,2800.059.2021,ext.partner.448,Ctto Marco LS,base.main_company
+ext.contract.2800_060_2021,2800.060.2021,2800.060.2021,ext.partner.423,Ctto Marco,base.main_company
+ext.contract.2800_061_2021,2800.061.2021,2800.061.2021,ext.partner.503,Ctto Marco,base.main_company
+ext.contract.2800_062_2021,2800.062.2021,2800.062.2021,ext.partner.495,Ctto Marco,base.main_company
+ext.contract.2800_064_2021,2800.064.2021,2800.064.2021,ext.partner.127,Ctto Marco,base.main_company
+ext.contract.ce01,CE01,CE01,ext.partner.127,Cobros Pendientes,base.main_company
+ext.contract.ce11,CE11,CE11,ext.partner.127,Disponibilidad CGM,base.main_company
+ext.contract.2800_065_2021,2800.065.2021,2800.065.2021,ext.partner.381,Ctto Marco,base.main_company
+ext.contract.2800_066_2021,2800.066.2021,2800.066.2021,ext.partner.207,Ctto Marco,base.main_company
+ext.contract.2800_067_2021,2800.067.2021,2800.067.2021,ext.partner.49,Ctto Marco,base.main_company
+ext.contract.2800_068_2021,2800.068.2021,2800.068.2021,ext.partner.365,Ctto Marco,base.main_company
+ext.contract.2800_069_2021,2800.069.2021,2800.069.2021,ext.partner.203,Ctto Marco,base.main_company
+ext.contract.2800_070_2021,2800.070.2021,2800.070.2021,ext.partner.121,Ctto Marco,base.main_company
+ext.contract.2800_071_2021,2800.071.2021,2800.071.2021,ext.partner.77,Ctto Marco,base.main_company
+ext.contract.s02_ce01,S02 CE01,S02 CE01,ext.partner.77,,base.main_company
+ext.contract.s01_ce14,S01 CE14,S01 CE14,ext.partner.77,Disponibilidad CGM,base.main_company
+ext.contract.2800_072_2021,2800.072.2021,2800.072.2021,ext.partner.487,Ctto Marco,base.main_company
+ext.contract.2800_073_2021,2800.073.2021,2800.073.2021,ext.partner.233,Ctto Marco,base.main_company
+ext.contract.2800_075_2021,2800.075.2021,2800.075.2021,ext.partner.528,Ctto Marco,base.main_company
+ext.contract.2800_076_2021,2800.076.2021,2800.076.2021,ext.partner.304,Ctto Marco,base.main_company
+ext.contract.2800_077_2021,2800.077.2021,2800.077.2021,ext.partner.513,Ctto Marco,base.main_company
+ext.contract.2800_078_2021,2800.078.2021,2800.078.2021,ext.partner.145,Ctto Marco,base.main_company
+ext.contract.s_01_ce_001,S 01 CE 001,S 01 CE 001,ext.partner.145,Cambio de Precios,base.main_company
+ext.contract.s_01_ce_003,S 01 CE 003,S 01 CE 003,ext.partner.145,Cambio precio Activ Lic Versat,base.main_company
+ext.contract.2800_079_2021,2800.079.2021,2800.079.2021,ext.partner.477,Ctto Marco,base.main_company
+ext.contract.2800_080_2021,2800.080.2021,2800.080.2021,ext.partner.541,Ctto Marco,base.main_company
+ext.contract.2800_082_2021,2800.082.2021,2800.082.2021,ext.partner.59,Ctto Marco,base.main_company
+ext.contract.ce_013_1,CE 013-1,CE 013-1,ext.partner.59,Asesoramiento PSI,base.main_company
+ext.contract.2800_083_2021,2800.083.2021,2800.083.2021,ext.partner.220,Ctto Marco,base.main_company
+ext.contract.2800_084_2021,2800.084.2021,2800.084.2021,ext.partner.527,Ctto Marco,base.main_company
+ext.contract.s_01_ce01,S 01 CE01,S 01 CE01,ext.partner.527,Cambio de Precios,base.main_company
+ext.contract.ce05,CE05,CE05,ext.partner.527,Suscripcion Energux,base.main_company
+ext.contract.2800_085_2021,2800.085.2021,2800.085.2021,ext.partner.3,Ctto Marco,base.main_company
+ext.contract.s001_ce_001,S001 CE 001,S001 CE 001,ext.partner.3,Cambio de Precios,base.main_company
+ext.contract.2800_086_2021,2800.086.2021,2800.086.2021,ext.partner.526,Ctto Marco,base.main_company
+ext.contract.s_01_ce_002,S 01 CE 002,S 01 CE 002,ext.partner.526,Cambio de Precio Activación Lic Versat,base.main_company
+ext.contract.2800_087_2021,2800.087.2021,2800.087.2021,ext.partner.455,Ctto Marco,base.main_company
+ext.contract.ce02,CE02,CE02,ext.partner.455,Procesamiento Versat,base.main_company
+ext.contract.2800_088_2021,2800.088.2021,2800.088.2021,ext.partner.300,Ctto Marco,base.main_company
+ext.contract.2800_089_2021,2800.089.2021,2800.089.2021,ext.partner.256,Ctto Marco,base.main_company
+ext.contract.2800_090_2021,2800.090.2021,2800.090.2021,ext.partner.514,Ctto Marco,base.main_company
+ext.contract.2800_091_2021,2800.091.2021,2800.091.2021,ext.partner.284,Ctto Marco,base.main_company
+ext.contract.2800_092_2021,2800.092.2021,2800.092.2021,ext.partner.512,Ctto Marco,base.main_company
+ext.contract.2800_093_2021,2800.093.2021,2800.093.2021,ext.partner.72,Ctto Marco,base.main_company
+ext.contract.2800_094_2021,2800.094.2021,2800.094.2021,ext.partner.234,Ctto Marco,base.main_company
+ext.contract.2800_095_2021,2800.095.2021,2800.095.2021,ext.partner.499,Ctto Marco,base.main_company
+ext.contract.2800_097_2021,2800.097.2021,2800.097.2021,ext.partner.369,Ctto Marco,base.main_company
+ext.contract.s01_ce_02,S01 CE 02,S01 CE 02,ext.partner.369,Cambio de precios,base.main_company
+ext.contract.2800_098_2021,2800.098.2021,2800.098.2021,ext.partner.78,Ctto Marco,base.main_company
+ext.contract.2800_099_2021,2800.099.2021,2800.099.2021,ext.partner.439,Ctto Marco,base.main_company
+ext.contract.2800_100_2021,2800.100.2021,2800.100.2021,ext.partner.490,Ctto Marco,base.main_company
+ext.contract.2800_101_2021,2800.101.2021,2800.101.2021,ext.partner.32,Ctto Marco,base.main_company
+ext.contract.2800_102_2021,2800.102.2021,2800.102.2021,ext.partner.176,Ctto Marco,base.main_company
+ext.contract.2800_103_2021,2800.103.2021,2800.103.2021,ext.partner.297,Ctto Marco,base.main_company
+ext.contract.2800_104_2021,2800.104.2021,2800.104.2021,ext.partner.29,Ctto Marco,base.main_company
+ext.contract.2800_105_2021,2800.105.2021,2800.105.2021,ext.partner.507,Ctto Marco,base.main_company
+ext.contract.2800_106_2021,2800.106.2021,2800.106.2021,ext.partner.501,Ctto Marco,base.main_company
+ext.contract.2800_107_2021,2800.107.2021,2800.107.2021,ext.partner.53,Ctto Marco,base.main_company
+ext.contract.2800_109_2021,2800.109.2021,2800.109.2021,ext.partner.62,Ctto Marco,base.main_company
+ext.contract.2800_110_2021,2800.110.2021,2800.110.2021,ext.partner.66,Ctto Marco,base.main_company
+ext.contract.2800_111_2021,2800.111.2021,2800.111.2021,ext.partner.36,Ctto Marco,base.main_company
+ext.contract.2800_112_2021,2800.112.2021,2800.112.2021,ext.partner.263,Ctto Marco,base.main_company
+ext.contract.2800_113_2021,2800.113.2021,2800.113.2021,ext.partner.544,Ctto Marco,base.main_company
+ext.contract.2800_114_2021,2800.114.2021,2800.114.2021,ext.partner.291,Ctto Marco,base.main_company
+ext.contract.2800_115_2021,2800.115.2021,2800.115.2021,ext.partner.525,Ctto Marco,base.main_company
+ext.contract.2800_116_2021,2800.116.2021,2800.116.2021,ext.partner.420,Ctto Marco,base.main_company
+ext.contract.2800_117_2021,2800.117.2021,2800.117.2021,ext.partner.491,Ctto Marco,base.main_company
+ext.contract.2800_118_2021,2800.118.2021,2800.118.2021,ext.partner.357,Ctto Marco,base.main_company
+ext.contract.s01_al_ce_01,S01 al CE 01,S01 al CE 01,ext.partner.357,Cambio de Precios,base.main_company
+ext.contract.02,02,02,ext.partner.357,Suscripción y Soporte EPAL,base.main_company
+ext.contract.2800_119_2021,2800.119.2021,2800.119.2021,ext.partner.116,Ctto Marco,base.main_company
+ext.contract.2800_121_2021,2800.121.2021,2800.121.2021,ext.partner.210,Ctto Marco,base.main_company
+ext.contract.2800_122_2021,2800.122.2021,2800.122.2021,ext.partner.227,Ctto Marco,base.main_company
+ext.contract.2800_123_2021,2800.123.2021,2800.123.2021,ext.partner.110,Ctto Marco,base.main_company
+ext.contract.2800_125_2021,2800.125.2021,2800.125.2021,ext.partner.85,Ctto Marco,base.main_company
+ext.contract.2800_126_2021,2800.126.2021,2800.126.2021,ext.partner.99,Ctto Marco,base.main_company
+ext.contract.2800_127_2021,2800.127.2021,2800.127.2021,ext.partner.198,Ctto Marco,base.main_company
+ext.contract.s1ce1,S1CE1,S1CE1,ext.partner.198,Cancelar Servicio Soporte Versat,base.main_company
+ext.contract.2800_128_2021,2800.128.2021,2800.128.2021,ext.partner.33,Ctto Marco,base.main_company
+ext.contract.2800_129_2021,2800.129.2021,2800.129.2021,ext.partner.435,Ctto Marco,base.main_company
+ext.contract.2800_130_2021,2800.130.2021,2800.130.2021,ext.partner.414,Ctto Marco,base.main_company
+ext.contract.s01_al_ce_02,S01 al CE 02,S01 al CE 02,ext.partner.414,Cambio de Precios,base.main_company
+ext.contract.2800_131_2021,2800.131.2021,2800.131.2021,ext.partner.277,Ctto Marco,base.main_company
+ext.contract.2800_132_2021,2800.132.2021,2800.132.2021,ext.partner.331,Ctto Marco,base.main_company
+ext.contract.2800_133_2021,2800.133.2021,2800.133.2021,ext.partner.195,Ctto Marco,base.main_company
+ext.contract.2800_134_2021,2800.134.2021,2800.134.2021,ext.partner.415,Ctto Marco,base.main_company
+ext.contract.2800_135_2021,2800.135.2021,2800.135.2021,ext.partner.245,Ctto Marco,base.main_company
+ext.contract.s1ce2,S1CE2,S1CE2,ext.partner.245,Cambio precio,base.main_company
+ext.contract.2800_138_2021,2800.138.2021,2800.138.2021,ext.partner.547,Ctto Marco,base.main_company
+ext.contract.s1ce3,S1CE3,S1CE3,ext.partner.547,Cambio de Precio Activación Lic Versat,base.main_company
+ext.contract.2800_139_2021,2800.139.2021,2800.139.2021,ext.partner.348,Ctto Marco,base.main_company
+ext.contract.2800_140_2021,2800.140.2021,2800.140.2021,ext.partner.549,Ctto Marco,base.main_company
+ext.contract.2800_142_2021,2800.142.2021,2800.142.2021,ext.partner.366,Ctto Marco,base.main_company
+ext.contract.2800_143_2021,2800.143.2021,2800.143.2021,ext.partner.548,Ctto Marco,base.main_company
+ext.contract.2800_144_2021,2800.144.2021,2800.144.2021,ext.partner.212,Ctto Marco,base.main_company
+ext.contract.s01_ctto_marco,S01 Ctto Marco,S01 Ctto Marco,ext.partner.212,Terminación,base.main_company
+ext.contract.2800_146_2021,2800.146.2021,2800.146.2021,ext.partner.269,Ctto Marco,base.main_company
+ext.contract.suplemento_1_ce_07,Suplemento 1 CE 07,Suplemento 1 CE 07,ext.partner.269,Cambio Precio,base.main_company
+ext.contract.2800_147_2021,2800.147.2021,2800.147.2021,ext.partner.510,Ctto Marco,base.main_company
+ext.contract.sup_01_ce02,Sup 01 CE02,Sup 01 CE02,ext.partner.510,cambio de precio,base.main_company
+ext.contract.2800_148_2021,2800.148.2021,2800.148.2021,ext.partner.117,Ctto Marco,base.main_company
+ext.contract.2800_151_2021,2800.151.2021,2800.151.2021,ext.partner.95,Ctto Marco,base.main_company
+ext.contract.2800_001_2022,2800.001.2022 - Direccion Municipal Cultura y Arte Cabaiguán,2800.001.2022,ext.partner.438,Contrato Marco,base.main_company
+ext.contract.direccion_municipal_cultura_y_arte_cabaiguán,Direccion Municipal Cultura y Arte Cabaiguán,,ext.partner.438,Acuerdo Terminacion,base.main_company
+ext.contract.2800_002_2022,2800.002.2022 - Asociación Nac. de Economistas y Contadores de Cuba (ANEC),2800.002.2022,ext.partner.248,Contrato Marco,base.main_company
+ext.contract.sup01_ce001,Sup01 CE001 - Asociación Nac. de Economistas y Contadores de Cuba (ANEC),Sup01 CE001,ext.partner.248,Cambio de Precio,base.main_company
+ext.contract.2800_003_2022,2800.003.2022 - CCS Humberto Carmenate Meneses,2800.003.2022,ext.partner.515,Contrato Marco,base.main_company
+ext.contract.2800_004_2022,2800.004.2022 - UEB Dirección Provincial de Seguros Sancti Spíritus,2800.004.2022,ext.partner.550,Contrato Marco,base.main_company
+ext.contract.ueb_dirección_provincial_de_seguros_sancti_spíritus,UEB Dirección Provincial de Seguros Sancti Spíritus,,ext.partner.550,Acuerdo Terminacion,base.main_company
+ext.contract.2800_005_2022,"2800.005.2022 - Soc.Merc.Consultoría Económica, CANEC S.A., Sucursal S.S",2800.005.2022,ext.partner.34,Contrato Marco,base.main_company
+ext.contract.2800_006_2022,2800.006.2022 - AEI Contrucciones Trinidad,2800.006.2022,ext.partner.551,Contrato Marco,base.main_company
+ext.contract.2800_007_2022,2800.007.2022 - Soc. Merc. O+2 S.R.L.,2800.007.2022,ext.partner.552,Contrato Marco,base.main_company
+ext.contract.ce1,CE1 - Soc. Merc. O+2 S.R.L.,CE1,ext.partner.552,TCP,base.main_company
+ext.contract.ce2,CE2 - Soc. Merc. O+2 S.R.L.,CE2,ext.partner.552,"Licencia, Activacion y Soporte OS Versat MIPYME",base.main_company
+ext.contract.ce3,CE3 - Soc. Merc. O+2 S.R.L.,CE3,ext.partner.552,Servicios Iniciales Versat MIPYME,base.main_company
+ext.contract.sup01_ce002,Sup01 CE002 - Soc. Merc. O+2 S.R.L.,Sup01 CE002,ext.partner.552,Cambio precio licencia,base.main_company
+ext.contract.soc__merc__o_2_s_r_l,Soc. Merc. O+2 S.R.L.,,ext.partner.552,Acuerdo Terminacion,base.main_company
+ext.contract.2800_008_2022,"2800.008.2022 - Empresa Cubataxi, UEB Taxis Sancti Spiritus",2800.008.2022,ext.partner.255,Contrato Marco,base.main_company
+ext.contract.empresa_cubataxi__ueb_taxis_sancti_spiritus,"Empresa Cubataxi, UEB Taxis Sancti Spiritus",,ext.partner.255,Acuerdo Terminacion,base.main_company
+ext.contract.2800_009_2022,2800.009.2022 - Unidad Estatal de Trafico SS,2800.009.2022,ext.partner.35,Contrato Marco,base.main_company
+ext.contract.2800_010_2022,2800.010.2022 - Contraloria General de la Republica,2800.010.2022,ext.partner.74,Contrato Marco,base.main_company
+ext.contract.2800_011_2022,2800.011.2022 - Oficina del Conservador de la Ciudad Trinidad y el Valle de los Ingenios,2800.011.2022,ext.partner.16,Contrato Marco,base.main_company
+ext.contract.oficina_del_conservador_de_la_ciudad_trinidad_y_el_valle_de_los_ingenios,Oficina del Conservador de la Ciudad Trinidad y el Valle de los Ingenios,,ext.partner.16,Acuerdo Terminacion,base.main_company
+ext.contract.2800_012_2022,2800.012.2022 - Empresa de Logística AZUMAT Sucursal Sancti Spíritus,2800.012.2022,ext.partner.519,Contrato Marco,base.main_company
+ext.contract.2800_013_2022,2800.013.2022 - Mediana Empresa ECOGESTA,2800.013.2022,ext.partner.553,Contrato Marco,base.main_company
+ext.contract.mediana_empresa_ecogesta,Mediana Empresa ECOGESTA,,ext.partner.553,Acuerdo Terminacion,base.main_company
+ext.contract.2800_014_2022,2800.014.2022 - Asociación de Combatientes de la Revolución Cubana en Sancti Spíritus,2800.014.2022,ext.partner.555,Contrato Marco,base.main_company
+ext.contract.2800_015_2022,2800.015.2022 - UPR Unidad Municipal de Apoyo a la Actividad Cultural Fomento,2800.015.2022,ext.partner.505,Contrato Marco,base.main_company
+ext.contract.upr_unidad_municipal_de_apoyo_a_la_actividad_cultural_fomento,UPR Unidad Municipal de Apoyo a la Actividad Cultural Fomento,,ext.partner.505,Acuerdo Terminacion,base.main_company
+ext.contract.2800_016_2022,2800.016.2022 - Dirección Provincial Transporte Sancti Spíritus,2800.016.2022,ext.partner.215,Contrato Marco,base.main_company
+ext.contract.sup_01_ce1,Sup 01 CE1 - Dirección Provincial Transporte Sancti Spíritus,Sup 01 CE1,ext.partner.215,Cambio de precio,base.main_company
+ext.contract.2800_017_2022,2800.017.2022 - Sociedad Mercantil Tecno-Electricidad S.U.R:L.,2800.017.2022,ext.partner.556,Contrato Marco,base.main_company
+ext.contract.s1_ce1,S1 CE1 - Sociedad Mercantil Tecno-Electricidad S.U.R:L.,S1 CE1,ext.partner.556,Cambio precio Activacion Lic Versat,base.main_company
+ext.contract.2800_018_2022,2800.018.2022 - Sociedad Mercantil Shepel S.U.R.L.,2800.018.2022,ext.partner.557,Contrato Marco,base.main_company
+ext.contract.sociedad_mercantil_shepel_s_u_r_l,Sociedad Mercantil Shepel S.U.R.L.,,ext.partner.557,Acuerdo Terminacion,base.main_company
+ext.contract.2800_019_2022,2800.019.2022 - Dirección Provincial Bufetes Colectivos,2800.019.2022,ext.partner.417,Contrato Marco,base.main_company
+ext.contract.2800_020_2022,2800.020.2022 - Unidad Básica Comercial,2800.020.2022,ext.partner.298,Contrato Marco,base.main_company
+ext.contract.unidad_básica_comercial,Unidad Básica Comercial,,ext.partner.298,Acuerdo Terminacion,base.main_company
+ext.contract.2800_021_2022,2800.021.2022 - Centro Medico Psicopedagogico,2800.021.2022,ext.partner.444,Contrato Marco,base.main_company
+ext.contract.centro_medico_psicopedagogico,Centro Medico Psicopedagogico,,ext.partner.444,Acuerdo Terminacion,base.main_company
+ext.contract.2800_022_2022,"2800.022.2022 - Empresa Mcipal de Comercio y Gastronomia , UEB Restaurante Guamuhaya",2800.022.2022,ext.partner.558,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia___ueb_restaurante_guamuhaya,"Empresa Mcipal de Comercio y Gastronomia , UEB Restaurante Guamuhaya",,ext.partner.558,Acuerdo Terminacion,base.main_company
+ext.contract.2800_023_2022,"2800.023.2022 - Empresa Mcipal de Comercio y Gastronomia, UEB La Arboleda",2800.023.2022,ext.partner.559,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia__ueb_la_arboleda,"Empresa Mcipal de Comercio y Gastronomia, UEB La Arboleda",,ext.partner.559,Acuerdo Terminacion,base.main_company
+ext.contract.2800_024_2022,"2800.024.2022 - Empresa Mcipal de Comercio y Gastronomia,UEB Mixta Condado",2800.024.2022,ext.partner.560,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia_ueb_mixta_condado,"Empresa Mcipal de Comercio y Gastronomia,UEB Mixta Condado",,ext.partner.560,Acuerdo Terminación,base.main_company
+ext.contract.2800_025_2022,"2800.025.2022 - Empresa Mcipal de Comercio y Gastronomia,UEB Manaca Iznaga",2800.025.2022,ext.partner.561,Contrato Marco,base.main_company
+ext.contract.2800_026_2022,"2800.026.2022 - Empresa Mcipal de Comercio y Gastronomia, UEB Restaurante La Familia",2800.026.2022,ext.partner.562,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia__ueb_restaurante_la_familia,"Empresa Mcipal de Comercio y Gastronomia, UEB Restaurante La Familia",,ext.partner.562,Acuerdo Terminacion,base.main_company
+ext.contract.2800_027_2022,"2800.027.2022 - Empresa Transporte Escolar, UEB Sancti Spíritus",2800.027.2022,ext.partner.138,Contrato Marco,base.main_company
+ext.contract.empresa_transporte_escolar__ueb_sancti_spíritus,"Empresa Transporte Escolar, UEB Sancti Spíritus",,ext.partner.138,Acuerdo terminacion,base.main_company
+ext.contract.2800_028_2022,2800.028.2022 - Sociedad Mercantil ZEA S.U.R.L.,2800.028.2022,ext.partner.563,Contrato Marco,base.main_company
+ext.contract.s_1_ce_01,S 1 CE 01 - Sociedad Mercantil ZEA S.U.R.L.,S 1 CE 01,ext.partner.563,Cambio de precio Activ Versat,base.main_company
+ext.contract.sociedad_mercantil_zea_s_u_r_l,Sociedad Mercantil ZEA S.U.R.L.,,ext.partner.563,Acuerdo terminacion,base.main_company
+ext.contract.2800_029_2022,2800.029.2022 - Taller Mayor SURL,2800.029.2022,ext.partner.564,Contrato Marco,base.main_company
+ext.contract.taller_mayor_surl,Taller Mayor SURL,,ext.partner.564,Acuerdo Terminacion,base.main_company
+ext.contract.2800_030_2022,"2800.030.2022 - Empresa Mcipal de Comercio y Gastronomia, UEB El Porvenir",2800.030.2022,ext.partner.565,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia__ueb_el_porvenir,"Empresa Mcipal de Comercio y Gastronomia, UEB El Porvenir",,ext.partner.565,Acuerdo Terminacion,base.main_company
+ext.contract.2800_031_2022,2800.031.2022 - Empresa Campismo Popular Sancti Spíritus,2800.031.2022,ext.partner.14,Contrato Marco,base.main_company
+ext.contract.empresa_campismo_popular_sancti_spíritus,Empresa Campismo Popular Sancti Spíritus,,ext.partner.14,Acuerdo Terminacion,base.main_company
+ext.contract.2800_032_2022,2800.032.2022 - Sociedad Mercantil Ochito S.R.L.,2800.032.2022,ext.partner.566,Contrato Marco,base.main_company
+ext.contract.sociedad_mercantil_ochito_s_r_l,Sociedad Mercantil Ochito S.R.L.,,ext.partner.566,Acuerdo Terminacion,base.main_company
+ext.contract.2800_033_2022,2800.033.2022 - Sociedad Mercantil Tano L.A. S.R.L.,2800.033.2022,ext.partner.567,Contrato Marco,base.main_company
+ext.contract.sociedad_mercantil_tano_l_a__s_r_l,Sociedad Mercantil Tano L.A. S.R.L.,,ext.partner.567,Acuerdo Terminacion,base.main_company
+ext.contract.2800_034_2022,2800.034.2022 - Sociedad Mercantil RR Pintura Carnaval S.U.R.L.,2800.034.2022,ext.partner.568,Contrato Marco,base.main_company
+ext.contract.2800_035_2022,"2800.035.2022 - Empresa de Producciones Metalicas COMETAL, UEB Sancti Spíritus",2800.035.2022,ext.partner.466,Contrato Marco,base.main_company
+ext.contract.2800_036_2022,2800.036.2022 - Comité Provincial de la Unión de Jóvenes Comunistas UJC en Sancti Spíritus,2800.036.2022,ext.partner.413,Contrato Marco,base.main_company
+ext.contract.2800_037_2022,"2800.037.2022 - Empresa Taxis-Cuba, Agencia Sancti Spíritus",2800.037.2022,ext.partner.255,Contrato Marco,base.main_company
+ext.contract.s1_ce2,"S1 CE2 - Empresa Taxis-Cuba, Agencia Sancti Spíritus",S1 CE2,ext.partner.569,Cambio precio Activacion Lic Versat,base.main_company
+ext.contract.2800_038_2022,"2800.038.2022 - Empresa Mcipal de Comercio y Gastronomia, UEB Centro de Elaboracion Trinidad",2800.038.2022,ext.partner.570,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia__ueb_centro_de_elaboracion_trinidad,"Empresa Mcipal de Comercio y Gastronomia, UEB Centro de Elaboracion Trinidad",,ext.partner.570,Acuerdo Terminación,base.main_company
+ext.contract.2800_039_2022,"2800.039.2022 - Empresa Mcipal de Comercio y Gastronomia, UEB El Puerto",2800.039.2022,ext.partner.571,Contrato Marco,base.main_company
+ext.contract.2800_040_2022,"2800.040.2022 - Emp. Mcipal de Comercio y Gastronomia , UEB Mixta Caracusey",2800.040.2022,ext.partner.572,Contrato Marco,base.main_company
+ext.contract.emp__mcipal_de_comercio_y_gastronomia___ueb_mixta_caracusey,"Emp. Mcipal de Comercio y Gastronomia , UEB Mixta Caracusey",,ext.partner.572,Acuerdo Terminación,base.main_company
+ext.contract.2800_041_2022,2800.041.2022 - Sucursal Comercial Caracol Sancti Spiritus,2800.041.2022,ext.partner.573,Contrato Marco,base.main_company
+ext.contract.2800_042_2022,"2800.042.2022 - Empresa Mcipal de Comercio y Gastronomia, UEB Mixta Topes de Collantes",2800.042.2022,ext.partner.574,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia__ueb_mixta_topes_de_collantes,"Empresa Mcipal de Comercio y Gastronomia, UEB Mixta Topes de Collantes",,ext.partner.574,Acuerdo Terminación,base.main_company
+ext.contract.2800_043_2022,"2800.043.2022 - Emp. Mcipal de Comercio y Gastronomia , UEB La Estrella",2800.043.2022,ext.partner.576,Contrato Marco,base.main_company
+ext.contract.emp__mcipal_de_comercio_y_gastronomia___ueb_la_estrella,"Emp. Mcipal de Comercio y Gastronomia , UEB La Estrella",,ext.partner.576,Acuerdo Terminacion,base.main_company
+ext.contract.2800_044_2022,"2800.044.2022 - Empresa Mcipal de Comercio y Gastronomia, UEB  Terremoto",2800.044.2022,ext.partner.575,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia__ueb__terremoto,"Empresa Mcipal de Comercio y Gastronomia, UEB  Terremoto",,ext.partner.575,Acuerdo Terminacion,base.main_company
+ext.contract.2800_045_2022,2800.045.2022 - Sociedad Mercantil Calypm S.U.R.L.,2800.045.2022,ext.partner.577,Contrato Marco,base.main_company
+ext.contract.2800_046_2022,2800.046.2022 - GTI Grupo Tecnologico Integral SRL,2800.046.2022,ext.partner.578,Contrato Marco,base.main_company
+ext.contract.gti_grupo_tecnologico_integral_srl,GTI Grupo Tecnologico Integral SRL,,ext.partner.578,Acuerdo Terminacion,base.main_company
+ext.contract.2800_047_2022,2800.047.2022 - Filial Copextel  Sancti SpIritus SA,2800.047.2022,ext.partner.50,Contrato Marco,base.main_company
+ext.contract.filial_copextel__sancti_spiritus_sa,Filial Copextel  Sancti SpIritus SA,,ext.partner.50,Acuerdo Terminacion,base.main_company
+ext.contract.2800_048_2022,2800.048.2022 - Sociedad Mercantil Gran Cubaya S.U.R.L.,2800.048.2022,ext.partner.579,Contrato Marco,base.main_company
+ext.contract.2800_049_2022,2800.049.2022 - Sociedad Mercantil GrupoRGConst Mi Reina S.R.L,2800.049.2022,ext.partner.580,Contrato Marco,base.main_company
+ext.contract.2800_050_2022,2800.050.2022 - Manga SRL,2800.050.2022,ext.partner.581,Contrato Marco,base.main_company
+ext.contract.manga_srl,Manga SRL,,ext.partner.581,Acuerdo Terminacion,base.main_company
+ext.contract.2800_051_2022,2800.051.2022 - CNA La Ranchuelera Sancti Spíritus,2800.051.2022,ext.partner.582,Contrato Marco,base.main_company
+ext.contract.cna_la_ranchuelera_sancti_spíritus,CNA La Ranchuelera Sancti Spíritus,,ext.partner.582,Acuerdo Terminacion,base.main_company
+ext.contract.2800_052_2022,2800.052.2022 - Sociedad Mercantil SERVIESCAM S.U.R.L.,2800.052.2022,ext.partner.583,Contrato Marco,base.main_company
+ext.contract.sociedad_mercantil_serviescam_s_u_r_l,Sociedad Mercantil SERVIESCAM S.U.R.L.,,ext.partner.583,Acuerdo Terminacion,base.main_company
+ext.contract.2800_053_2022,2800.053.2022 - Sociedad Mercantil VITRIESMALTE S.R.L.,2800.053.2022,ext.partner.584,Contrato Marco,base.main_company
+ext.contract.sociedad_mercantil_vitriesmalte_s_r_l,Sociedad Mercantil VITRIESMALTE S.R.L.,,ext.partner.584,Acuerdo Terminacion,base.main_company
+ext.contract.2800_054_2022,2800.054.2022 - Proyecto Desarrollo Local Orisha Oko,2800.054.2022,ext.partner.585,Contrato Marco,base.main_company
+ext.contract.2800_055_2022,2800.055.2022 - Sociedad Mercantil SerBrit S.U.R.L,2800.055.2022,ext.partner.586,Contrato Marco,base.main_company
+ext.contract.sociedad_mercantil_serbrit_s_u_r_l,Sociedad Mercantil SerBrit S.U.R.L,,ext.partner.586,Acuerdo Terminacion,base.main_company
+ext.contract.2800_056_2022,2800.056.2022 - Unidad Básica Inversionista Tdad,2800.056.2022,ext.partner.587,Contrato Marco,base.main_company
+ext.contract.2800_057_2022,2800.057.2022 - Empresa de Taxi-Cuba. Agencia Trinidad,2800.057.2022,ext.partner.425,Contrato Marco,base.main_company
+ext.contract.empresa_de_taxi_cuba__agencia_trinidad,Empresa de Taxi-Cuba. Agencia Trinidad,,ext.partner.425,Acuerdo Terminacion,base.main_company
+ext.contract.2800_058_2022,"2800.058.2022 - Empresa Mcipal de Comercio y Gastronomia, UEB  Restaurante Bodeguita Trinitaria",2800.058.2022,ext.partner.588,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia__ueb__restaurante_bodeguita_trinitaria,"Empresa Mcipal de Comercio y Gastronomia, UEB  Restaurante Bodeguita Trinitaria",,ext.partner.588,Acuerdo Terminacion,base.main_company
+ext.contract.2800_059_2022,"2800.059.2022 - Empresa Mcipal de Comercio y Gastronomia, UEB  Punta Brava",2800.059.2022,ext.partner.589,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia__ueb__punta_brava,"Empresa Mcipal de Comercio y Gastronomia, UEB  Punta Brava",,ext.partner.589,Acuerdo Terminacion,base.main_company
+ext.contract.2800_060_2022,2800.060.2022 - URP Unidad Inspección Estatal de la Construcción Oficina Sancti Spiritus,2800.060.2022,ext.partner.254,Contrato Marco,base.main_company
+ext.contract.urp_unidad_inspección_estatal_de_la_construcción_oficina_sancti_spiritus,URP Unidad Inspección Estatal de la Construcción Oficina Sancti Spiritus,,ext.partner.254,Acuerdo Terminacion,base.main_company
+ext.contract.2800_061_2022,"2800.061.2022 - Empresa de Servicios Ingenieros Hidraulicos de VC, UEB Sancti Spíritus",2800.061.2022,ext.partner.486,Contrato Marco,base.main_company
+ext.contract.2800_062_2022,"2800.062.2022 - Empresa Comercializadora y Distrib. Medicamentos, UEB Mayorista Medicamentos Sancti Spíritus (ENCOMED)",2800.062.2022,ext.partner.180,Contrato Marco,base.main_company
+ext.contract.2800_063_2022,"2800.063.2022 - Empresa Mcipal de Comercio y Gastronomia, UEB  Mercado La Caoba",2800.063.2022,ext.partner.590,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia__ueb__mercado_la_caoba,"Empresa Mcipal de Comercio y Gastronomia, UEB  Mercado La Caoba",,ext.partner.590,Acuerdo Terminacion,base.main_company
+ext.contract.2800_064_2022,2800.064.2022 - Sociedad Mercantil SantLop S.R.L,2800.064.2022,ext.partner.591,Contrato Marco,base.main_company
+ext.contract.sociedad_mercantil_santlop_s_r_l,Sociedad Mercantil SantLop S.R.L,,ext.partner.591,Acuerdo Terminacion,base.main_company
+ext.contract.2800_065_2022,2800.065.2022 - Sociedad Mercantil Paladar Maria S.R.L,2800.065.2022,ext.partner.592,Contrato Marco,base.main_company
+ext.contract.2800_066_2022,2800.066.2022 - Empresa Filial PANELEC,2800.066.2022,ext.partner.79,Contrato Marco,base.main_company
+ext.contract.2800_067_2022,2800.067.2022 - Empresa Agropecuaria Banao,2800.067.2022,ext.partner.434,Contrato Marco,base.main_company
+ext.contract.2800_068_2022,2800.068.2022 - Empresa Mcipal de Comercio y Gastronomia a traves de la UEB Centro de Elaboracion Fomento,2800.068.2022,ext.partner.593,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia_a_traves_de_la_ueb_centro_de_elaboracion_fomento,Empresa Mcipal de Comercio y Gastronomia a traves de la UEB Centro de Elaboracion Fomento,,ext.partner.593,Acuerdo Terminacion,base.main_company
+ext.contract.2800_069_2022,"2800.069.2022 - Federación de Mujeres Cubanas, Comité Prov. FMC S.S",2800.069.2022,ext.partner.594,Contrato Marco,base.main_company
+ext.contract.federación_de_mujeres_cubanas__comité_prov__fmc_s_s,"Federación de Mujeres Cubanas, Comité Prov. FMC S.S",,ext.partner.594,Acuerdo Terminacion,base.main_company
+ext.contract.2800_070_2022,2800.070.2022 - Centro de Información y Gestión Tecnológica Sancti Spíritus CIGET,2800.070.2022,ext.partner.33,Contrato Marco,base.main_company
+ext.contract.centro_de_información_y_gestión_tecnológica_sancti_spíritus_ciget,Centro de Información y Gestión Tecnológica Sancti Spíritus CIGET,,ext.partner.33,Acuerdo Terminacion,base.main_company
+ext.contract.2800_071_2022,2800.071.2022 - Sociedad Mercantil Carmona S.U.R.L,2800.071.2022,ext.partner.595,Contrato Marco,base.main_company
+ext.contract.2800_072_2022,2800.072.2022 - UBP UBPC Las Nuevas,2800.072.2022,ext.partner.448,Contrato Marco,base.main_company
+ext.contract.ubp_ubpc_las_nuevas,UBP UBPC Las Nuevas,,ext.partner.448,Acuerdo Terminacion,base.main_company
+ext.contract.2800_073_2022,2800.073.2022 - Soc.Merc. BANVARIAS S.U.R.L.,2800.073.2022,ext.partner.596,Contrato Marco,base.main_company
+ext.contract.2800_074_2022,2800.074.2022 - Dirección Municipal de Trabajo Jatibonico,2800.074.2022,ext.partner.403,Contrato Marco,base.main_company
+ext.contract.2800_075_2022__1,"2800,075,2022 (1) - UBPC Cristales","2800,075,2022 (1)",ext.partner.601,Contrato Marco,base.main_company
+ext.contract.2800_075_2022,2800.075.2022 - Sociedad Mercantil Servicontry S.R.L.,2800.075.2022,ext.partner.597,Contrato Marco,base.main_company
+ext.contract.ce03,CE03 - Sociedad Mercantil Servicontry S.R.L.,CE03,ext.partner.597,Procesamiento de Datos Versat,base.main_company
+ext.contract.sociedad_mercantil_servicontry_s_r_l,Sociedad Mercantil Servicontry S.R.L.,,ext.partner.597,Acuerdo Terminacion,base.main_company
+ext.contract.2800_076_2022,2800.076.2022 - Sociedad Mercantil Tenería-Torres S.R.L.,2800.076.2022,ext.partner.598,Contrato Marco,base.main_company
+ext.contract.2800_077_2022,2800.077.2022 - Emp. Mcipal Comercio y Gastronomia Fomento UEB Criollo,2800.077.2022,ext.partner.599,Contrato Marco,base.main_company
+ext.contract.emp__mcipal_comercio_y_gastronomia_fomento_ueb_criollo,Emp. Mcipal Comercio y Gastronomia Fomento UEB Criollo,,ext.partner.599,Acuerdo Terminacion,base.main_company
+ext.contract.2800_078_2022,2800.078.2022 - Emp. Mcipal Comercio y Gastronomia Fomento UEB Norte,2800.078.2022,ext.partner.600,Contrato Marco,base.main_company
+ext.contract.emp__mcipal_comercio_y_gastronomia_fomento_ueb_norte,Emp. Mcipal Comercio y Gastronomia Fomento UEB Norte,,ext.partner.600,Acuerdo Terminacion,base.main_company
+ext.contract.2800_079_2022,2800.079.2022 - U/P Apoyo a la Actividad Cultural de Jatibonico,2800.079.2022,ext.partner.431,Contrato Marco,base.main_company
+ext.contract.u_p_apoyo_a_la_actividad_cultural_de_jatibonico,U/P Apoyo a la Actividad Cultural de Jatibonico,,ext.partner.431,Acuerdo Terminacion,base.main_company
+ext.contract.2800_080_2022,2800.080.2022 - Emp. Mcipal Comercio y Gastronomia Fomento UEB Hotel Escambray,2800.080.2022,ext.partner.603,Contrato Marco,base.main_company
+ext.contract.emp__mcipal_comercio_y_gastronomia_fomento_ueb_hotel_escambray,Emp. Mcipal Comercio y Gastronomia Fomento UEB Hotel Escambray,,ext.partner.603,Acuerdo Terminacion,base.main_company
+ext.contract.2800_081_2022,2800.081.2022 - Emp. Mcipal Comercio y Gastronomia Fomento UEB Sur,2800.081.2022,ext.partner.604,Contrato Marco,base.main_company
+ext.contract.emp__mcipal_comercio_y_gastronomia_fomento_ueb_sur,Emp. Mcipal Comercio y Gastronomia Fomento UEB Sur,,ext.partner.604,Acuerdo Terminacion,base.main_company
+ext.contract.2800_082_2022,2800.082.2022 - Emp. Mcipal Comercio y Gastronomia Fomento UEB Venceremos,2800.082.2022,ext.partner.605,Contrato Marco,base.main_company
+ext.contract.emp__mcipal_comercio_y_gastronomia_fomento_ueb_venceremos,Emp. Mcipal Comercio y Gastronomia Fomento UEB Venceremos,,ext.partner.605,Acuerdo Terminacion,base.main_company
+ext.contract.2800_083_2022,2800.083.2022 - Emp. Mcipal Comercio y Gastronomia Fomento UEB Lumumba,2800.083.2022,ext.partner.602,Contrato Marco,base.main_company
+ext.contract.emp__mcipal_comercio_y_gastronomia_fomento_ueb_lumumba,Emp. Mcipal Comercio y Gastronomia Fomento UEB Lumumba,,ext.partner.602,Acuerdo Terminacion,base.main_company
+ext.contract.2800_084_2022,2800.084.2022 - Emp. Mcipal Comercio y Gastronomia Cabaiguan UEB Cadena Imagen,2800.084.2022,ext.partner.606,Contrato Marco,base.main_company
+ext.contract.ce__02,CE  02 - Emp. Mcipal Comercio y Gastronomia Cabaiguan UEB Cadena Imagen,CE  02,ext.partner.606,Licencia y soporte AV,base.main_company
+ext.contract.emp__mcipal_comercio_y_gastronomia_cabaiguan_ueb_cadena_imagen,Emp. Mcipal Comercio y Gastronomia Cabaiguan UEB Cadena Imagen,,ext.partner.606,Acuerdo Terminacion,base.main_company
+ext.contract.2800_085_2022,2800.085.2022 - Emp. Mcipal Comercio y Gastronomia Trinidad UEB Mixta Fnta,2800.085.2022,ext.partner.607,Contrato Marco,base.main_company
+ext.contract.emp__mcipal_comercio_y_gastronomia_trinidad_ueb_mixta_fnta,Emp. Mcipal Comercio y Gastronomia Trinidad UEB Mixta Fnta,,ext.partner.607,Acuerdo Terminacion,base.main_company
+ext.contract.2800_086_2022,2800.086.2022 - Sociedad Mercantil Jara S.R.L.,2800.086.2022,ext.partner.608,Contrato Marco,base.main_company
+ext.contract.sociedad_mercantil_jara_s_r_l,Sociedad Mercantil Jara S.R.L.,,ext.partner.608,Acuerdo Terminacion,base.main_company
+ext.contract.2800_087_2022,2800.087.2022 - Emp. Mcipal Comercio y Gastronomia Trinidad UEB Logistica Termos Moviles,2800.087.2022,ext.partner.609,Contrato Marco,base.main_company
+ext.contract.emp__mcipal_comercio_y_gastronomia_trinidad_ueb_logistica_termos_moviles,Emp. Mcipal Comercio y Gastronomia Trinidad UEB Logistica Termos Moviles,,ext.partner.609,Acuerdo Terminacion,base.main_company
+ext.contract.2800_088_2022,2800.088.2022 - UPR Direccion Mcipal de la Vivienda,2800.088.2022,ext.partner.329,Contrato Marco,base.main_company
+ext.contract.2800_089_2022,2800.089.2022 - Mypime Taller de Refrigeracion y Climatizacion,2800.089.2022,ext.partner.610,Contrato Marco,base.main_company
+ext.contract.mypime_taller_de_refrigeracion_y_climatizacion,Mypime Taller de Refrigeracion y Climatizacion,,ext.partner.610,Acuerdo Terminacion,base.main_company
+ext.contract.2800_090_2022,2800.090.2022 - MIPYME S.U.R.L  Restaurante La Balanza,2800.090.2022,ext.partner.611,Contrato Marco,base.main_company
+ext.contract.2800_091_2022,"2800.091,2022 - Mypime Constructora Los Sanchez","2800.091,2022",ext.partner.612,Contrato Marco,base.main_company
+ext.contract.2800_092_2022,2800.092.2022 - Mypime  Todo de Madera S.R.L,2800.092.2022,ext.partner.613,Contrato Marco,base.main_company
+ext.contract.mypime__todo_de_madera_s_r_l,Mypime  Todo de Madera S.R.L,,ext.partner.613,Acuerdo Terminacion,base.main_company
+ext.contract.2800_093_2022,"2800.093.2022 - Empresa Seguridad y Protección Sancti Spíritus, ESPROT",2800.093.2022,ext.partner.252,Contrato Marco,base.main_company
+ext.contract.empresa_seguridad_y_protección_sancti_spíritus__esprot,"Empresa Seguridad y Protección Sancti Spíritus, ESPROT",,ext.partner.252,Acuerdo Terminacion,base.main_company
+ext.contract.2800_094_2022,"2800,094,2022 - Empresa Estatal de Comercio","2800,094,2022",ext.partner.30,Contrato Marco,base.main_company
+ext.contract.2800_095_2022,2800.095.2022 - Mypime Guitarra Mia S.U.R.L,2800.095.2022,ext.partner.614,Contrato Marco,base.main_company
+ext.contract.mypime_guitarra_mia_s_u_r_l,Mypime Guitarra Mia S.U.R.L,,ext.partner.614,Acuerdo Terminacion,base.main_company
+ext.contract.2800_096_2022,2800.096.2022 - Mypime Decort 3D ARTE Y LUJO,2800.096.2022,ext.partner.615,Contrato Marco,base.main_company
+ext.contract.mypime_decort_3d_arte_y_lujo,Mypime Decort 3D ARTE Y LUJO,,ext.partner.615,Acuerdo Terminacion,base.main_company
+ext.contract.2800_097_2022,2800.097.2022 - UP Municipal de Educación Física y Recreación Sancti Spíritus,2800.097.2022,ext.partner.351,Contrato Marco,base.main_company
+ext.contract.up_municipal_de_educación_física_y_recreación_sancti_spíritus,UP Municipal de Educación Física y Recreación Sancti Spíritus,,ext.partner.351,Acuerdo Terminacion,base.main_company
+ext.contract.2800_098_2022,"2800.098.2022 - Mypime ServiCrom Caribe S.U,R.L",2800.098.2022,ext.partner.618,Contrato Marco,base.main_company
+ext.contract.mypime_servicrom_caribe_s_u_r_l,"Mypime ServiCrom Caribe S.U,R.L",,ext.partner.618,Acuerdo Terminacion,base.main_company
+ext.contract.2800_099_2022,2800.099.2022 - Mypime Arte con Sabor,2800.099.2022,ext.partner.619,Contrato Marco,base.main_company
+ext.contract.mypime_arte_con_sabor,Mypime Arte con Sabor,,ext.partner.619,Acuerdo Terminacion,base.main_company
+ext.contract.2800_100_2022,2800.100.2022 - Oficina del Conservador de la Ciudad Trinidad y el Valle de los Ingenios,2800.100.2022,ext.partner.16,Contrato Marco,base.main_company
+ext.contract.2800_101_2022,2800.101.2022 - Mypime H ACHE S.R.L,2800.101.2022,ext.partner.620,Contrato Marco,base.main_company
+ext.contract.mypime_h_ache_s_r_l,Mypime H ACHE S.R.L,,ext.partner.620,Acuerdo Terminacion,base.main_company
+ext.contract.2800_001_2023,2800.001.2023 - Provincial de Salud Pública de Cienfuegos,2800.001.2023,ext.partner.621,Contrato Marco,base.main_company
+ext.contract.2800_002_2023,2800.002.2023 - Unidad Presupuestada Dirección Provincial de Salud Pública Santiago de Cuba,2800.002.2023,ext.partner.622,Contrato Marco,base.main_company
+ext.contract.2800_003_2023,"2800.003.2023 - Comercializadora Escambray, UCT Sancti Spíritus",2800.003.2023,ext.partner.276,Contrato Marco,base.main_company
+ext.contract.comercializadora_escambray__uct_sancti_spíritus,"Comercializadora Escambray, UCT Sancti Spíritus",,ext.partner.276,Acuerdo Terminacion,base.main_company
+ext.contract.2800_004_2023,2800.004.2023 - Empresa Comercio y Gastronomia Trinidad  UEB Pizzeria La Tosca,2800.004.2023,ext.partner.623,Contrato Marco,base.main_company
+ext.contract.empresa_comercio_y_gastronomia_trinidad__ueb_pizzeria_la_tosca,Empresa Comercio y Gastronomia Trinidad  UEB Pizzeria La Tosca,,ext.partner.623,Acuerdo Terminacion,base.main_company
+ext.contract.2800_005_2023,2800.005.2023 - UBPC La Yaya,2800.005.2023,ext.partner.624,Contrato Marco,base.main_company
+ext.contract.ubpc_la_yaya,UBPC La Yaya,,ext.partner.624,Acuerdo Terminacion,base.main_company
+ext.contract.2800_006_2023,2800.006.2023 - Direccion Municipal de Vivienda Trinidad,2800.006.2023,ext.partner.149,Contrato Marco,base.main_company
+ext.contract.direccion_municipal_de_vivienda_trinidad,Direccion Municipal de Vivienda Trinidad,,ext.partner.149,Acuerdo Terminación,base.main_company
+ext.contract.2800_007_2023,2800.007.2023 - S.U.R.L Caído del Cielo,2800.007.2023,ext.partner.625,Contrato Marco,base.main_company
+ext.contract.s_u_r_l_caído_del_cielo,S.U.R.L Caído del Cielo,,ext.partner.625,Acuerdo Terminación,base.main_company
+ext.contract.2800_008_2023,2800.008.2023 - S.U.R.L DYD,2800.008.2023,ext.partner.626,Contrato Marco,base.main_company
+ext.contract.s_u_r_l_dyd,S.U.R.L DYD,,ext.partner.626,Acuerdo Terminacion,base.main_company
+ext.contract.2800_009_2023,2800.009.2023 - Empresa Refinería de Petróleo “Sergio Soto”,2800.009.2023,ext.partner.627,Contrato Marco,base.main_company
+ext.contract.empresa_refinería_de_petróleo__sergio_soto,Empresa Refinería de Petróleo “Sergio Soto”,,ext.partner.627,Acuerdo Terminacion,base.main_company
+ext.contract.2800_010_2023,2800.010.2023 - Empresa Comercio y Gastronomia Cabaiguan  UEB La Francia,2800.010.2023,ext.partner.628,Contrato Marco,base.main_company
+ext.contract.ce07,CE07 - Empresa Comercio y Gastronomia Cabaiguan  UEB La Francia,CE07,ext.partner.628,Procesamiento de Datos Versat,base.main_company
+ext.contract.empresa_comercio_y_gastronomia_cabaiguan__ueb_la_francia,Empresa Comercio y Gastronomia Cabaiguan  UEB La Francia,,ext.partner.628,Acuerdo Terminacion,base.main_company
+ext.contract.2800_011_2023,2800.011.2023 - Empresa Comercio y Gastronomia Cabaiguan  UEB Jiquima,2800.011.2023,ext.partner.629,Contrato Marco,base.main_company
+ext.contract.empresa_comercio_y_gastronomia_cabaiguan__ueb_jiquima,Empresa Comercio y Gastronomia Cabaiguan  UEB Jiquima,,ext.partner.629,Acuerdo Terminacion,base.main_company
+ext.contract.2800_012_2023,2800.012.2023 - Unidad Presupuestada Dirección Municipal de Salud Pública Isla de la Juventud,2800.012.2023,ext.partner.630,Contrato Marco,base.main_company
+ext.contract.2800_013_2023,2800.013.2023 - Empresa Comercio y Gastronomia Cabaiguan  UEB La Llave,2800.013.2023,ext.partner.631,Contrato Marco,base.main_company
+ext.contract.empresa_comercio_y_gastronomia_cabaiguan__ueb_la_llave,Empresa Comercio y Gastronomia Cabaiguan  UEB La Llave,,ext.partner.631,Acuerdo Terminacion,base.main_company
+ext.contract.2800_014_2023,2800.014.2023 - Negrín TerraPAS SURL,2800.014.2023,ext.partner.632,Contrato Marco,base.main_company
+ext.contract.negrín_terrapas_surl,Negrín TerraPAS SURL,,ext.partner.632,Acuerdo Terminacion,base.main_company
+ext.contract.2800_015_2023,2800.015.2023 - Empresa Comercio y Gastronomia Cabaiguan  UEB La Aurora,2800.015.2023,ext.partner.633,Contrato Marco,base.main_company
+ext.contract.empresa_comercio_y_gastronomia_cabaiguan__ueb_la_aurora,Empresa Comercio y Gastronomia Cabaiguan  UEB La Aurora,,ext.partner.633,Acuerdo Terminacion,base.main_company
+ext.contract.2800_016_2023,2800.016.2023 - S.R.L El Bodegon del Yoyo,2800.016.2023,ext.partner.634,Contrato Marco,base.main_company
+ext.contract.2800_017_2023,2800.017.2023 - Restaurante El Gato SURL,2800.017.2023,ext.partner.635,Contrato Marco,base.main_company
+ext.contract.restaurante_el_gato_surl,Restaurante El Gato SURL,,ext.partner.635,Acuerdo Terminacion,base.main_company
+ext.contract.2800_018_2023,2800.018.2023 - S.R.L BISTRO TRINIDAD,2800.018.2023,ext.partner.636,Contrato Marco,base.main_company
+ext.contract.s_r_l_bistro_trinidad,S.R.L BISTRO TRINIDAD,,ext.partner.50004253738,Acuerdo Terminacion,base.main_company
+ext.contract.2800_019_2023,2800.019.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB Urbano II,2800.019.2023,ext.partner.637,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia_cab__ueb_urbano_ii,Empresa Mcipal de Comercio y Gastronomia Cab. UEB Urbano II,,ext.partner.637,Acuerdo Terminación,base.main_company
+ext.contract.2800_020_2023,2800.020.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB Urbano I,2800.020.2023,ext.partner.638,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia_cab__ueb_urbano_i,Empresa Mcipal de Comercio y Gastronomia Cab. UEB Urbano I,,ext.partner.638,Acuerdo Terminacion,base.main_company
+ext.contract.2800_021_2023,2800.021.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB Paraguitas,2800.021.2023,ext.partner.639,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia_cab__ueb_paraguitas,Empresa Mcipal de Comercio y Gastronomia Cab. UEB Paraguitas,,ext.partner.639,Acuerdo Terminacion,base.main_company
+ext.contract.2800_022_2023,2800.022.2023 - Soc. Merc. La Familia S.R.L.,2800.022.2023,ext.partner.640,Contrato Marco,base.main_company
+ext.contract.soc__merc__la_familia_s_r_l,Soc. Merc. La Familia S.R.L.,,ext.partner.640,Acuerdo Terminacion,base.main_company
+ext.contract.2800_023_2023,2800.023.2023 - Soc. Merc. ConstruVías S.R.L.,2800.023.2023,ext.partner.641,Contrato Marco,base.main_company
+ext.contract.soc__merc__construvías_s_r_l,Soc. Merc. ConstruVías S.R.L.,,ext.partner.641,Acuerdo Terminacion,base.main_company
+ext.contract.2800_024_2023,2800.024.2023 - S.R.L Royal Alegro,2800.024.2023,ext.partner.642,Contrato Marco,base.main_company
+ext.contract.s_r_l_royal_alegro,S.R.L Royal Alegro,,ext.partner.642,Acuerdo Terminacion,base.main_company
+ext.contract.2800_025_2023,2800.025.2023 - Empresa Filial de Tabaco Torcido Alfredo Lopez Brito,2800.025.2023,ext.partner.643,Contrato Marco,base.main_company
+ext.contract.empresa_filial_de_tabaco_torcido_alfredo_lopez_brito,Empresa Filial de Tabaco Torcido Alfredo Lopez Brito,,ext.partner.643,Acuerdo Terminacion,base.main_company
+ext.contract.2800_026_2023,2800.026.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB La Republica,2800.026.2023,ext.partner.644,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia_cab__ueb_la_republica,Empresa Mcipal de Comercio y Gastronomia Cab. UEB La Republica,,ext.partner.644,Acuerdo Terminacion,base.main_company
+ext.contract.2800_027_2023,2800.027.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB La Milanesa,2800.027.2023,ext.partner.645,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia_cab__ueb_la_milanesa,Empresa Mcipal de Comercio y Gastronomia Cab. UEB La Milanesa,,ext.partner.645,Acuerdo Terminacion,base.main_company
+ext.contract.2800_028_2023,2800.028.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB La Fiessole,2800.028.2023,ext.partner.646,Contrato Marco,base.main_company
+ext.contract.2800_029_2023,2800.029.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB El Sevilla,2800.029.2023,ext.partner.647,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia_cab__ueb_el_sevilla,Empresa Mcipal de Comercio y Gastronomia Cab. UEB El Sevilla,,ext.partner.647,Acuerdo Terminacion,base.main_company
+ext.contract.2800_030_2023,2800.030.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB El Caney,2800.030.2023,ext.partner.648,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia_cab__ueb_el_caney,Empresa Mcipal de Comercio y Gastronomia Cab. UEB El Caney,,ext.partner.648,Acuerdo Terminacion,base.main_company
+ext.contract.2800_031_2023,2800.031.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB El Paraiso,2800.031.2023,ext.partner.649,Contrato Marco,base.main_company
+ext.contract.2800_032_2023,2800.032.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB El Siboney,2800.032.2023,ext.partner.650,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia_cab__ueb_el_siboney,Empresa Mcipal de Comercio y Gastronomia Cab. UEB El Siboney,,ext.partner.650,Acuerdo Terminacion,base.main_company
+ext.contract.2800_033_2023,2800.033.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB El La Domestica,2800.033.2023,ext.partner.651,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia_cab__ueb_el_la_domestica,Empresa Mcipal de Comercio y Gastronomia Cab. UEB El La Domestica,,ext.partner.651,Acuerdo Terminacion,base.main_company
+ext.contract.2800_034_2023,2800.034.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB El Potrerillo,2800.034.2023,ext.partner.652,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia_cab__ueb_el_potrerillo,Empresa Mcipal de Comercio y Gastronomia Cab. UEB El Potrerillo,,ext.partner.652,Acuerdo Terminacion,base.main_company
+ext.contract.2800_035_2023,2800.035.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB El La Central,2800.035.2023,ext.partner.653,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia_cab__ueb_el_la_central,Empresa Mcipal de Comercio y Gastronomia Cab. UEB El La Central,,ext.partner.653,Acuerdo Terminacion,base.main_company
+ext.contract.2800_036_2023,2800.036.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB El El Ladrillo,2800.036.2023,ext.partner.616,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia_cab__ueb_el_el_ladrillo,Empresa Mcipal de Comercio y Gastronomia Cab. UEB El El Ladrillo,,ext.partner.616,Acuerdo Terminacion,base.main_company
+ext.contract.2800_037_2023,2800.037.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB Las Delicias,2800.037.2023,ext.partner.655,Contrato Marco,base.main_company
+ext.contract.empresa_mcipal_de_comercio_y_gastronomia_cab__ueb_las_delicias,Empresa Mcipal de Comercio y Gastronomia Cab. UEB Las Delicias,,ext.partner.655,Acuerdo Terminacion,base.main_company
+ext.contract.2800_038_2023,2800.038.2023 - UPRTE Centro de Servicios Ambientales de Sancti Spíritus (CSASS),2800.038.2023,ext.partner.656,Contrato Marco,base.main_company
+ext.contract.uprte_centro_de_servicios_ambientales_de_sancti_spíritus__csass,UPRTE Centro de Servicios Ambientales de Sancti Spíritus (CSASS),,ext.partner.656,Acuerdo Terminacion,base.main_company
+ext.contract.2800_039_2023,2800.039.2023 - Empresa Integral de Servicios Automotores. UEB EISA Ssptus,2800.039.2023,ext.partner.657,Contrato Marco,base.main_company
+ext.contract.empresa_integral_de_servicios_automotores__ueb_eisa_ssptus,Empresa Integral de Servicios Automotores. UEB EISA Ssptus,,ext.partner.657,Acuerdo Terminacion,base.main_company
+ext.contract.2800_040_2023,2800.040.2023 - SOLUTEL SRL,2800.040.2023,ext.partner.658,Contrato Marco,base.main_company
+ext.contract.2800_041_2023,2800.041.2023 - BELSAY SURL,2800.041.2023,ext.partner.659,Contrato Marco,base.main_company
+ext.contract.2800_042_2023,2800.042.2023 - Dirección Provincial de Salud de Matanzas,2800.042.2023,ext.partner.660,Contrato Marco,base.main_company
+ext.contract.2800_043_2023,2800.043.2023 - Sectorial Provincial de Salud de Villa Clara,2800.043.2023,ext.partner.661,Contrato Marco,base.main_company
+ext.contract.2800_044_2023,2800.044.2023 - Unidad Administrativa Central Mayabeque,2800.044.2023,ext.partner.662,Contrato Marco,base.main_company
+ext.contract.2800_045_2023,2800.045.2023 - UP Dirección Provincial de Salud Ciego de Ávila,2800.045.2023,ext.partner.663,Contrato Marco,base.main_company
+ext.contract.up_dirección_provincial_de_salud_ciego_de_ávila,UP Dirección Provincial de Salud Ciego de Ávila,,ext.partner.663,Acuerdo Terminacion,base.main_company
+ext.contract.2800_046_2023,2800.046.2023 - UP Provincial de Salud Holguín,2800.046.2023,ext.partner.664,Contrato Marco,base.main_company
+ext.contract.2800_047_2023,2800.047.2023 - UP Dirección Provincial de Salud Granma,2800.047.2023,ext.partner.665,Contrato Marco,base.main_company
+ext.contract.2800_048_2023,2800.048.2023 - Hostal Casa Toña S.R.L,2800.048.2023,ext.partner.666,Contrato Marco,base.main_company
+ext.contract.hostal_casa_toña_s_r_l,Hostal Casa Toña S.R.L,,ext.partner.666,Acuerdo Terminacion,base.main_company
+ext.contract.2800_049_2023,2800.049.2023 - Empresa Constructora Vía  Férrea  UEB Vías y Puentes Sancti Spiritus,2800.049.2023,ext.partner.667,Contrato Marco,base.main_company
+ext.contract.2800_050_2023,2800.050.2023 - Mypime MECOALYG,2800.050.2023,ext.partner.668,Contrato Marco,base.main_company
+ext.contract.mypime_mecoalyg,Mypime MECOALYG,,ext.partner.668,Acuerdo Terminacion,base.main_company
+ext.contract.2800_051_2023,2800.051.2023 - Unidad Provincial de Aseguramiento y Apoyo a la Salud Pública Artemisa,2800.051.2023,ext.partner.669,Contrato Marco,base.main_company
+ext.contract.2800_052_2023,2800.052.2023 - Unidad Presupuestada Dirección Provincial de Salud Pinar del Río,2800.052.2023,ext.partner.670,Contrato Marco,base.main_company
+ext.contract.2800_053_2023,2800.053.2023 - Unidad Presupuestada Provincial de Salud Camagüey,2800.053.2023,ext.partner.671,Contrato Marco,base.main_company
+ext.contract.2800_054_2023,2800.054.2023 - Unidad Presupuestada de la Dirección Provincial de Salud de La Habana,2800.054.2023,ext.partner.672,Contrato Marco,base.main_company
+ext.contract.2800_055_2023,2800.055.2023 - UP Dirección Provincial de Salud Las Tunas,2800.055.2023,ext.partner.673,Contrato Marco,base.main_company
+ext.contract.2800_057_2023,2800.057.2023 - Orfel Plásticos SRL,2800.057.2023,ext.partner.675,Contrato Marco,base.main_company
+ext.contract.orfel_plásticos_srl,Orfel Plásticos SRL,,ext.partner.675,Acuerdo Terminacion,base.main_company
+ext.contract.2800_058_2023,2800.058.2023 - WNY Spíritu Construcción & Servicios SRL,2800.058.2023,ext.partner.676,Contrato Marco,base.main_company
+ext.contract.wny_spíritu_construcción___servicios_srl,WNY Spíritu Construcción & Servicios SRL,,ext.partner.676,Acuerdo Terminacion,base.main_company
+ext.contract.2800_059_2023,2800.059.2023 - CarnesMix S.U.R.L,2800.059.2023,ext.partner.677,Contrato Marco,base.main_company
+ext.contract.2800_060_2023,2800.060.2023 - CONSTRUCTORA MADYPLAST  S.R.L,2800.060.2023,ext.partner.678,Contrato Marco,base.main_company
+ext.contract.constructora_madyplast__s_r_l,CONSTRUCTORA MADYPLAST  S.R.L,,ext.partner.678,Acuerdo Terminacion,base.main_company
+ext.contract.2800_061_2023,2800.061.2023 - Mypime La Villa SURL,2800.061.2023,ext.partner.679,Contrato Marco,base.main_company
+ext.contract.mypime_la_villa_surl,Mypime La Villa SURL,,ext.partner.679,Acuerdo Terminacion,base.main_company
+ext.contract.2800_062_2023,2800.062.2023 - Mypime Café Q Mao,2800.062.2023,ext.partner.680,Contrato Marco,base.main_company
+ext.contract.mypime_café_q_mao,Mypime Café Q Mao,,ext.partner.680,Acuerdo Terminacion,base.main_company
+ext.contract.2800_063_2023,2800.063.2023 - Mipyme Comercializadora Perdomo S.U.R.L.,2800.063.2023,ext.partner.653,Contrato Marco,base.main_company
+ext.contract.mipyme_comercializadora_perdomo_s_u_r_l,Mipyme Comercializadora Perdomo S.U.R.L.,,ext.partner.653,Acuerdo Terminacion,base.main_company
+ext.contract.2800_064_2023,"2800.064.2023 - Soc. Merc. Ecología, Materiales y Construcción EMATCONS SURL",2800.064.2023,ext.partner.681,Contrato Marco,base.main_company
+ext.contract.soc__merc__ecología__materiales_y_construcción_ematcons_surl,"Soc. Merc. Ecología, Materiales y Construcción EMATCONS SURL",,ext.partner.681,Acuedro Terminacion,base.main_company
+ext.contract.2800_065_2023,2800.065.2023 - Empresa Mcipal de Comercio y Gastronomia Trinidad UEB Pitajones,2800.065.2023,ext.partner.682,Contrato Marco,base.main_company
+ext.contract.280_066_2023,280.066.2023 - Soc.Merc. ALContao S.R.L.,280.066.2023,ext.partner.617,Contrato Marco,base.main_company
+ext.contract.soc_merc__alcontao_s_r_l,Soc.Merc. ALContao S.R.L.,,ext.partner.617,Acuerdo Terminacion,base.main_company
+ext.contract.2800_067_2023,2800.067.2023 - Empresa Agroindustrial Azucarera Melanio Hernandez,2800.067.2023,ext.partner.683,Contrato Marco,base.main_company
+ext.contract.empresa_agroindustrial_azucarera_melanio_hernandez,Empresa Agroindustrial Azucarera Melanio Hernandez,,ext.partner.683,Acuerdo Terminacion,base.main_company
+ext.contract.2800_068_2023,2800.068.2023 - Universidad José Martí Pérez,2800.068.2023,ext.partner.684,Contrato Marco,base.main_company
+ext.contract.universidad_josé_martí_pérez,Universidad José Martí Pérez,,ext.partner.684,Acuerdo Terminacion,base.main_company
+ext.contract.2800_069_2023,2800.069.2023 - SAC Consultoría Jurídica Internacional SS,2800.069.2023,ext.partner.685,Contrato Marco,base.main_company
+ext.contract.sac_consultoría_jurídica_internacional_ss,SAC Consultoría Jurídica Internacional SS,,ext.partner.685,Acuerdo Terminacion,base.main_company
+ext.contract.2800_070_2023,2800.070.2023 - Soc.Merc. RYLA Bebidas y Alimentos S.R.L.,2800.070.2023,ext.partner.686,Contrato Marco,base.main_company
+ext.contract.2800_071_2023,2800.071.2023 - S.R.L Taberna La Botija,2800.071.2023,ext.partner.687,Contrato Marco,base.main_company
+ext.contract.2800_072_2023,2800.072.2023 - S.U.R.L Constructora Caonabo,2800.072.2023,ext.partner.688,Contrato Marco,base.main_company
+ext.contract.2800_073_2023,2800.073.2023 - S.R.L Taller de Creacion Artistica CERARTE,2800.073.2023,ext.partner.689,Contrato Marco,base.main_company
+ext.contract.2800_074_2023,2800.074.2023 - S.R.L Electronicos DGR,2800.074.2023,ext.partner.690,Contrato Marco,base.main_company
+ext.contract.s_r_l_electronicos_dgr,S.R.L Electronicos DGR,,ext.partner.690,Acuerdo Terminacion,base.main_company
+ext.contract.2800_075_2023,2800.075.2023 - SURL Club del Motor 24/7,2800.075.2023,ext.partner.691,Contrato Marco,base.main_company
+ext.contract.2800_076_2023,2800.076.2023 - SRL Tribana,2800.076.2023,ext.partner.692,Contrato Marco,base.main_company
+ext.contract.2800_077_2023,2800.077.2023 - SRL El ÑiÑi,2800.077.2023,ext.partner.693,Contrato Marco,base.main_company
+ext.contract.srl_el_ñiñi,SRL El ÑiÑi,,ext.partner.693,Acuerdo Terminacion,base.main_company
+ext.contract.2800_078_2023,2800.078.2023 - UPR Sectorial Provincial de Salud Pública Guantánamo,2800.078.2023,ext.partner.674,Contrato Marco,base.main_company
+ext.contract.2800_079_2023,2800.079.2023 - Soc. Merc. Mocaccino Central S.U.R.L.,2800.079.2023,ext.partner.694,Contrato Marco,base.main_company
+ext.contract.2800_080_2023,2800.080.2023 - Sucursal Nautica  Merlin Trinidad,2800.080.2023,ext.partner.695,Contrato Marco,base.main_company
+ext.contract.2800_081_2023,"2800.081.2023 - Empresa Agroforestal Trinidad, UEB Ganadera Delicias",2800.081.2023,ext.partner.696,Contrato Marco,base.main_company
+ext.contract.empresa_agroforestal_trinidad__ueb_ganadera_delicias,"Empresa Agroforestal Trinidad, UEB Ganadera Delicias",,ext.partner.696,Acuerdo Terminacion,base.main_company
+ext.contract.2800_082_2023,2800.082.2023 - EES Emp Mpal Com SS. UEB Tienda Mat Const No.II,2800.082.2023,ext.partner.697,Contrato Marco,base.main_company
+ext.contract.2800_083_2023,2800.083.2023 - MYPIME Don Florentino,2800.083.2023,ext.partner.698,Contrato Marco,base.main_company
+ext.contract.2800_084_2023,2800.084.2023 - Soc.Merc. RY Multiservicios S.U.R.L.,2800.084.2023,ext.partner.699,Contrato Marco,base.main_company
+ext.contract.soc_merc__ry_multiservicios_s_u_r_l,Soc.Merc. RY Multiservicios S.U.R.L.,,ext.partner.699,Acuerdo Terminacion,base.main_company
+ext.contract.2800_085_2023,2800.085.2023 - Soc.Merc. Construmez S.U.R.L.,2800.085.2023,ext.partner.700,Contrato Marco,base.main_company
+ext.contract.2800_086_2023,2800.086.2023 - Unidad No.1 de Seguramiento y Apoyo Administración Municipal Ssptus,2800.086.2023,ext.partner.701,Contrato Marco,base.main_company
+ext.contract.2800_087_2023,2800.087.2023 - Soc.Merc. Viaje Infinito S.U.R.L.,2800.087.2023,ext.partner.702,Contrato Marco,base.main_company
+ext.contract.2800_088_2023,2800.088.2023 - SURL Constructora  Shekinah,2800.088.2023,ext.partner.709,Contrato Marco,base.main_company
+ext.contract.2800_089_2023,2800.089.2023 - Soc.Merc. MB S.R.L.,2800.089.2023,ext.partner.710,Contrato Marco,base.main_company
+ext.contract.soc_merc__mb_s_r_l,Soc.Merc. MB S.R.L.,,ext.partner.710,Acuerdo Terminacion,base.main_company
+ext.contract.2800_090_2023,2800.090.2023 - Unidad No. 2 de Aseguramiento y Apoyo Administración Provincial Sancti Spíritus,2800.090.2023,ext.partner.711,Contrato Marco,base.main_company
+ext.contract.ce_2,CE 2 - Unidad No. 2 de Aseguramiento y Apoyo Administración Provincial Sancti Spíritus,CE 2,ext.partner.711,Despliegue Versat,base.main_company
+ext.contract.unidad_no__2_de_aseguramiento_y_apoyo_administración_provincial_sancti_spíritus,Unidad No. 2 de Aseguramiento y Apoyo Administración Provincial Sancti Spíritus,,ext.partner.711,Acuerdo Terminacion,base.main_company
+ext.contract.001_2023,001.2023 - Unidad de Aseguramiento y Apoyo a la Salud Administración Municipal Sancti Spíritus,001.2023,ext.partner.51,Contrato Marco,base.main_company
+ext.contract.suplemento_ce_04,suplemento CE 04 - Unidad de Aseguramiento y Apoyo a la Salud Administración Municipal Sancti Spíritus,suplemento CE 04,ext.partner.51,Suplemento para agregar cláusula,base.main_company
+ext.contract.002_2023,002.2023 - Hospital General Provincial Camilo Cienfuegos Gorriaran,002.2023,ext.partner.260,Contrato Marco,base.main_company
+ext.contract.003_2023,003.2023 - Unidad de Aseguramiento y Apoyo a la salud Administración Provincial Sancti Spíritus,003.2023,ext.partner.279,Contrato Marco,base.main_company
+ext.contract.004_2023,004.2023 - Empresa Provincial de Industria Alimentaria Sancti Spíritus,004.2023,ext.partner.325,Contrato Marco,base.main_company
+ext.contract.ce_3,CE 3 - Empresa Provincial de Industria Alimentaria Sancti Spíritus,CE 3,ext.partner.325,Procesamiento Datos Energux,base.main_company
+ext.contract.ce_4,CE 4 - Empresa Provincial de Industria Alimentaria Sancti Spíritus,CE 4,ext.partner.325,Procesamiento Datos Servidores,base.main_company
+ext.contract.ce_5,CE 5 - Empresa Provincial de Industria Alimentaria Sancti Spíritus,CE 5,ext.partner.325,Asesoramiento PSI,base.main_company
+ext.contract.ce_6,CE 6 - Empresa Provincial de Industria Alimentaria Sancti Spíritus,CE 6,ext.partner.325,Soporte Versat,base.main_company
+ext.contract.ce_7,CE 7 - Empresa Provincial de Industria Alimentaria Sancti Spíritus,CE 7,ext.partner.325,Licencia Segurmática,base.main_company
+ext.contract.ce_8,CE 8 - Empresa Provincial de Industria Alimentaria Sancti Spíritus,CE 8,ext.partner.325,Activación y Soporte Versat,base.main_company
+ext.contract.005_2023,005.2023 - UPR de Apoyo a la Actividad Cultural de  Jatibonico,005.2023,ext.partner.431,Contrato Marco,base.main_company
+ext.contract.006_2023,006.2023 - Empresa Comercio y Gastronomia Trinidad  UEB Pizzeria La Tosca,006.2023,ext.partner.623,Contrato Marco,base.main_company
+ext.contract.007_2023,007.2023 - Direccion Mcipal de Comulanes Trinidad,007.2023,ext.partner.197,Contrato Marco,base.main_company
+ext.contract.008_2023,008.2023 - Empresa Municipal de Comercio y Gastronomia Trinidad,008.2023,ext.partner.235,Contrato Marco,base.main_company
+ext.contract.009_2023,"009.2023 - Empresa Mcipal de Comercio y Gastronomia, UEB  Mercado La Caoba",009.2023,ext.partner.590,Contrato Marco,base.main_company
+ext.contract.010_2023,"010.2023 - Empresa Mcipal de Comercio y Gastronomia, UEB Restaurant  La Familia",010.2023,ext.partner.562,Contrato Marco,base.main_company
+ext.contract.s01_ce02,"S01 CE02 - Empresa Mcipal de Comercio y Gastronomia, UEB Restaurant  La Familia",S01 CE02,ext.partner.562,Cambio de Precio,base.main_company
+ext.contract.s01_al_cm,"S01 al CM - Empresa Mcipal de Comercio y Gastronomia, UEB Restaurant  La Familia",S01 al CM,ext.partner.562,Servicios por Orden Trabajo,base.main_company
+ext.contract.011_2023,011.2023 - Unidad de Aseguramiento y Apoyo a la Educación Administración Municipal Trinidad,011.2023,ext.partner.262,Contrato Marco,base.main_company
+ext.contract.012_2023,012.2023 - Empresa Comercio y Gastronomia Trinidad  UEB Punta Brava,012.2023,ext.partner.589,Contrato Marco,base.main_company
+ext.contract.013_2023,013.2023 - Unidad No.1 Aseguramiento y Apoyo Administración Municipal Cabaiguan,013.2023,ext.partner.100,Contrato Marco,base.main_company
+ext.contract.014_2023,014.2023 - Empresa Filial de Tabaco Torcido Alfredo Lopez Brito,014.2023,ext.partner.643,Contrato Marco,base.main_company
+ext.contract.015_2023,"015.2023 - Empresa Mcipal de Comercio y Gastronomia,UEB Manaca Iznaga",015.2023,ext.partner.561,Contrato Marco,base.main_company
+ext.contract.016_2023,016.2023 - Unidad de Aseguramiento y Apoyo  la Salud Administración Municipal Trinidad,016.2023,ext.partner.61,Contrato Marco,base.main_company
+ext.contract.017_2023,"017.2023 - Empresa Mcipal de Comercio y Gastronomia,UEB Topes de Collantes",017.2023,ext.partner.574,Contrato Marco,base.main_company
+ext.contract.s02_al_cm,"S02 al CM - Empresa Mcipal de Comercio y Gastronomia,UEB Topes de Collantes",S02 al CM,ext.partner.574,Servicio Ordenes de Trabajo,base.main_company
+ext.contract.018_2023,018.2023 - Unidad No.1 de Aseguramiento y Apoyo a la Administración Municipal Trinidad,018.2023,ext.partner.108,Contrato Marco,base.main_company
+ext.contract.s_01_al_ctto_marco,S 01 al Ctto Marco - Unidad No.1 de Aseguramiento y Apoyo a la Administración Municipal Trinidad,S 01 al Ctto Marco,ext.partner.108,Agregar Clausula,base.main_company
+ext.contract.s_02_al_ce_14,S 02 al CE 14 - Unidad No.1 de Aseguramiento y Apoyo a la Administración Municipal Trinidad,S 02 al CE 14,ext.partner.108,Terminación de Contrato,base.main_company
+ext.contract.ce_22,CE 22 - Unidad No.1 de Aseguramiento y Apoyo a la Administración Municipal Trinidad,CE 22,ext.partner.108,Soporte y Activación Versat,base.main_company
+ext.contract.ce_23,CE 23 - Unidad No.1 de Aseguramiento y Apoyo a la Administración Municipal Trinidad,CE 23,ext.partner.108,Soporte Servidores Linux,base.main_company
+ext.contract.019_2023,"019.2023 - Empresa Mcipal de Comercio y Gastronomia , UEB Restaurante Guamuhaya",019.2023,ext.partner.558,Contrato Marco,base.main_company
+ext.contract.s01_al_ctto_marco,"S01 al Ctto Marco - Empresa Mcipal de Comercio y Gastronomia , UEB Restaurante Guamuhaya",S01 al Ctto Marco,ext.partner.558,Ordenes de Trabajo,base.main_company
+ext.contract.020_2023,020.2023 - Unidad de Aseguramiento y Apoyo a la Cultura Trinidad,020.2023,ext.partner.32,Contrato Marco,base.main_company
+ext.contract.021_2023,"021.2023 - Empresa Mcipal de Comercio y Gastronomia, UEB  Restaurante Bodeguita Trinitaria",021.2023,ext.partner.588,Contrato Marco,base.main_company
+ext.contract.022_2023,022.2023 - Hospital General Tomas Carrero Galiano,022.2023,ext.partner.58,Contrato Marco,base.main_company
+ext.contract.023_2023,023.2023 - Soc.Mercantil Manga SRC S.R.L,023.2023,ext.partner.581,Contrato Marco,base.main_company
+ext.contract.024_2023,024.2023 - Soc.Mercantil Guitarra Mia S.U.R.L,024.2023,ext.partner.614,Contrato Marco,base.main_company
+ext.contract.s01_al_ce03,S01 al CE03 - Soc.Mercantil Guitarra Mia S.U.R.L,S01 al CE03,ext.partner.614,Cambio de Precio,base.main_company
+ext.contract.025_2023,025.2023 - UPR Unidad No.1 de Aseguramiento y Apoyo Administración Mcpal Jatibonico,025.2023,ext.partner.77,Contrato Marco,base.main_company
+ext.contract.026_2023,026.2023 - Unidad No.1 Aseguaramiento y Apoyo a la Administración Municipal Taguasco,026.2023,ext.partner.187,Contrato Marco,base.main_company
+ext.contract.027_2023,027.2023 - Direccion Municpal de Servicios Comunales Jatibonico,027.2023,ext.partner.386,Contrato Marco,base.main_company
+ext.contract.028_2023,028.2023 - Unidad de Aseguramiento y Apoyo al Deporte Administración Municipal Taguasco,028.2023,ext.partner.531,Contrato Marco,base.main_company
+ext.contract.029_2023,029.2023 - UBPC Peralejos,029.2023,ext.partner.460,Contrato Marco,base.main_company
+ext.contract.030_2023,030.2023 - Empresa Agroindustrial de Granos Sur del Jibaro,030.2023,ext.partner.433,Contrato Marco,base.main_company
+ext.contract.031_2023,031.2023 - Empresa Municipal de Comercio y Gastronomia La Sierpe,031.2023,ext.partner.363,Contrato Marco,base.main_company
+ext.contract.032_2023,032.2023 - Unidad de Aseguramiento y Apoyo a la Salud Administración Municipal La Sierpe,032.2023,ext.partner.373,Contrato Marco,base.main_company
+ext.contract.033_2023,033.2023 - Unidad de Aseguramiento y Apoyo al Deporte Administración Municipal Trinidad,033.2023,ext.partner.352,Contrato Marco,base.main_company
+ext.contract.034_2023,034.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB Urbano II,034.2023,ext.partner.637,Contrato Marco,base.main_company
+ext.contract.035_2023,"035.2023 - Empresa Mcpal de Comercio y Gastronomia Cab., UEB Urbano I",035.2023,ext.partner.638,Contrato Marco,base.main_company
+ext.contract.036_2023,036.2023 - Unidad de Aseguramiento y Apoyo a la Salud Administración Municipal Cabaiguán,036.2023,ext.partner.506,Contrato Marco,base.main_company
+ext.contract.037_2023,037.2023 - Unidad de Aseguramiento y Apoyo al Deporte Administración Municipal Cabaiguán,037.2023,ext.partner.474,Contrato Marco,base.main_company
+ext.contract.038_2023,038.2023 - Hospital Psiquiatrico Docente Provincial,038.2023,ext.partner.394,Contrato Marco,base.main_company
+ext.contract.039_2023,039.2023 - Empresa Agroforestal Trinidad,039.2023,ext.partner.38,Contrato Marco,base.main_company
+ext.contract.suplemento_al_ce_02,Suplemento al CE 02 - Empresa Agroforestal Trinidad,Suplemento al CE 02,ext.partner.38,Terminación con una Unidad,base.main_company
+ext.contract.suplemento_al_ce_04,Suplemento al CE 04 - Empresa Agroforestal Trinidad,Suplemento al CE 04,ext.partner.38,Terminación por cambio de precio,base.main_company
+ext.contract.040_2023,040.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB La Milanesa,040.2023,ext.partner.645,Contrato Marco,base.main_company
+ext.contract.041_2023,041.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB El Sevilla,041.2023,ext.partner.647,Contrato Marco,base.main_company
+ext.contract.042_2023,042.2023 - Empresa Provincial de Aprovechamiento Hidráulico Sancti Spíritus,042.2023,ext.partner.91,Contrato Marco,base.main_company
+ext.contract.043_2023,043.2023 - Emp. Provincial Producciones Varias Sancti Spíritus,043.2023,ext.partner.20,Contrato Marco,base.main_company
+ext.contract.044_2023,044.2023 - Empresa de Alojamiento Sancti Spiritus,044.2023,ext.partner.337,Contrato Marco,base.main_company
+ext.contract.045_2023,045.2023 - Empresa Porcina Sancti Spiritus,045.2023,ext.partner.133,Contrato Marco,base.main_company
+ext.contract.046_2023,046.2023 - UPR Unidad No.1 de Aseguramiento y Apoyo Administración Mcpal SS,046.2023,ext.partner.46,Contrato Marco,base.main_company
+ext.contract.047_2023,047.2023 - Grupo Empresarial Comercio Sancti Spíritus,047.2023,ext.partner.314,Contrato Marco,base.main_company
+ext.contract.048_2023,048.2023 - Unidad 1 Aseguramiento y Apoyo Administración Provincial,048.2023,ext.partner.15,Contrato Marco,base.main_company
+ext.contract.049_2023,049.2023 - UCTB Estación Territorial de Investigaciones de Granos Sur del Jibaro,049.2023,ext.partner.203,Contrato Marco,base.main_company
+ext.contract.050_2023,050.2023 - Unidad No.1 Aseguramiento y Apoyo Administracion Municipal La Sierpe,050.2023,ext.partner.250,Contrato Marco,base.main_company
+ext.contract.051_2023,"051.2023 - Empresa Comerc.Prod.Agropecuarios, UEB Frutas Selectas Sancti Spíritus",051.2023,ext.partner.269,Contrato Marco,base.main_company
+ext.contract.052_2023,052.2023 - Filial Copextel  Sancti Spíritus SA,052.2023,ext.partner.50,Contrato Marco,base.main_company
+ext.contract.053_2023,053.2023 - Emisora Provincial de Radio Sancti Spíritus,053.2023,ext.partner.104,Contrato Marco,base.main_company
+ext.contract.054_2023,054.2023 - Empresa Electrica Sancti Spiritus,054.2023,ext.partner.415,Contrato Marco,base.main_company
+ext.contract.055_2023,055.2023 - Empresa Provincial Productora Materiales Construcción,055.2023,ext.partner.323,Contrato Marco,base.main_company
+ext.contract.056_2023,056.2023 - Delegación Provincial de Ordenamiento Territorial y Urbanismo Sancti Spíritus,056.2023,ext.partner.88,Contrato Marco,base.main_company
+ext.contract.057_2023,057.2023 - Empresa Filial Panelec,057.2023,ext.partner.79,Contrato Marco,base.main_company
+ext.contract.058_2023,058.2023 - UPRTE Centro de Servicios y Recreación Ambiental de Sancti Spíritus (CSASS),058.2023,ext.partner.656,Contrato Marco,base.main_company
+ext.contract.059_2023,059.2023 - Empresa Agroforestal Sancti Spíritus,059.2023,ext.partner.219,Contrato Marco,base.main_company
+ext.contract.060_2023,060.2023 - Empresa de Construcción y Montaje de Sancti Spíritus,060.2023,ext.partner.430,Contrato Marco,base.main_company
+ext.contract.061_2023,061.2023 - Empresa Provincial Farmacias y Opticas,061.2023,ext.partner.159,Contrato Marco,base.main_company
+ext.contract.062_2023,062.2023 - Unidad de Aseguramiento y Apoyo a la Educacion Admon Provincial SSp,062.2023,ext.partner.90,Contrato Marco,base.main_company
+ext.contract.063_2023,063.2023 - Sala de Televisión Provincial Sancti Spíritus,063.2023,ext.partner.419,Contrato Marco,base.main_company
+ext.contract.064_2023,"064.2023 - Asociación Nacional de Ciegos, Filial Prov. ANCI Sancti Spíritus",064.2023,ext.partner.200,Contrato Marco,base.main_company
+ext.contract.065_2023,065.2023 - Direccion Municipal de Educación Sancti Spíritus,065.2023,ext.partner.194,Contrato Marco,base.main_company
+ext.contract.066_2023,066.2023 - Empresa de Proyectos de Arquitectura e Ingenieria de Sancti Spíritus,066.2023,ext.partner.156,Contrato Marco,base.main_company
+ext.contract.067_2023,067.2023 - Empresa Provincial de Construcciones de Sancti Spiritus,067.2023,ext.partner.361,Contrato Marco,base.main_company
+ext.contract.068_2023,068.2023 - Empresa Municipal Comercio Sancti Spíritus,068.2023,ext.partner.182,Contrato Marco,base.main_company
+ext.contract.069_2023,069.2023 - Empresa Filial Camiones Sancti Spiritus,069.2023,ext.partner.141,Contrato Marco,base.main_company
+ext.contract.070_2023,070.2023 - Empresa Municipal de Gastronomia Sancti Spíritus,070.2023,ext.partner.73,Contrato Marco,base.main_company
+ext.contract.sup_01_03,Sup 01 03 - Empresa Municipal de Gastronomia Sancti Spíritus,Sup 01 03,ext.partner.73,Cambio de precio 1 mes,base.main_company
+ext.contract.071_2023,"071.2023 - Emp. Agroforestal Trinidad, UEB Ganadera Delicias",071.2023,ext.partner.696,Contrato Marco,base.main_company
+ext.contract.072_2023,072.2023 - Soc. Merc. MVL Materiales y Construcciones S.R.L.,072.2023,ext.partner.713,Contrato Marco,base.main_company
+ext.contract.073_2023,073.2023 - Unidad de Aseguramiento y Apoyo a la Educación Administración Municipal Yaguajay,073.2023,ext.partner.78,Contrato Marco,base.main_company
+ext.contract.074_2023,074.2023 - Unidad de Aseguramiento y Apoyo a la Educación Administración Municpal Cabaiguan,074.2023,ext.partner.101,Contrato Marco,base.main_company
+ext.contract.075_2023,075.2023 - Soc.Merc. Los Martinez S.U.R.L.,075.2023,ext.partner.714,Contrato Marco,base.main_company
+ext.contract.076_2023,076.2023 - Empresa de Cemento Siguaney,076.2023,ext.partner.121,Contrato Marco,base.main_company
+ext.contract.077_2023,077.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB El Siboney,077.2023,ext.partner.650,Contrato Marco,base.main_company
+ext.contract.078_2023,078.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB El La Central,078.2023,ext.partner.654,Contrato Marco,base.main_company
+ext.contract.079_2023,079.2023 - Empresa Comercial del Cemento UEB Comercializadora Siguaney,079.2023,ext.partner.304,Contrato Marco,base.main_company
+ext.contract.080_2023,080.2023 - UBPC El Meso,080.2023,ext.partner.297,Contrato Marco,base.main_company
+ext.contract.081_2023,081.2023 - Sociedad Mercantil Carmona S.U.R.L,081.2023,ext.partner.595,Contrato Marco,base.main_company
+ext.contract.082_2023,082.2023 - CPA Panchito Gomez Toro,082.2023,ext.partner.537,Contrato Marco,base.main_company
+ext.contract.083_2023,083.2023 - Empresa Municipal de Comercio y Gastronomia Jatibonico,083.2023,ext.partner.295,Contrato Marco,base.main_company
+ext.contract.s01_a_cm,S01 a CM - Empresa Municipal de Comercio y Gastronomia Jatibonico,S01 a CM,ext.partner.295,Ordenes de Trabajo,base.main_company
+ext.contract.084_2023,084.2023 - Unidad No.1 de Aseguramiento y Apoyo a la Administración Municipal Yaguajay,084.2023,ext.partner.127,Contrato Marco,base.main_company
+ext.contract.085_2023,085.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB Potrerillo,085.2023,ext.partner.652,Contrato Marco,base.main_company
+ext.contract.086_2023,"086.2023 - UP Unidad Prov. Apoyo a la Actv Cultural, Proyecto de Desarrollo Local ¨Casa de la Guayabera¨",086.2023,ext.partner.5,Contrato Marco,base.main_company
+ext.contract.087_2023,087.2023 - Empresa Avicola Sancti Spiritus,087.2023,ext.partner.339,Contrato Marco,base.main_company
+ext.contract.088_2023,088.2023 - Soc.Merc. Landservi S.U.R.L,088.2023,ext.partner.7,Contrato Marco,base.main_company
+ext.contract.089_2023,"089.2023 - Empresa Comercio y Gastronomia Cabaiguan, UEB La Francia",089.2023,ext.partner.628,Contrato Marco,base.main_company
+ext.contract.090_2023,090.2023 - Empresa Mcipal de Comercio y Gastronomia Cab. UEB El Caney,090.2023,ext.partner.648,Contrato Marco,base.main_company
+ext.contract.091_2023,091.2023 - U/P Direccion Mcipal de Vivienda Fomento,091.2023,ext.partner.206,Contrato Marco,base.main_company
+ext.contract.092_2023,092.2023 - Direccion Municipal Servicios Comunales Cabaiguan,092.2023,ext.partner.307,Contrato Marco,base.main_company
+ext.contract.s01_al_ce_04,S01 al CE 04 - Direccion Municipal Servicios Comunales Cabaiguan,S01 al CE 04,ext.partner.307,Terminación Contrato,base.main_company
+ext.contract.093_2023,093.2023 - Soc.Mercantil ECOGESTA S.R.L,093.2023,ext.partner.553,Contrato Marco,base.main_company
+ext.contract.s_01_al_ce_01,S 01 al CE 01 - Soc.Mercantil ECOGESTA S.R.L,S 01 al CE 01,ext.partner.553,Cambio Precio,base.main_company
+ext.contract.094_2023,094.2023 - Empresa Municipal  Comercio y Gastronomia Cabaiguan,094.2023,ext.partner.242,Contrato Marco,base.main_company
+ext.contract.095_2023,095.2023 - Empresa Comercio y Gastronomia Cabaiguan  UEB La Llave,095.2023,ext.partner.631,Contrato Marco,base.main_company
+ext.contract.096_2023,096.2023 - Emp. Mcipal Comercio y Gastronomia Cabaiguan UEB Cadena Imagen,096.2023,ext.partner.606,Contrato Marco,base.main_company
+ext.contract.097_2023,097.2023 - Unidad de Aseguramiento y Apoyo al Deporte Administración Municipal Fomento,097.2023,ext.partner.443,Contrato Marco,base.main_company
+ext.contract.098_2023,098.2023 - Soc.Merc. Constructora Caonabo S.U.R.L,098.2023,ext.partner.688,Contrato Marco,base.main_company
+ext.contract.099_2023,099.2023 - CCS Camilo Cienfuegos,099.2023,ext.partner.503,Contrato Marco,base.main_company
+ext.contract.100_2023,100.2023 - Sociedad Mercantil Metal Ferrer S.R.L,100.2023,ext.partner.81,Contrato Marco,base.main_company
+ext.contract.101_2023,101.2023 - Empresa Nacional Frigorificos. UEB Frigorífica 800 Sancti Spíritus,101.2023,ext.partner.251,Contrato Marco,base.main_company
+ext.contract.102_2023,102.2023 - Empresa de Taxi-Cuba. Agencia Trinidad,102.2023,ext.partner.425,Contrato Marco,base.main_company
+ext.contract.103_2023,103.2023 - Direccion Municipal de Servicios Comunales La Sierpe,103.2023,ext.partner.368,Contrato Marco,base.main_company
+ext.contract.104_2023,104.2023 - UBPC El Cedro,104.2023,ext.partner.509,Contrato Marco,base.main_company
+ext.contract.105_2023,105.2023 - UP Apoyo a la Actividad Cultural La Sierpe,105.2023,ext.partner.367,Contrato Marco,base.main_company
+ext.contract.106_2023,106.2023 - Unidad de Aseguramiento y Apoyo a la Educación Administración Municipal La Sierpe,106.2023,ext.partner.293,Contrato Marco,base.main_company
+ext.contract.107_2023,107.2023 - CCS Ernesto Che Guevara,107.2023,ext.partner.504,Contrato Marco,base.main_company
+ext.contract.108_2023,108.2023 - Empresa Comercio y Gastronomia Cabaiguan  UEB La Aurora,108.2023,ext.partner.633,Contrato Marco,base.main_company
+ext.contract.109_2023,"109.2023 - Empresa Genetica Porcina, UEB Cabaiguan",109.2023,ext.partner.355,Contrato Marco,base.main_company
+ext.contract.110_2023,110.2023 - Unidad No.1 de Aseguramiento y Apoyo Administración Municipal Fomento,110.2023,ext.partner.70,Contrato Marco,base.main_company
+ext.contract.111_2023,111.2023 - Mypime SURL Delicias Glez Jat,111.2023,ext.partner.76,Contrato Marco,base.main_company
+ext.contract.113_2023,113.2023 - Unidad de Aseguramiento y Apoyo a la Educación Administración Municipal Fomento,113.2023,ext.partner.358,Contrato Marco,base.main_company
+ext.contract.114_2023,114.2023 - CNA La Esperanza,114.2023,ext.partner.437,Contrato Marco,base.main_company
+ext.contract.115_2023,115.2023 - Unidad de Aseguramiento y Apoyo a la Salud Administración Municipal Fomento,115.2023,ext.partner.545,Contrato Marco,base.main_company
+ext.contract.116_2023,116.2023 - Empresa Municpal de Comercio y Gastronomia Fomento,116.2023,ext.partner.324,Contrato Marco,base.main_company
+ext.contract.117_2023,"117.2023 - Empresa Marmoles Cubanos, UEB Marmoles Centro",117.2023,ext.partner.80,Contrato Marco,base.main_company
+ext.contract.118_2023,118.2023 - Empresa Agroforestal Ramon Ponciano,118.2023,ext.partner.196,Contrato Marco,base.main_company
+ext.contract.119_2023,119.2023 - Emp. Mcipal Comercio y Gastronomia Fomento UEB Venceremos,119.2023,ext.partner.605,Contrato Marco,base.main_company
+ext.contract.120_2023,120.2023 - Emp. Mcipal Comercio y Gastronomia Fomento UEB Lumumba,120.2023,ext.partner.602,Contrato Marco,base.main_company
+ext.contract.121_2023,"121.2023 - Empresa de Construcción y Montaje de Sancti Spíritus, UEB Servcio a Trabajadores",121.2023,ext.partner.17,Contrato Marco,base.main_company
+ext.contract.122_2023,"122.2023 - Empresa de Construcción y Montaje de Sancti Spíritus, Construcción y Montaje",122.2023,ext.partner.430,Contrato Marco,base.main_company
+ext.contract.123_2023,123.2023 - Dirección Territorial CEDAI Sancti Spíritus,123.2023,ext.partner.237,Contrato Marco,base.main_company
+ext.contract.124_2023,124.2023 - Empresa Provincial de Aseguramiento y Servicio a la Salud Sancti Spíritus,124.2023,ext.partner.294,Contrato Marco,base.main_company
+ext.contract.125_2023,125.2023 - Empresa LABIOFAM Sancti Spiritus,125.2023,ext.partner.181,Contrato Marco,base.main_company
+ext.contract.126_2023,126.2023 - Unidad Aseguramiento y Apoyo al Deporte Administración Municipal Jatibonico,126.2023,ext.partner.452,Contrato Marco,base.main_company
+ext.contract.127_2023,127.2023 - Empresa Provincial de Transporte Sancti Spíritus,127.2023,ext.partner.68,Contrato Marco,base.main_company
+ext.contract.ce_24,CE 24 - Empresa Provincial de Transporte Sancti Spíritus,CE 24,ext.partner.68,Soporte y Activación VERSAT,base.main_company
+ext.contract.ce_25,CE 25 - Empresa Provincial de Transporte Sancti Spíritus,CE 25,ext.partner.68,Lic.y Soporte Segurmática,base.main_company
+ext.contract.128_2023,128.2023 - EIDE Provincial Lino Salabarría Pupo,128.2023,ext.partner.157,Contrato Marco,base.main_company
+ext.contract.129_2023,129.2023 - Empresa Prov. Abastecimiento y Servicios Educación (EPASE),129.2023,ext.partner.271,Contrato Marco,base.main_company
+ext.contract.130_2023,"130.2023 - Empresa Municipal de Gastronomia Sancti Spíritus, UEB Restaurante 12 Plantas",130.2023,ext.partner.12,Contrato Marco,base.main_company
+ext.contract.131_2023,"131.2023 - Empresa Municipal de Gastronomia Sancti Spíritus, UEB Restaurante La Universal",131.2023,ext.partner.31,Contrato Marco,base.main_company
+ext.contract.132_2023,"132.2023 - Empresa Municipal Comercio Sancti Spíritus, UEB El Convenio",132.2023,ext.partner.37,Contrato Marco,base.main_company
+ext.contract.133_2023,"133.2023 - Empresa Municipal de Gastronomia Sancti Spíritus, UEB Coopelia",133.2023,ext.partner.47,Contrato Marco,base.main_company
+ext.contract.134_2023,"134.2023 - Emp.Mcpal Comercio y Gastronomia Fomento, UEB Centro de Elaboracion",134.2023,ext.partner.593,Contrato Marco,base.main_company
+ext.contract.135_2023,"135.2023 - Emp. Comercio y Gastronomia Cab, UEB La Republica",135.2023,ext.partner.644,Contrato Marco,base.main_company
+ext.contract.136_2023,"136.2023 - Emp. Comercio y Gastronomia Cab, UEB La Domestica",136.2023,ext.partner.651,Contrato Marco,base.main_company
+ext.contract.137_2023,"137.2023 - Emp.Mcpal Comercio y Gastronomia Fomento, UEB  Norte",137.2023,ext.partner.600,Contrato Marco,base.main_company
+ext.contract.138_2023,"138.2023 - Emp.Mcpal Comercio y Gastronomia Fomento, UEB Sur",138.2023,ext.partner.604,Contrato Marco,base.main_company
+ext.contract.139_2023,"139.2023 - Emp.Mcpal Comercio y Gastronomia Cabaiguan, UEB El Ladrillo",139.2023,ext.partner.616,Contrato Marco,base.main_company
+ext.contract.ce_26,CE 26 - Empresa Provincial de Transporte Sancti Spíritus,CE 26,ext.partner.68,PSI,base.main_company
+ext.contract.140_2023,140.2023 - Soc. Merc. Ryla Bebidas y Alimentos S.R.L.,140.2023,ext.partner.686,Contrato Marco,base.main_company
+ext.contract.141_2023,"141.2023 - Empresa de Educacion Vial y Conducción, UEB Escuela de Educacion Vial y Conduccion Sancti Spiritus",141.2023,ext.partner.459,Contrato Marco,base.main_company
+ext.contract.142_2023,142.2023 - CNA La Ranchuelera Sancti Spíritus,142.2023,ext.partner.582,Contrato Marco,base.main_company
+ext.contract.143_2023,"143.2023 - Federación de Mujeres Cubanas, Comité Prov. FMC S.S",143.2023,ext.partner.594,Contrato Marco,base.main_company
+ext.contract.144_2023,144.2023 - Unidad No.2 de Aseguramiento y Apoyo Admón. Provincial S.Sp,144.2023,ext.partner.711,Contrato Marco,base.main_company
+ext.contract.145_2023,145.2023 - Acopio y Beneficio de Tabaco Sancti Spíritus,145.2023,ext.partner.40,Contrato Marco,base.main_company
+ext.contract.146_2023,146.2023 - UPR Universidad de Ciencias Médicas Sancti Spíritus,146.2023,ext.partner.59,Contrato Marco,base.main_company
+ext.contract.147_2023,147.2023 - Centro Provincial de Higiene y Epidemiología Sancti Spíritus,147.2023,ext.partner.57,Contrato Marco,base.main_company
+ext.contract.148_2023,148.2023 - Empresa de Materiales de la Construcción de Sancti Spíritus,148.2023,ext.partner.129,Contrato Marco,base.main_company
+ext.contract.149_2023,"149.2023 - Asociación Nac. de Agricultores Pequeños, Dir. Provincial Sancti Spíritus",149.2023,ext.partner.236,Contrato Marco,base.main_company
+ext.contract.150_2023,"150.2023 - Empresa Invest. y Proyectos Hidraulicos VC, UEB Sancti Spíritus",150.2023,ext.partner.218,Contrato Marco,base.main_company
+ext.contract.151_2023,151.2023 - Empresa Provincial de Servicios Legales Sancti Spiritus,151.2023,ext.partner.429,Contrato Marco,base.main_company
+ext.contract.152_2023,152.2023 - Empresa de Unidades de Administración Comercial MININT,152.2023,ext.partner.414,Contrato Marco,base.main_company
+ext.contract.153_2023,153.2023 - EES Empresa Provincial de Acopio Sancti Spíritus,153.2023,ext.partner.408,Contrato Marco,base.main_company
+ext.contract.154_2023,154.2023 - Delegación Provincial de Recursos Hidráulicos de Sancti Spíritus,154.2023,ext.partner.241,Contrato Marco,base.main_company
+ext.contract.155_2023,155.2023 - Unidad Provincial de Aseguramiento y Apoyo a la salud Pública Artemisa,155.2023,ext.partner.669,Contrato Marco,base.main_company
+ext.contract.156_2023,"156.2023 - Emp. Aplicaciones Informáticas, UEB División Santiago de Cuba",156.2023,ext.partner.143,Contrato Marco,base.main_company
+ext.contract.emp__aplicaciones_informáticas__ueb_división_santiago_de_cuba,"Emp. Aplicaciones Informáticas, UEB División Santiago de Cuba",,ext.partner.143,,base.main_company
+ext.contract.157_2023,157.2023 - Empresa Comercializadora AXESS,157.2023,ext.partner.348,Contrato Marco,base.main_company
+ext.contract.158_2023,158.2023 - Empresa de Acueducto y Alcantarillado Sancti Spíritus,158.2023,ext.partner.232,Contrato Marco,base.main_company
+ext.contract.suplemento_1,Suplemento 1 - Empresa de Acueducto y Alcantarillado Sancti Spíritus,Suplemento 1,ext.partner.232,Cierre contrato específico,base.main_company
+ext.contract.159_2023,159.2023 - Unidad de Aseguramiento y Apoyo a la salud Pinar del Río,159.2023,ext.partner.670,Contrato Marco,base.main_company
+ext.contract.160_2023,"160.2023 - Empresa Omnibus Nacional, UEB Sancti Spíritus",160.2023,ext.partner.195,Contrato Marco,base.main_company
+ext.contract.161_2023,161.2023 - Empresa Refinería de Petróleo “Sergio Soto”,161.2023,ext.partner.627,Contrato Marco,base.main_company
+ext.contract.162_2023,"162.2023 - UP Instituto Politecnico ""Armando de la Rosa Ruiz""",162.2023,ext.partner.245,Contrato Marco,base.main_company
+ext.contract.163_2023,163.2023 - Empresa Agropecuaria e Industrial del Minint Sancti Spiritus,163.2023,ext.partner.484,Contrato Marco,base.main_company
+ext.contract.164_2023,164.2023 - Empresa de Suministros Agropecuarios Sancti Spíritus,164.2023,ext.partner.239,Contrato Marco,base.main_company
+ext.contract.suplemento,suplemento - Empresa de Suministros Agropecuarios Sancti Spíritus,suplemento,ext.partner.239,Suplemento para facturar por OT,base.main_company
+ext.contract.165_2023,165.2023 - Empresa Filial Talleres Agropecuarios,165.2023,ext.partner.525,Contrato Marco,base.main_company
+ext.contract.166_2023,"166.2023 - Empresa Desmonte y Construcción, UEB Desmonte y Construcción Sancti Spíritus",166.2023,ext.partner.147,Contrato Marco,base.main_company
+ext.contract.167_2023,"167.2023 - Empresa Pesquera Sancti Spíritus, PESCASPIR",167.2023,ext.partner.75,Contrato Marco,base.main_company
+ext.contract.ce04,"CE04 - Empresa Pesquera Sancti Spíritus, PESCASPIR",CE04,ext.partner.75,Asesoramiento PSI,base.main_company
+ext.contract.168_2023,168.2023 - Dirección Archivo Histórico Provincial de Sancti Spíritus,168.2023,ext.partner.116,Contrato Marco,base.main_company
+ext.contract.169_2023,"169.2023 - Emp.Mcpal Comercio y Gastronomia Cabaiguan, UEB Jiquima",169.2023,ext.partner.629,Contrato Marco,base.main_company
+ext.contract.170_2023,170.2023 - UPR Unidad de Laboratorios Centrales de Sanidad Agropecuaria ULCSSA,170.2023,ext.partner.150,Contrato Marco,base.main_company
+ext.contract.171_2023,171.2023 - Hospital Provincial de Rehabilitación,171.2023,ext.partner.192,Contrato Marco,base.main_company
+ext.contract.172_2023,172.2023 - Asociación Nacional de Sordos,172.2023,ext.partner.306,Contrato Marco,base.main_company
+ext.contract.173_2023,173.2023 - Sociedad Unipersonal de Responsabilidad Limitada CarnesMix S.U.R.L,173.2023,ext.partner.677,Contrato Marco,base.main_company
+ext.contract.174_2023,"174.2023 - Emp.Mcpal Comercio y Gastronomia Fomento, UEB El Criollo",174.2023,ext.partner.599,Contrato Marco,base.main_company
+ext.contract.175_2023,"175.2023 - Empresa Transporte Escolar, UEB Sancti Spíritus",175.2023,ext.partner.138,Contrato Marco,base.main_company
+ext.contract.176_2023,176.2023 - Soc.Merc.Construcciones IC S.U.R.L,176.2023,ext.partner.54,Contrato Marco,base.main_company
+ext.contract.177_2023,177.2023 - Soc.Merc.Martínez y Calzada S.U.R.L,177.2023,ext.partner.56,Contrato Marco,base.main_company
+ext.contract.178_2023,178.2023 - Soc.Merc.La Trinidad S.U.R.L,178.2023,ext.partner.65,Contrato Marco,base.main_company
+ext.contract.179_2023,179.2023 - Soc.Merc. Comercial LABIDA S.U.R.L.,179.2023,ext.partner.52,Contrato Marco,base.main_company
+ext.contract.180_2023,"180.2023 - Empresa Comercializadora de Tabaco en Rama, UEB División Comercializadora Centro Este",180.2023,ext.partner.396,Contrato Marco,base.main_company
+ext.contract.181_2023,181.2023 - Unidad de Aseguramiento y Apoyo al Deporte Administración Provincial Sancti Spíritus,181.2023,ext.partner.191,Contrato Marco,base.main_company
+ext.contract.182_2023,182.2023 - UPR Unidad de Laboratorios Centrales de Sanidad Agropecuaria ULCSSA,182.2023,ext.partner.150,Contrato Marco,base.main_company
+ext.contract.183_2023,183.2023 - LA ESTANCIA SA,183.2023,ext.partner.717,Contrato Marco,base.main_company
+ext.contract.184_2023,184.2023 - Empresa de Aseguramiento y Logística Hidráulica,184.2023,ext.partner.422,Contrato Marco,base.main_company
+ext.contract.185_2023,185.2023 - Filial Provincial Oficina Nacional  de Inspección del Trabajo,185.2023,ext.partner.145,Contrato Marco,base.main_company
+ext.contract.186_2023,"186.2023 - Empresa Municipal Comercio Sancti Spíritus, UEB Garaita",186.2023,ext.partner.67,Contrato Marco,base.main_company
+ext.contract.187_23,187.23 - UPR Centro Provincial Electromedicina Sancti Spíritus,187.23,ext.partner.62,Contrato Marco,base.main_company
+ext.contract.188_2023,188.2023 - Direccion Municipal de la Vivienda de La Sierpe,188.2023,ext.partner.69,Contrato Marco,base.main_company
+ext.contract.189_2023,189.2023 - Oficina Nacional de Administración Tributaria ONAT,189.2023,ext.partner.238,Contrato Marco,base.main_company
+ext.contract.190_2023,190.2023 - Empresa de Campismo Popular,190.2023,ext.partner.14,Contrato Marco,base.main_company
+ext.contract.191_2023,"191.2023 - Unidad Inspec. Estatal de la Construccion, Oficina Insp. Est. Const. S.S",191.2023,ext.partner.254,Contrato Marco,base.main_company
+ext.contract.192_2023,"192.2023 - Empresa de Seguros Nacionales, UEB Dirección Provincial de Seguros Sancti Spíritus",192.2023,ext.partner.550,Contrato Marco,base.main_company
+ext.contract.193_2023,193.2023 - Soc. Merc. MECOALYG S.R.L.,193.2023,ext.partner.668,Contrato Marco,base.main_company
+ext.contract.194_2023,194.2023 - Soc. Merc. Restaurante La Balanza S.U.R.L,194.2023,ext.partner.611,Contrato Marco,base.main_company
+ext.contract.195_2023,195.2023 - Soc. Merc. Decort 3D ARTE Y LUJO S.U.R.L,195.2023,ext.partner.615,Contrato Marco,base.main_company
+ext.contract.196_2023,196.2023 - Soc. Merc. Arte con Sabor S.R.L.,196.2023,ext.partner.619,Contrato Marco,base.main_company
+ext.contract.197_2023,197.2023 - Soc. Merc. DYD S.R.L,197.2023,ext.partner.626,Contrato Marco,base.main_company
+ext.contract.198_2023,198.2023 - Unidad Empresarial de Base  Cubana del Pan  Sancti Spíritus,198.2023,ext.partner.85,Contrato Marco,base.main_company
+ext.contract.199_2023,199.2023 - Fiscalía Provincial de Sancti Spíritus,199.2023,ext.partner.89,Contrato Marco,base.main_company
+ext.contract.200_2023,200.2023 - Direccion Municipal de la Vivienda Jatibonico,200.2023,ext.partner.329,Contrato Marco,base.main_company
+ext.contract.201_2023,201.2023 - Direccion Municipal de la Vivienda Taguasco,201.2023,ext.partner.513,Contrato Marco,base.main_company
+ext.contract.202_2023,202.2023 - UBPC Cristales,202.2023,ext.partner.601,Contrato Marco,base.main_company
+ext.contract.203_2023,"203.2023 - Empresa Fibrocemento Perdurit, UEB Fábrica Fibrocemento Sancti Spíritus",203.2023,ext.partner.202,Contrato Marco,base.main_company
+ext.contract.204_2023,204.2023 - TCP Ariel González Yero,204.2023,ext.partner.83,Contrato Marco,base.main_company
+ext.contract.205_2023,205.2023 - UBP UBPC Las Nuevas,205.2023,ext.partner.448,Contrato Marco,base.main_company
+ext.contract.206_2023,206.2023 - UBPC Sur del Jibaro,206.2023,ext.partner.495,Contrato Marco,base.main_company
+ext.contract.207_2023,207.2023 - Unidad de Aseguramiento y Apoyo al Deporte Administración Municipal La Sierpe,207.2023,ext.partner.350,Contrato Marco,base.main_company
+ext.contract.208_2023,208.2023 - Soc. Merc. Taller Servicios de Refrigeración y Climatización S.U.R.L,208.2023,ext.partner.610,Contrato Marco,base.main_company
+ext.contract.209_2023,"209.2023 - Empresa de Producciones Plásticas Escambray, ESCAM",209.2023,ext.partner.527,Contrato Marco,base.main_company
+ext.contract.ce__01,"CE  01 - Empresa de Producciones Plásticas Escambray, ESCAM",CE  01,ext.partner.527,Deudas Pendientes,base.main_company
+ext.contract.ce__03,"CE  03 - Empresa de Producciones Plásticas Escambray, ESCAM",CE  03,ext.partner.527,Suscripción y Soporte Energux,base.main_company
+ext.contract.ce__04,"CE  04 - Empresa de Producciones Plásticas Escambray, ESCAM",CE  04,ext.partner.527,Activación Licencia Versat,base.main_company
+ext.contract.ce__05,"CE  05 - Empresa de Producciones Plásticas Escambray, ESCAM",CE  05,ext.partner.527,Soporte Versat,base.main_company
+ext.contract.ce__06,"CE  06 - Empresa de Producciones Plásticas Escambray, ESCAM",CE  06,ext.partner.527,Suscripción y Soporte Energux,base.main_company
+ext.contract.210_2023,"210.2023 - Emp. de Cigarros ""Juan Mata Reyes""",210.2023,ext.partner.114,Contrato Marco,base.main_company
+ext.contract.211_2023,211.2023 - Empresa Prov. De Servicios Técnicos del Arquitecto de la Comunidad,211.2023,ext.partner.385,Contrato Marco,base.main_company
+ext.contract.212_2023,"212.2023 - Emp.Mcpal Comercio y Gastronomia Trinidad, UEB Logistica Termos Moviles",212.2023,ext.partner.609,Contrato Marco,base.main_company
+ext.contract.213_2023,"213.2023 - Emp.Mcpal Comercio y Gastronomia Trinidad, UEB Mixta FNTA",213.2023,ext.partner.607,Contrato Marco,base.main_company
+ext.contract.214_2023,"214.2023 - Empresa Taxis-Cuba, Agencia de Taxis Sancti Spíritus",214.2023,ext.partner.255,Contrato Marco,base.main_company
+ext.contract.215_2023,215.2023 - Instituto Nacional de Reservas Estatales Delegación Territorial Sancti Spíritus,215.2023,ext.partner.161,Contrato Marco,base.main_company
+ext.contract.216_2023,216.2023 - Empresa Municipal Agroindustrial Jatibonico,216.2023,ext.partner.82,Contrato Marco,base.main_company
+ext.contract.217_2023,217.2023 - UP Sanatorio Territorial ¨La Rosita¨,217.2023,ext.partner.512,Contrato Marco,base.main_company
+ext.contract.218_2023,218.2023 - Empresa de Construcciones de la Industria Eléctrica,218.2023,ext.partner.210,Contrato Marco,base.main_company
+ext.contract.219_2023,"219.2023 - Emp. Mcpal de Comercio y Gastronomia Cab., UEB Las Delicias",219.2023,ext.partner.655,Contrato Marco,base.main_company
+ext.contract.220_2023,220.2023 - Unidad Provincial de Apoyo a la Actividad Cultural Sancti Spíritus,220.2023,ext.partner.105,Contrato Marco,base.main_company
+ext.contract.221_2023,221.2023 - Unidad Empresarial de Base de Prefabricado y Premezclado Sancti Spíritus,221.2023,ext.partner.539,Contrato Marco,base.main_company
+ext.contract.222_2023,222.2023 - Centro de Ingeniería Genética y Biotecnología Sancti Spíritus,222.2023,ext.partner.48,Contrato Marco,base.main_company
+ext.contract.223_2023,223.2023 - Consejo Electoral Provincial Sancti Spíritus,223.2023,ext.partner.212,Contrato Marco,base.main_company
+ext.contract.224_2023,224.2023 - EES Empresa Prov Gestión Inmuebles Ssptus,224.2023,ext.partner.288,Contrato Marco,base.main_company
+ext.contract.225_2023,225.2023 - Emp. Provincial Mayorista Productos Alimenticios y otros bienes de consumo Sancti Spíritus,225.2023,ext.partner.11,Contrato Marco,base.main_company
+ext.contract.226_2023,226.2023 - Unidad Presupuestada Provincial de Salud Holguín,226.2023,ext.partner.664,Contrato Marco,base.main_company
+ext.contract.227_2023,227.2023 - UP Dirección Provincial de Salud Las Tunas,227.2023,ext.partner.676,Contrato Marco,base.main_company
+ext.contract.228_2023,228.2023 - UP Dirección Provincial de Salud Ciego de Ávila,228.2023,ext.partner.663,Contrato Marco,base.main_company
+ext.contract.229_2023,229.2023 - Unidad Administrativa Central Mayabeque,229.2023,ext.partner.662,Contrato Marco,base.main_company
+ext.contract.230_2023,230.2023 - Unidad Administrativa Central Villa Clara,230.2023,ext.partner.661,Contrato Marco,base.main_company
+ext.contract.231_2023,231.2023 - Delegacion Provincial de la Agricultura Sancti Spíritus,231.2023,ext.partner.357,Contrato Marco,base.main_company
+ext.contract.232_2023,232.2023 - Centro de Información y Gestión Tecnológica Sancti Spíritus CIGET,232.2023,ext.partner.33,Contrato Marco,base.main_company
+ext.contract.233_2023,233.2023 - Sucursal Nautica Marlin Trinidad,233.2023,ext.partner.695,Contrato Marco,base.main_company
+ext.contract.235_2023,235.2023 - Unidad de Aseg. Y Apoyo  a la Educación Administración Municipal Jatibonico,235.2023,ext.partner.354,Contrato Marco,base.main_company
+ext.contract.236_2023,236.2023 - Unidad de Aseguramiento y Apoyo a la Salud Administración Municipal Jatibonico,236.2023,ext.partner.356,Contrato Marco,base.main_company
+ext.contract.238_2023,238.2023 - CTC Municipal Ssptus,238.2023,ext.partner.84,Contrato Marco,base.main_company
+ext.contract.239_2023,239.2023 - UP Banco de Sangre Sancti Spíritus,239.2023,ext.partner.120,Contrato Marco,base.main_company
+ext.contract.240_2023,240.2023 - Emp. Comercializadora y de Servicios de Prod. Universales Sancti Spíritus,240.2023,ext.partner.244,Contrato Marco,base.main_company
+ext.contract.241_2023,241.2023 - Soc. Merc. H ACHE S.R.L,241.2023,ext.partner.620,Contrato Marco,base.main_company
+ext.contract.242_2023,242.2023 - Empresa Provincial Abastecimiento Técnico Material Sancti Spíritus (ATM),242.2023,ext.partner.320,Contrato Marco,base.main_company
+ext.contract.243_2023,243.2023 - Soc. Merc. Embutidos D´ Roque SRL,243.2023,ext.partner.86,Contrato Marco,base.main_company
+ext.contract.244_2023,244.2023 - Constructora Los Sánchez,244.2023,ext.partner.612,Contrato Marco,base.main_company
+ext.contract.245_2023,245.2023 - Direccion Municipal de la Vivienda Yaguajay,245.2023,ext.partner.455,Contrato Marco,base.main_company
+ext.contract.246_2023,246.2023 - UP Apoyo a la Actividad Cultural Yaguajay,246.2023,ext.partner.300,Contrato Marco,base.main_company
+ext.contract.247_2023,247.2023 - Universidad José Martí,247.2023,ext.partner.684,Contrato Marco,base.main_company
+ext.contract.248_2023,248.2023 - Empresa de Seguridad y Protección de Sancti Spíritus,248.2023,ext.partner.252,Contrato Marco,base.main_company
+ext.contract.249_2023,"249.2023 - Empresa Apicola Cubana, UEB Apicola Sancti Spiritus",249.2023,ext.partner.231,Contrato Marco,base.main_company
+ext.contract.250_2023,250.2023 - Soc. Merc. El Ñiñi S.R.L.,250.2023,ext.partner.693,Contrato Marco,base.main_company
+ext.contract.251_2023,"251.2023 - Emp.Mcpal Comercio y Gastronomia Fomento, UEB Hotel Escambray",251.2023,ext.partner.603,Contrato Marco,base.main_company
+ext.contract.252_2023,"252.2023 - Consultoría Jurídica Internacional, Sucursal de la Consultoría Jurídica Internacional S.Spíritus",252.2023,ext.partner.685,Contrato Marco,base.main_company
+ext.contract.253_2023,253.2023 - Direccion Municipal Servicios Comunales Fomento,253.2023,ext.partner.535,Contrato Marco,base.main_company
+ext.contract.254_2023,254.2023 - Soc. Merc. Negrín TerraPAS S.U.R.L.,254.2023,ext.partner.632,Contrato Marco,base.main_company
+ext.contract.255_2023,"255.2023 - Soc. Merc. Ecología, Materiales y Construcción EMATCONS SURL",255.2023,ext.partner.681,Contrato Marco,base.main_company
+ext.contract.256_2023,256.2023 - Soc. Merc. VITRIESMALTE S.R.L.,256.2023,ext.partner.584,Contrato Marco,base.main_company
+ext.contract.257_2023,257.2023 - Soc. Merc. SERVIESCAM S.U.R.L.,257.2023,ext.partner.583,Contrato Marco,base.main_company
+ext.contract.258_2023,258.2023 - Soc. Merc. Orfel Plásticos S.R.L.,258.2023,ext.partner.675,Contrato Marco,base.main_company
+ext.contract.259_2023,259.2023 - UP Apoyo a la Actividad Cultural Fomento,259.2023,ext.partner.505,Contrato Marco,base.main_company
+ext.contract.260_2023,260.2023 - Oficina del Conservador en la Ciudad Patrimonial de Sancti Spiritus,260.2023,ext.partner.526,Contrato Marco,base.main_company
+ext.contract.261_2023,261.2023 - Dirección Provincial salud Matanzas,261.2023,ext.partner.660,Contrato Marco,base.main_company
+ext.contract.262_2023,262.2023 - UP Provincial de Salud Camaguey,262.2023,ext.partner.453,Contrato Marco,base.main_company
+ext.contract.263_2023,263.2023 - Dirección Provincial de Salud Las Tunas,263.2023,ext.partner.673,Contrato Marco,base.main_company
+ext.contract.264_2023,"264.2023 - Empresa Provincial Comercializadora de la Música y los Espectáculos ""Rafael Gómez Mayea""",264.2023,ext.partner.18,Contrato Marco,base.main_company
+ext.contract.265_2023,265.2023 - Sociedad Mercantil SerBrit S.U.R.L,265.2023,ext.partner.586,Contrato Marco,base.main_company
+ext.contract.266_2023,"266.2023 - Empresa Comercializadora Escambray, UCT Sancti Spíritus",266.2023,ext.partner.276,Contrato Marco,base.main_company
+ext.contract.267_2023,267.2023 - Soc.Mercantil Constructora Génesis S.U.R.L,267.2023,ext.partner.715,Contrato Marco,base.main_company
+ext.contract.268_2023,268.2023 - Soc. Merc. Tribana S.R.L.,268.2023,ext.partner.692,Contrato Marco,base.main_company
+ext.contract.269_2023,269.2023 - Hogar Provincial Adulto Mayor Sancti Spíritus,269.2023,ext.partner.510,Contrato Marco,base.main_company
+ext.contract.270_2023,270.2023 - Empresa Militar Industrial de Aseguramiento Técnico Nro.2.Unidad Básica Nro.6,270.2023,ext.partner.547,Contrato Marco,base.main_company
+ext.contract.271_2023,"271.2023 - Emp. Aplicaciones Informáticas, UEB División Santiago de Cuba",271.2023,ext.partner.148,Contrato Marco,base.main_company
+ext.contract.001_2024,001.2024 - Empresa Agropecuaria Banao,001.2024,ext.partner.434,Ctto Marco,base.main_company
+ext.contract.002_2024,002.2024 - Dirección Provincial Joven Club de Computación y Electrónica Sancti Spíritus,002.2024,ext.partner.198,Ctto Marco,base.main_company
+ext.contract.003_2024,003.2024 - UBPC El Maja,003.2024,ext.partner.301,Ctto Marco,base.main_company
+ext.contract.004_2024,004.2024 - UBPC Francisco Hernandez,004.2024,ext.partner.514,Ctto Marco,base.main_company
+ext.contract.005_2024,005.2024 - Soc.Mercantil La Piedra S.R.L,005.2024,ext.partner.94,Ctto Marco,base.main_company
+ext.contract.006_2024,006.2024 - Unidad de Aseguramiento y Apoyo a la Salud Adm.Mcpal Yaguajay,006.2024,ext.partner.381,Ctto Marco,base.main_company
+ext.contract.007_2024,007.2024 - Direccion Municipal Servicios Comunales Taguasco,007.2024,ext.partner.490,Ctto Marco,base.main_company
+ext.contract.008_2024,008.2024 - Direccion Municipal Cultura y Arte Taguasco,008.2024,ext.partner.491,Ctto Marco,base.main_company
+ext.contract.009_2024,009.2024 - Unidad de Aseguramiento y Apoyo a la Salud Administración Municipal Taguasco,009.2024,ext.partner.36,Ctto Marco,base.main_company
+ext.contract.10_2024,10.2024 - Hospital Pedriático Docente Provincial ¨José Martí Pérez¨,10.2024,ext.partner.160,Ctto Marco,base.main_company
+ext.contract.011_2024,011.2024 - Emp. Pecuaria Venegas,011.2024,ext.partner.29,Ctto Marco,base.main_company
+ext.contract.012_2024,"012.2024 - Emp. de Transportacion de Trabajadores, UEB Transporte a Trabajadores Cienfuegos",012.2024,ext.partner.435,Ctto Marco,base.main_company
+ext.contract.013_2024,013.2024 - Oficina Provincial de la ONEI Sancti Spíritus,013.2024,ext.partner.136,Ctto Marco,base.main_company
+ext.contract.014_2024,014.2024 - UP Televisión Sancti Spíritus,014.2024,ext.partner.10,Ctto Marco,base.main_company
+ext.contract.015_2024,015.2024 - Tribunal Provincial Popular,015.2024,ext.partner.124,Ctto Marco,base.main_company
+ext.contract.016_2024,016.2024 - Soc. Merc. Constructora MADYPLAST S.R.L.,016.2024,ext.partner.678,Ctto Marco,base.main_company
+ext.contract.017_2024,017.2024 - Asociación Cubana Comunicadores Sociales,017.2024,ext.partner.213,Ctto Marco,base.main_company
+ext.contract.018_2024,"018.2024 - Prensa Latina, Agencia Inf.Latinoamericana S.A., Prensa Latina Sancti Spíritus",018.2024,ext.partner.507,Ctto Marco,base.main_company
+ext.contract.s01_cm,"S01 CM - Prensa Latina, Agencia Inf.Latinoamericana S.A., Prensa Latina Sancti Spíritus",S01 CM,ext.partner.507,Suplemento Modificación Servc por OT,base.main_company
+ext.contract.ce06,"CE06 - Prensa Latina, Agencia Inf.Latinoamericana S.A., Prensa Latina Sancti Spíritus",CE06,ext.partner.507,Licencia Antivirus y Soporte,base.main_company
+ext.contract.019_2024,019.2024 - Soc. Merc. GTI Grupo Tecnologico Integral S.R.L.,019.2024,ext.partner.578,Ctto Marco,base.main_company
+ext.contract.020_2024,"020.2024 - Emp.Mcpal Comercio y Gastronomia Trinidad, UEB Mixta Caracusey",020.2024,ext.partner.572,Contrato Marco,base.main_company
+ext.contract.021_2024,"021.2024 - Emp.Mcpal Comercio y Gastronomia Trinidad, UEB El Puerto",021.2024,ext.partner.571,Contrato Marco,base.main_company
+ext.contract.022_2024,"022.2024 - Emp.Mcpal Comercio y Gastronomia Trinidad, UEB Centro de Elaboracion",022.2024,ext.partner.570,Contrato Marco,base.main_company
+ext.contract.023_2024,"023.2024 - Emp.Mcpal Comercio y Gastronomia Trinidad, UEB Mixta Condado",023.2024,ext.partner.560,Contrato Marco,base.main_company
+ext.contract.024_2024,"024.2024 - Emp.Mcpal Comercio y Gastronomia Trinidad, UEB La Estrella",024.2024,ext.partner.576,Contrato Marco,base.main_company
+ext.contract.025_2024,"025.2024 - Emp.Mcpal Comercio y Gastronomia Trinidad, UEB La Arboleda",025.2024,ext.partner.559,Contrato Marco,base.main_company
+ext.contract.026_2024,"026.2024 - Emp.Mcpal Comercio y Gastronomia Trinidad, UEB El Porvenir",026.2024,ext.partner.565,Contrato Marco,base.main_company
+ext.contract.suplemento_01_al_ce_01,"Suplemento 01 al CE 01 - Emp.Mcpal Comercio y Gastronomia Trinidad, UEB El Porvenir",Suplemento 01 al CE 01,ext.partner.565,Cambio Plazo de Cobro,base.main_company
+ext.contract.027_2024,"027.2024 - Empresa de Comecio y Gastronomia Trinidad, UEB Pitajones",027.2024,ext.partner.682,Contrato Marco,base.main_company
+ext.contract.028_2024,028.2024 - Centro Provincial Vialidad,028.2024,ext.partner.6,Contrato Marco,base.main_company
+ext.contract.029_2024,029.2024 - División Provincial Radio Cuba Sancti Spíritus,029.2024,ext.partner.177,Contrato Marco,base.main_company
+ext.contract.030_2024,030.2024 - Emp. Tabaco Torcido Sancti Spíritus,030.2024,ext.partner.71,Contrato Marco,base.main_company
+ext.contract.031_2024,"031.2024 - Empresa Apícola Cubana, UEB Planta de Beneficio Sancti Spíritus",031.2024,ext.partner.450,Contrato Marco,base.main_company
+ext.contract.032_2024,032.2024 - Dirección Municipal de la Vivienda Trinidad,032.2024,ext.partner.149,Contrato Marco,base.main_company
+ext.contract.033_2024,033.2024 - Empresa Integral Agropecuaria Sancti Spiritus,033.2024,ext.partner.501,Contrato Marco,base.main_company
+ext.contract.034_2024,034.2024 - Soc. Merc. Taller Mayor S.U.R.L.,034.2024,ext.partner.564,Contrato Marco,base.main_company
+ext.contract.035_2024,035.2024 - Soc.Merc. MB S.R.L.,035.2024,ext.partner.710,Contrato Marco,base.main_company
+ext.contract.036_2024,036.2024 - Soc.Mercantil Construcciones ConY2 S.R.L,036.2024,ext.partner.96,Contrato Marco,base.main_company
+ext.contract.037_2024,"037.2024 - Empresa Comerc. y Exportadora Prod. Agrop. y Agroind. SA, Unidad Basica Comercial Sancti Spíritus (CUBAGRO)",037.2024,ext.partner.281,Contrato Marco,base.main_company
+ext.contract.038_2024,038.2024 - Soc. Merc. Restaurante El Gato S.U.R.L.,038.2024,ext.partner.635,Contrato Marco,base.main_company
+ext.contract.039_2024,039.2024 - Unidad Básica Comercial Fortalecida Sancti Spíritus,039.2024,ext.partner.298,Contrato Marco,base.main_company
+ext.contract.040_2024,040.2024 - Empresa Pecuaria Managuaco,040.2024,ext.partner.102,Contrato Marco,base.main_company
+ext.contract.041_2024,041.2024 - Unidad Provincial Servicios Necrológicos,041.2024,ext.partner.153,Contrato Marco,base.main_company
+ext.contract.042_2024,042.2024 - Empresa Correos de Cuba,042.2024,ext.partner.163,Contrato Marco,base.main_company
+ext.contract.043_2024,043.2024 - GRAFICENTRO SURL,043.2024,ext.partner.103,Contrato Marco,base.main_company
+ext.contract.044_2024,044.2024 - Soc. Merc. WNY Spíritu Construcción & Servicios S.R.L.,044.2024,ext.partner.676,Contrato Marco,base.main_company
+ext.contract.045_2024,"045.2024 - Empresa de Construcción y Montaje de Sancti Spíritus, UEB Transporte",045.2024,ext.partner.106,Contrato Marco,base.main_company
+ext.contract.046_2024,046.2024 - Comité Provincial de la UNEAC Sancti Spíritus,046.2024,ext.partner.117,Contrato Marco,base.main_company
+ext.contract.047_2024,047.2024 - Soc. Merc. Constructora 6567 S.R.L.,047.2024,ext.partner.122,Contrato Marco,base.main_company
+ext.contract.048_2024,048.2024 - Soc. Merc. MECSE S.U.R.L.,048.2024,ext.partner.112,Contrato Marco,base.main_company
+ext.contract.049_2024,049.2024 - Soc. Merc. SOLUTEL S.R.L.,049.2024,ext.partner.658,Contrato Marco,base.main_company
+ext.contract.050_2024,050.2024 - Soc. Mercantil Electronica y Servicios S.R.L,050.2024,ext.partner.113,Contrato Marco,base.main_company
+ext.contract.051_2024,"051.2024 - Empresa  Mcpal de Comercio y Gastronomía Cabaiguan, UEB La Fiessole",051.2024,ext.partner.646,Contrato Marco,base.main_company
+ext.contract.052_2024,052.2024 - Casa de la Amistad ICAP de Trinidad,052.2024,ext.partner.499,Contrato Marco,base.main_company
+ext.contract.053_2024,053.2024 - Soc. Merc. OZA S.U.R.L,053.2024,ext.partner.139,Contrato Marco,base.main_company
+ext.contract.054_2024,054.2024 - Empresa Recuperación Materias Primas Sancti Spíritus,054.2024,ext.partner.109,Contrato Marco,base.main_company
+ext.contract.055_2024,055.2024 - Direccion Municipal de la Vivienda Cabaiguán,055.2024,ext.partner.456,Contrato Marco,base.main_company
+ext.contract.056_2024,056.2024 - S.U.R.L EL COLMADO,056.2024,ext.partner.716,Contrato Marco,base.main_company
+ext.contract.057_2024,057.2024 - UPR Dirección Municipal Cultura  Cabaiguán,057.2024,ext.partner.438,Contrato Marco,base.main_company
+ext.contract.058_2024,058.2024 - Unidad de Aseguramiento y Apoyo al Deporte  Administración Municipal Yaguajay,058.2024,ext.partner.125,Contrato Marco,base.main_company
+ext.contract.059_2024,"059.2024 - Empresa del Papel, UEB Pulpa Cuba",059.2024,ext.partner.110,Contrato Marco,base.main_company
+ext.contract.060_2024,060.2024 - Oficina del Conservador de la Ciudad Trinidad y el Valle de los Ingenios,060.2024,ext.partner.16,Contrato Marco,base.main_company
+ext.contract.061_2024,061.2024 - Emp. Conservacion y Restauracion Monumentos Trinidad,061.2024,ext.partner.492,Contrato Marco,base.main_company
+ext.contract.062_2024,062.2024 - CPA La Reforma,062.2024,ext.partner.487,Contrato Marco,base.main_company
+ext.contract.063_2024,063.2024 - Unidad de Aseguramiento y Apoyo a la Educación Administración Municipal Taguasco,063.2024,ext.partner.369,Contrato Marco,base.main_company
+ext.contract.064_2024,064.2024 - Soc. Merc. Confianza sobre Ruedas S.R.L.,064.2024,ext.partner.128,Contrato Marco,base.main_company
+ext.contract.01,01 - Soc. Merc. Confianza sobre Ruedas S.R.L.,01,ext.partner.128,"Licencia, Activ., Soporte 3er Nivel Versat",base.main_company
+ext.contract.065_2024,065.2024 - Soc. Merc. Bada Bing S.R.L.,065.2024,ext.partner.132,Contrato Marco,base.main_company
+ext.contract.066_2024,066.2024 - Soc. Merc. Comercializadora Perdomo S.U.R.L.,066.2024,ext.partner.653,Contrato Marco,base.main_company
+ext.contract.067_2024,067.2024 - Salón P & P S.U.R.L,067.2024,ext.partner.142,Contrato Marco,base.main_company
+ext.contract.068_2024,068.2024 - RY Multiservicios,068.2024,ext.partner.ry_multiservicios,,base.main_company
+ext.contract.069_2024,069.2024 - Soc. Merc. Royal Alegro S.R.L,069.2024,ext.partner.642,Contrato Marco,base.main_company
+ext.contract.070_2024,070.2024 - Soc. Merc. Berkana S.R.L.,070.2024,ext.partner.119,Contrato Marco,base.main_company
+ext.contract.071_2024,071.2024 - Soc.Mercantil Delicias del Paseo SURL,071.2024,ext.partner.168,Contrato Marco,base.main_company
+ext.contract.072_2024,"072.2024 - Empresa Filial Confecciones Cumbre, Sancti Spíritus",072.2024,ext.partner.247,Contrato Marco,base.main_company
+ext.contract.073_2024,073.2024 - Empresa de Refrigeración y Calderas,073.2024,ext.partner.183,Contrato Marco,base.main_company
+ext.contract.074_2024,074.2024 - UP Dirección Municipal de Cultura y Arte,074.2024,ext.partner.66,Contrato Marco,base.main_company
+ext.contract.075_2024,075.2024 - Empresa Agropecuaria Militar Ciego de Ávila,075.2024,ext.partner.227,Contrato Marco,base.main_company
+ext.contract.076_2024,076.2024 - UPR Escuela Pedagógica Vladislav Volkov,076.2024,ext.partner.401,Contrato Marco,base.main_company
+ext.contract.077_2024,077.2024 - Empresa de Ingeniería y Servicios Técnicos Azucareros Tecnoazúcar,077.2024,ext.partner.331,Contrato Marco,base.main_company
+ext.contract.078_2024,"078.2024 - Empresa Tenerias y Pieles, UEB Pieles Centro",078.2024,ext.partner.277,Contrato Marco,base.main_company
+ext.contract.079_2024,"079.2024 - Emp. Comercio y Gastronomia Cab., UEB Los Paraguitas",079.2024,ext.partner.639,Contrato Marco,base.main_company
+ext.contract.080_2024,080.2024 - CCS Tony Alomá,080.2024,ext.partner.423,Contrato Marco,base.main_company
+ext.contract.081_2024,"081.2024 - Instituto Investigaciones del Tabaco, Estación Exp. Tabaco Cab.",081.2024,ext.partner.72,Contrato Marco,base.main_company
+ext.contract.082_2024,082.2024 - Emp. Agroindustrial Azucarera Uruguay Jatibonico,082.2024,ext.partner.548,Contrato Marco,base.main_company
+ext.contract.083_2024,083.2024 - UEB SEPMA Sncti Spíritus,083.2024,ext.partner.184,Contrato Marco,base.main_company
+ext.contract.084_2024,084.2024 - Soc. Merc. La Familia S.R.L.,084.2024,ext.partner.640,Contrato Marco,base.main_company
+ext.contract.085_2024,085.2024 - INFO + SURL,085.2024,ext.partner.174,Contrato Marco,base.main_company
+ext.contract.086_2024,086.2024 - Hospital General Docente Joaquin Paneca,086.2024,ext.partner.49,Contrato Marco,base.main_company
+ext.contract.087_2024,"087.2024 - Empresa Seguridad y Protec. del MICONS, UEB No.8 Agencia Seguridad y Protec.Sancti Spíritus",087.2024,ext.partner.439,Contrato Marco,base.main_company
+ext.contract.088_2024,"088.2024 - Empresa Cubana de Zoológicos, UEB Complejo Parque Zoológico Ssptus",088.2024,ext.partner.533,Contrato Marco,base.main_company
+ext.contract.089_2024,"089,2024 - Grupo Hotelero ISLAZUL SA, Sucursal ISLAZUL Sancti Spíritus","089,2024",ext.partner.261,Contrato Marco,base.main_company
+ext.contract.090_2024,090.2024 - UBPC Bernal,090.2024,ext.partner.541,Contrato Marco,base.main_company
+ext.contract.091_2024,091.2024 - UEB Establecimiento de Suministros Médicos de sancti Spíritus,091.2024,ext.partner.53,Contrato Marco,base.main_company
+ext.contract.092_2024,"092.2024 - Centro Medico Psicopedagogico ""El Reparador de Sueños"" Sancti Spíritus",092.2024,ext.partner.444,Contrato Marco,base.main_company
+ext.contract.093_2024,093.2024 - Soc.Mercantil Alojamientos y Productos del Mar SURL,093.2024,ext.partner.164,Contrato Marco,base.main_company
+ext.contract.094_2024,094.2024 - Soo.Mercantil CONSTRUMEZ SURL,094.2024,ext.partner.700,Contrato Marco,base.main_company
+ext.contract.095_2024,095.2024 - Empresa Ferrocarriles Azucareros. UEB Ferroazuc Sancti Spíritus,095.2024,ext.partner.544,Contrato Marco,base.main_company
+ext.contract.096_2024,096.2024 - Asociación de personas en situación de discapacidad intelectual.ACPDI,096.2024,ext.partner.179,Contrato Marco,base.main_company
+ext.contract.097_2024,097.2024 - Empresa de Servicios Técnicos Agropecuarios Sancti Spíritus,097.2024,ext.partner.186,Contrato Marco,base.main_company
+ext.contract.098_2024,098.2024 - Soc. Merc. Constructora S.P S.R.L,098.2024,ext.partner.188,Contrato Marco,base.main_company
+ext.contract.099_2024,099.2024 - Soc. Merc. Nueva Imagen S.U.R.L,099.2024,ext.partner.189,Contrato Marco,base.main_company
+ext.contract.100_2024,100.2024 - Soc.Merc. RY Multiservicios S.U.R.L.,100.2024,ext.partner.699,Contrato Marco,base.main_company
+ext.contract.101_2024,101.2024 - Soc. Merc. CONSTRUCCIONESORTA SRL,101.2024,ext.partner.722,Contrato Marco,base.main_company
+ext.contract.102_2024,102.2024 - MIPYME Integrales Cons SRL,102.2024,ext.partner.193,Contrato Marco,base.main_company
+ext.contract.103_2024,103.2024 - Soc. Merc. La Kinta Casa S.U.R.L.,103.2024,ext.partner.115,Contrato Marco,base.main_company
+ext.contract.104_2024,"104.2024 - Emp.Mcpal Comercio y Gastronomia Trinidad, UEB El Terremoto",104.2024,ext.partner.575,Contrato Marco,base.main_company
+ext.contract.105_2024,105.2024 - EES Emp Gast Munic SS. UEB Centro Elab de Alimentos,105.2024,ext.partner.199,Contrato Marco,base.main_company
+ext.contract.106_2024,106.2024 - Clínica Estomatológica Provincial,106.2024,ext.partner.476,Contrato Marco,base.main_company
+ext.contract.107_2024,107.2024 - UBPC La Vega,107.2024,ext.partner.284,Contrato Marco,base.main_company
+ext.contract.108_2024,108.2024 - SHEPEL S.U.R.L,108.2024,ext.partner.557,Contrato Marco,base.main_company
+ext.contract.109_2024,109.2024 - Sociedad Mercantil HERY CARGO S.U.R.L,109.2024,ext.partner.205,Contrato Marco,base.main_company
+ext.contract.110_2024,110.2024 - Empresa Cárnica Sancti Spíritus,110.2024,ext.partner.4,Contrato Marco,base.main_company
+ext.contract.111_2024,111.2024 - EES Emp Gast Munic SS. UEB Complejo de Servc Garaita,111.2024,ext.partner.208,Contrato Marco,base.main_company
+ext.contract.112_2024,112.2024 - Soc. Merc. TJ Garaje Mecánico Pro S.R.L.,112.2024,ext.partner.209,Contrato Marco,base.main_company
+ext.contract.113_2024,113.2024 - Unidad de Aseguarmiento y Apoyo al Deporte Administración Municipal Ssptus,113.2024,ext.partner.351,Contrato Marco,base.main_company
+ext.contract.114_2024,114.2024 - EES Empresa Municipal de Gastronomía Sancti Spíritus. UEB Café Central,114.2024,ext.partner.216,Contrato Marco,base.main_company
+ext.contract.115_2024,115.2024 - EES Empresa Municipal de Gastronomía Sancti Spíritus. UEB Delicias Rotonda,115.2024,ext.partner.217,Contrato Marco,base.main_company
+ext.contract.116_2024,116.2024 - Soc. Merc. O+2 S.R.L.,116.2024,ext.partner.552,Contrato Marco,base.main_company
+ext.contract.117_2024,117.2024 - Soc.Mercantil Señor de las Frutas S.U.R.L,117.2024,ext.partner.175,Contrato Marco,base.main_company
+ext.contract.118_2024,118.2024 - Sociedad Mercantil Osadías de Yili SURL,118.2024,ext.partner.221,Contrato Marco,base.main_company
+ext.contract.120_2024,120.2024 - Soc. Merc. Caido del Cielo S.U.R.L,120.2024,ext.partner.625,Contrato Marco,base.main_company
+ext.contract.121_2024,121.2024 - MiPYME MCH Energía SURL,121.2024,ext.partner.228,Contrato Marco,base.main_company
+ext.contract.122_2024,122.2024 - Mipyme Jimaguas SRL,122.2024,ext.partner.229,Contrato Marco,base.main_company
+ext.contract.123_2024,123.2024 - Soc. Merc. La Villa S.U.R.L.,123.2024,ext.partner.679,Contrato Marco,base.main_company
+ext.contract.124_2024,124.2024 - Soc. Merc. SantLop S.R.L,124.2024,ext.partner.591,Contrato Marco,base.main_company
+ext.contract.125_2024,125.2024 - Soc. Merc. Todo de Madera S.R.L,125.2024,ext.partner.613,Contrato Marco,base.main_company
+ext.contract.126_2024,126.2024 - Soc. Merc. Servicios Comerciales Valdespino SURL,126.2024,ext.partner.230,Contrato Marco,base.main_company
+ext.contract.127_2024,127.2024 - Sociedad Mercantil MICROELECTRONICA TDAD S.U.R.L,127.2024,ext.partner.234,Contrato Marco,base.main_company
+ext.contract.128_2024,128.2024 - UBPC La Fidelina,128.2024,ext.partner.540,Contrato Marco,base.main_company
+ext.contract.129_2024,129.2024 - Piso 3 SURL,129.2024,ext.partner.240,Contrato Marco,base.main_company
+ext.contract.130_2024,130.2024 - ELECTROMECONS SURL,130.2024,ext.partner.243,Contrato Marco,base.main_company
+ext.contract.131_2024,131.2024 - Maiquel Bello Hernández (PDL),131.2024,ext.partner.249,Contrato Marco,base.main_company
+ext.contract.132_2024,132.2024 - CCS Julio Careaga,132.2024,ext.partner.214,Contrato Marco,base.main_company
+ext.contract.133_2024,133.2024 - Soc. Merc. BISTRO Trinidad S.R.L.,133.2024,ext.partner.636,Contrato Marco,base.main_company
+ext.contract.134_2024,134.2024 - Empresa Municipal Comercio y Gastronomía Taguasco,134.2024,ext.partner.291,Contrato Marco,base.main_company
+ext.contract.135_2024,135.2024 - EES Empresa Municipal de Gastronomía Sancti Spíritus. UEB Restaurante El Pensamiento,135.2024,ext.partner.253,Contrato Marco,base.main_company
+ext.contract.136_2024,136.2024 - EES Empresa Municipal de Gastronomía Sancti Spíritus. UEB Cafetería Kilo 12,136.2024,ext.partner.259,Contrato Marco,base.main_company
+ext.contract.137_2024,137.2024 - EES Empresa Municipal de Gastronomía Sancti Spíritus. UEB Restaurante Los Parados,137.2024,ext.partner.265,Contrato Marco,base.main_company
+ext.contract.138_2024,138.2024 - Empresa Militar Industrial ¨Francisco Aguiar Rodríguez¨,138.2024,ext.partner.345,Contrato Marco,base.main_company
+ext.contract.139_2024,139.2024 - UBPC La Yaya,139.2024,ext.partner.624,Contrato Marco,base.main_company
+ext.contract.140_2024,140.2024 - Soc. Merc. ConstruVías S.R.L.,140.2024,ext.partner.641,Contrato Marco,base.main_company
+ext.contract.141_2024,141.2024 - EES Empresa Municipal de Gastronomía Sancti Spíritus. UEB Níspero Paredes,141.2024,ext.partner.266,Contrato Marco,base.main_company
+ext.contract.142_2024,142.2024 - EES Empresa Municipal de Gastronomía Sancti Spíritus. UEB Terminal de Omnibus ASTRO,142.2024,ext.partner.267,Contrato Marco,base.main_company
+ext.contract.143_2024,143.2024 - EES Empresa Municipal de Gastronomía Sancti Spíritus. UEB Fábrica de Helados,143.2024,ext.partner.268,Contrato Marco,base.main_company
+ext.contract.144_2024,144.2024 - Sociedad Mercantil DE RIPY S.R.L,144.2024,ext.partner.273,Contrato Marco,base.main_company
+ext.contract.145_2024,"145.2024 - Sociedad Mercantil Ideas, Construcciones, Arte y Diseño S.R.L",145.2024,ext.partner.274,Contrato Marco,base.main_company
+ext.contract.146_2024,146.2024 - Sociedad Mercantil El Bohemio SRL.,146.2024,ext.partner.272,Contrato Marco,base.main_company
+ext.contract.147_2024,147.2024 - Soc. Merc. Café Q Mao S.R.L.,147.2024,ext.partner.680,Contrato Marco,base.main_company
+ext.contract.148_2024,148.2024 - Soc. Merc. Hostal Casa Toña S.R.L,148.2024,ext.partner.666,Contrato Marco,base.main_company
+ext.contract.149_2024,149.2024 - CDR,149.2024,ext.partner.353,Contrato Marco,base.main_company
+ext.contract.150_2024,150.2024 - UBPC Ciego Caballo,150.2024,ext.partner.365,Contrato Marco,base.main_company
+ext.contract.151_2024,"151.2024 - Empresa Provincial de la Industria Alimentaria SS, UEB Alimentaria Trinidad",151.2024,ext.partner.280,Contrato Marco,base.main_company
+ext.contract.152_2024,"152.2024 - Empresa de Construcción y Montaje de Sancti Spíritus, UEB Constructora No.1 Obras Arquitectura e Industriales",152.2024,ext.partner.285,Contrato Marco,base.main_company
+ext.contract.153_2024,153.2024 - Emp. Provincial de Mantenimiento Vial y Construcciones de Sancti Spíritus,153.2024,ext.partner.3,Contrato Marco,base.main_company
+ext.contract.154_2024,154.2024 - Empresa Integral de Servicios Automotores. UEB EISA Ssptus,154.2024,ext.partner.657,Contrato Marco,base.main_company
+ext.contract.155_2024,"155.2024 - Comercializadora de Servicios Médicos Cubanos, Sucursal Servicios Médicos Sancti Spíritus",155.2024,ext.partner.477,Contrato Marco,base.main_company
+ext.contract.156_2024,156.2024 - Empresa de Productos Lácteos “Río Zaza” Sancti Spíritus,156.2024,ext.partner.176,Contrato Marco,base.main_company
+ext.contract.157_2024,"157.2024 - Empresa de Aseguramiento y Logistica Hidraulica, UEB Unidad Comercial Logistica Hidraulica Sancti Spíritus",157.2024,ext.partner.258,Contrato Marco,base.main_company
+ext.contract.158_2024,158.2024 - Soc. Merc. Tecno-Electricidad S.U.R.L.,158.2024,ext.partner.556,Contrato Marco,base.main_company
+ext.contract.159_2024,159.2024 - ZEA S.U.R.L,159.2024,ext.partner.563,Contrato Marco,base.main_company
+ext.contract.160_2024,160.2024 - Soc. Merc. ServiCrom Caribe S.U.R.L,160.2024,ext.partner.618,Contrato Marco,base.main_company
+ext.contract.161_2024,161.2024 - Soc. Merc. Tano L.A. S.R.L.,161.2024,ext.partner.567,Contrato Marco,base.main_company
+ext.contract.162_2024,162.2024 - Soc. Merc. Ochito S.R.L.,162.2024,ext.partner.566,Contrato Marco,base.main_company
+ext.contract.163_2024,"163.2024 - Soc. Merc.Consultoría Económica, CANEC S.A., Sucursal S.S",163.2024,ext.partner.34,Contrato Marco,base.main_company
+ext.contract.164_2024,164.2024 - Sociedad Mercantil C.M.F,164.2024,ext.partner.287,Contrato Marco,base.main_company
+ext.contract.165_2024,165.2024 - UBPC Argelio Calderon,165.2024,ext.partner.256,Ctto Marco,base.main_company
+ext.contract.166_2024,166.2024 - Direccion Municipal Servicios Comunales Yaguajay,166.2024,ext.partner.207,Ctto Marco,base.main_company
+ext.contract.167_2024,167.2024 - EES Empresa Municipal de Gastronomía Sancti Spíritus. UEB Restaurante 1514,167.2024,ext.partner.289,Contrato Marco,base.main_company
+ext.contract.168_2024,168.2024 - Empresa Agroindustrial Azucarera Melanio Hernandez,168.2024,ext.partner.683,Ctto Marco,base.main_company
+ext.contract.169_2024,169.2024 - ASO Filial de la Federación Colombófila Sancti Spiritus,169.2024,ext.partner.290,Ctto Marco,base.main_company
+ext.contract.170_2024,170.2024 - Soc. Merc. Calypm S.U.R.L.,170.2024,ext.partner.577,Ctto Marco,base.main_company
+ext.contract.171_2024,171.2024 - Soc. Merc. Gran Cubaya S.U.R.L.,171.2024,ext.partner.579,Ctto Marco,base.main_company
+ext.contract.172_2024,172.2024 - Soc. Merc. Servicontry S.R.L.,172.2024,ext.partner.597,Ctto Marco,base.main_company
+ext.contract.173_2024,173.2024 - Soc.Merc. Electronicos DRG S.R.L,173.2024,ext.partner.690,Ctto Marco,base.main_company
+ext.contract.175_2024,175.2024 - Asociación Culinaria de Sancti Spíritus,175.2024,ext.partner.420,Ctto Marco,base.main_company
+ext.contract.176_2024,"176.2024 - Sociedad Mercantil ""ElectroLarr""",176.2024,ext.partner.303,Ctto Marco,base.main_company
+ext.contract.177_2024,177.2024 - Unidad Provincial de Aseguramiento y Apoyo a la Dirección General de Salud de La Habana,177.2024,ext.partner.672,Ctto Marco,base.main_company
+ext.contract.178_2024,178.2024 - Asociación Nac. de Economistas y Contadores de Cuba (ANEC),178.2024,ext.partner.248,Ctto Marco,base.main_company
+ext.contract.179_2024,179.2024 - DMS Conformados D´Alambres SRL,179.2024,ext.partner.305,Ctto Marco,base.main_company
+ext.contract.180_2024,180.2024 - Centro Provincial del Cine Sancti Spíritus.,180.2024,ext.partner.404,Ctto Marco,base.main_company
+ext.contract.181_2024,181.2024 - Instituto Cubano de Amistad con los Pueblos Sancti Spíritus,181.2024,ext.partner.498,Ctto Marco,base.main_company
+ext.contract.182_2024,182.2024 - Soc.Merc. ALContao S.R.L.,182.2024,ext.partner.617,Ctto Marco,base.main_company
+ext.contract.183_2024,183.2024 - Soc. Merc. GrupoRGConst Mi Reina S.R.L,183.2024,ext.partner.580,Ctto Marco,base.main_company
+ext.contract.184_2024,"184,2024 - UPR Dirección Municipal de la Vivienda Sancti Spíritus","184,2024",ext.partner.134,Ctto Marco,base.main_company
+ext.contract.185_2024,185.2024 - Soc.Merc. Mocaccino Central S.U.R.L.,185.2024,ext.partner.694,Ctto Marco,base.main_company
+ext.contract.186_2024,186.2024 - Empresa Municipal Comercio Sancti Spíritus. UEB La Naviera,186.2024,ext.partner.315,Ctto Marco,base.main_company
+ext.contract.187_2024,187.2024 - Empresa Municipal Comercio Sancti Spíritus. UEB La Casiguaya,187.2024,ext.partner.316,Ctto Marco,base.main_company
+ext.contract.188_2024,188.2024 - Empresa Municipal Comercio Sancti Spíritus. UEB La Vizcaina,188.2024,ext.partner.317,Ctto Marco,base.main_company
+ext.contract.189_2024,189.2024 - Empresa Municipal Comercio Sancti Spíritus. UEB Paraiso Infantil,189.2024,ext.partner.318,Ctto Marco,base.main_company
+ext.contract.190_2024,190.2024 - Empresa Agroindustrial de Granos Valle Caonao,190.2024,ext.partner.432,Ctto Marco,base.main_company
+ext.contract.191_2024,191.2024 - Delegación Territorial del Citma Ssptus,191.2024,ext.partner.319,Ctto Marco,base.main_company
+ext.contract.192_2024,192.2024 - Soc. Merc. Jara S.R.L.,192.2024,ext.partner.608,Contrato Marco,base.main_company
+ext.contract.193_2024,"193.2024 - Empresa de Construcción y Montaje de Sancti Spíritus, UEB Constructora No. 3 Obras Trinidad",193.2024,ext.partner.326,Contrato Marco,base.main_company
+ext.contract.194_2024,"194.2024 - Empresa de Construcción y Montaje de Sancti Spíritus, UEB Constructora No. 2 Obras de Ingeniería",194.2024,ext.partner.328,Contrato Marco,base.main_company
+ext.contract.195_2024,195.2024 - Dirección Provincial Bufetes Colectivos Sancti Spíritus,195.2024,ext.partner.417,Contrato Marco,base.main_company
+ext.contract.196_2024,196.2024 - Sociedad Mercantil El Alivio SURL,196.2024,ext.partner.292,Contrato Marco,base.main_company
+ext.contract.197_2024,197.2024 - Oficina Nacional para el control del Uso Racional de la Energía. ONURE,197.2024,ext.partner.309,Contrato Marco,base.main_company
+ext.contract.198_2024,"198.2024 - Empresa Agroforestal Trinidad, UEB Valle de los Ingenios",198.2024,ext.partner.312,Contrato Marco,base.main_company
+ext.contract.199_2024,199.2024 - Sonido iré SURL,199.2024,ext.partner.362,Contrato Marco,base.main_company
+ext.contract.200_2024,200.2024 - CPA Boris Luis Sta Coloma,200.2024,ext.partner.296,Contrato Marco,base.main_company
+ext.contract.201_2024,201.2024 - Comité Provincial de la Unión de Jóvenes Comunistas UJC en Sancti Spíritus,201.2024,ext.partner.413,Contrato Marco,base.main_company
+ext.contract.202_2024,202.2024 - Sociedad Mercantil COLYDMAR S.R.L,202.2024,ext.partner.406,Contrato Marco,base.main_company
+ext.contract.203_2024,203.2024 - Sociedad Mercantil Casa Muñoz S.R.L,203.2024,ext.partner.418,Contrato Marco,base.main_company
+ext.contract.204_2024,204.2024 - Sociedad Mercantil Real Santander SRL,204.2024,ext.partner.411,Contrato Marco,base.main_company
+ext.contract.205_2024,205.2024 - Sociedad Mercantil Sabor Italiano SURL,205.2024,ext.partner.461,Contrato Marco,base.main_company
+ext.contract.206_2024,206.2024 - Sociedad Mercantil BANVARIAS S.U.R.L,206.2024,ext.partner.596,Contrato Marco,base.main_company
+ext.contract.207_2024,207.2024 - Sociedad Mercantil Transcomer/Valera SURL,207.2024,ext.partner.447,Contrato Marco,base.main_company
+ext.contract.208_2024,"208.2024 - Sociedad Mercantil Agencia de Viajes Cubatur S.A, Sucursal Cubatur Centro",208.2024,ext.partner.173,Contrato Marco,base.main_company
+ext.contract.209_2024,"209.2024 - Empresa Agroforestal Sancti Spíritus, UEB Agroforestal Jatibonico",209.2024,ext.partner.310,Contrato Marco,base.main_company
+ext.contract.210_2024,210.2024 - AEI Construcciones,210.2024,ext.partner.551,Contrato Marco,base.main_company
+ext.contract.211_2024,211.2024 - Sociedad Mercantil los Kioskos S.U.R.L.,211.2024,ext.partner.723,Ctto Marco,base.main_company
+ext.contract.212_2024,"212.2024 - Empresa de Transporte de Combustible, TRANSCUPET, UEB Transportación Cabaiguán",212.2024,ext.partner.220,Ctto Marco,base.main_company
+ext.contract.213_2024,213.2024 - PDL Taller de Corte y Costura Hilando Sueños,213.2024,ext.partner.478,Ctto Marco,base.main_company
+ext.contract.214_2024,214.2024 - Soc. Merc. Viaje Infinito S.U.R.L.,214.2024,ext.partner.702,Ctto Marco,base.main_company
+ext.contract.215_2024,215.2024 - CPA Ramón Puerta Peña,215.2024,ext.partner.569,Contrato Marco,base.main_company
+ext.contract.216_2024,"216.2024 - Empresa Municipal de Comercio Ssptus, UEB Los Olivos",216.2024,ext.partner.718,Contrato Marco,base.main_company
+ext.contract.217_2024,"217.2024 - Empresa Municipal de Gastronomía Ssptus, UEB Complejo Gastronómico Mar y Cielo",217.2024,ext.partner.719,Contrato Marco,base.main_company
+ext.contract.218_2024,218.2024 - Soc. Merc. Tenería-Torres S.R.L.,218.2024,ext.partner.598,Ctto Marco,base.main_company
+ext.contract.219_2024,219.2024 - Anisley García Romero       (Salón D´Sara),219.2024,ext.partner.720,Ctto Marco,base.main_company
+ext.contract.220_2024,220.2024 - Yeinery Cruz Bernal (TCP),220.2024,ext.partner.721,Ctto Marco,base.main_company
+ext.contract.221_2024,221.2024 - CPA Cuba Nueva,221.2024,ext.partner.482,Ctto Marco,base.main_company
+ext.contract.222_2024,"222,2024 - Emp. de Proyectos e Ingenieria del MINAG, UEB Sancti Spíritus","222,2024",ext.partner.95,Ctto Marco,base.main_company
+ext.contract.223_2024,"223.2024 - Empresa de Grupos Electrógenos y Servicios Eléctricos (GEYSEL), UEB GEYSEL Sancti Spíritus",223.2024,ext.partner.263,Ctto Marco,base.main_company
+ext.contract.224_2024,"224.2024 - Empresa Municipal Comercio Sancti Spíritus, UEB Color Centro",224.2024,ext.partner.724,Ctto Marco,base.main_company
+ext.contract.225_2024,"225.2024 - Empresa Municipal Comercio Sancti Spíritus, UEB El País",225.2024,ext.partner.725,Ctto Marco,base.main_company
+ext.contract.226_2024,226.2024 - Soc. Merc. Cabellos Dnildas S.R.L,226.2024,ext.partner.726,Ctto Marco,base.main_company
+ext.contract.227_2024,227.2024 - Sociedad Mercantil M&H Santander SRL,227.2024,ext.partner.727,Ctto Marco,base.main_company
+ext.contract.228_2024,228.2024 - Soc. Merc. Paladar Maria S.R.L,228.2024,ext.partner.592,Ctto Marco,base.main_company
+ext.contract.229_2024,229.2024 - Sociedad Mercantil Familia Placeres S.U.R.L,229.2024,ext.partner.728,Ctto Marco,base.main_company
+ext.contract.230_2024,230.2024 - mpm electricidad,230.2024,ext.partner.729,Ctto Marco,base.main_company
+ext.contract.231_2024,231.2024 - ASTRAL,231.2024,ext.partner.730,Ctto Marco,base.main_company
+ext.contract.232_2024,232.2024 - DSHELY S.U.R.L,232.2024,ext.partner.731,Ctto Marco,base.main_company
+ext.contract.233_2024,"233.2024 - Empresa Municipal Comercio Sancti Spíritus, UEB Guasimal",233.2024,ext.partner.732,Ctto Marco,base.main_company
+ext.contract.234_2024,"234.2024 - Empresa Municipal Comercio Sancti Spíritus, UEB Convenio",234.2024,ext.partner.733,Ctto Marco,base.main_company
+ext.contract.235_2024,"235.2024 - Empresa Municipal Comercio Sancti Spíritus, UEB Centro Especializado",235.2024,ext.partner.734,Ctto Marco,base.main_company
+ext.contract.236_2024,"236.2024 - Empresa Municipal Comercio Sancti Spíritus, UEB Colón",236.2024,ext.partner.735,Ctto Marco,base.main_company
+ext.contract.237_2024,"237.2024 - Empresa Municipal Comercio Sancti Spíritus, UEB Garaita",237.2024,ext.partner.736,Ctto Marco,base.main_company
+ext.contract.238_2024,"238.2024 - Empresa Municipal Comercio Sancti Spíritus, UEB Sur",238.2024,ext.partner.737,Ctto Marco,base.main_company
+ext.contract.239_2024,"239.2024 - Empresa Municipal Comercio Sancti Spíritus, UEB Banao",239.2024,ext.partner.738,Ctto Marco,base.main_company
+ext.contract.240_2024,"240.2024 - Empresa Agroforestal, UEB Agroforestal Fomento",240.2024,ext.partner.740,Ctto Marco,base.main_company
+ext.contract.241_2024,241.2024 - PDL Pan de Paseo,241.2024,ext.partner.701,Ctto Marco,base.main_company
+ext.contract.242_2024,242.2024 - CTC Provincial Sancti Spíritus,242.2024,ext.partner.42,Ctto Marco,base.main_company
+ext.contract.243_2024,243.2024 - Sociedad Mercantil PC Master S.R.L,243.2024,ext.partner.739,Ctto Marco,base.main_company
+ext.contract.244_2024,244.2024 - CPA Agostinho Neto,244.2024,ext.partner.528,Contrato Marco,base.main_company
+ext.contract.245_2024,245.2024 - TCP Arnaldo Valdivia Cruz,245.2024,ext.partner.741,Ctto Marco,base.main_company
+ext.contract.246_2024,246.2024 - MPM Motor 4T S.U.R.L,246.2024,ext.partner.742,Ctto Marco,base.main_company
+ext.contract.247_2024,"247.2024 - Empresa Agroforestal Sancti Spíritus, UEB Agroforestal Cabaiguan",247.2024,ext.partner.743,Ctto Marco,base.main_company
+ext.contract.248_2024,"248.2024 - Empresa Agroforestal Sancti Spíritus, UEB Agroforestal Yaguajay",248.2024,ext.partner.744,Ctto Marco,base.main_company
+ext.contract.249_2024,"249.2024 - Empresa Agroforestal Sancti Spíritus, UEB Agroforestal Trinidad",249.2024,ext.partner.745,Ctto Marco,base.main_company
+ext.contract.250_2024,"250.2024 - Empresa Agroforestal Sancti Spíritus, UEB Agroforestal La Sierpe",250.2024,ext.partner.746,Ctto Marco,base.main_company
+ext.contract.251_2024,251.2024 - Wilber Pardillo Castañeda,251.2024,ext.partner.747,Ctto Marco,base.main_company
+ext.contract.252_2024,252.2024 - Sociedad Mercantil Bar Paladar El Criollo,252.2024,ext.partner.759,Ctto Marco,base.main_company
+ext.contract.253_2024,253.2024 - BELSAY S.U.R.L,253.2024,ext.partner.659,Ctto Marco,base.main_company
+ext.contract.254_2024,"254.2024 - Empresa de Producciones Agropecuarias y Servicios Generales, UEB Centro",254.2024,ext.partner.422,Ctto Marco,base.main_company
+ext.contract.255_2024,255.2024 - Dirección Estatal de Comercio Sancti Spíritus,255.2024,ext.partner.30,Ctto Marco,base.main_company
+ext.contract.256_2024,"256.2024 - Empresa Municipal de Gastronomía Ssptus, UEB Balneario Sur",256.2024,ext.partner.749,Ctto Marco,base.main_company
+ext.contract.257_2024,"257.2024 - Empresa Municipal de Gastronomía Ssptus, UEB Restaurante Yan-gset",257.2024,ext.partner.750,Ctto Marco,base.main_company
+ext.contract.258_2024,"258.2024 - Empresa Municipal de Gastronomía Ssptus, UEB La Espirituana",258.2024,ext.partner.751,Ctto Marco,base.main_company
+ext.contract.259_2024,"259.2024 - Empresa Municipal de Gastronomía Ssptus, UEB Ranchón Plaza Cultural",259.2024,ext.partner.752,Ctto Marco,base.main_company
+ext.contract.260_2024,"260.2024 - Empresa Municipal de Gastronomía Ssptus, UEB Delicias 336",260.2024,ext.partner.753,Ctto Marco,base.main_company
+ext.contract.261_2024,"261.2024 - Empresa Municipal de Gastronomía Ssptus, UEB Los Caneyes",261.2024,ext.partner.754,Ctto Marco,base.main_company
+ext.contract.001_2025,001.2025 - TCP Luis Ernesto Brunet Pérez,001.2025,ext.partner.755,Ctto Marco,base.main_company
+ext.contract.002_2025,002.2025 - EES. Empresa Municipal Agroindustrial Fomento,002.2025,ext.partner.774,Ctto Marco,base.main_company
+ext.contract.003_2025,003.2025 - TCP Yoaris Vazco Rodríguez,003.2025,ext.partner.756,Ctto Marco,base.main_company
+ext.contract.004_2025,004.2025 - TCP Hector Omar González Solenzal,004.2025,ext.partner.757,Ctto Marco,base.main_company
+ext.contract.005_2025,005.2025 - Empresa Municipal de Servicios Comunales Fomento,005.2025,ext.partner.758,Ctto Marco,base.main_company
+ext.contract.006_2025,006.2025 - PANELEC Ssptus SURL,006.2025,ext.partner.760,Ctto Marco,base.main_company
+ext.contract.007_2025,007.2025 - Sociedad Mercantil CONFORT CONSTRUCCIONES SURL,007.2025,ext.partner.761,Ctto Marco,base.main_company
+ext.contract.008_2025,008.2025 - Empresa Municipal de Servicios Comunales Ssptus,008.2025,ext.partner.99,Ctto Marco,base.main_company
+ext.contract.009_2025,009.2025 - Empresa Municipal de Servicios Comunales Jatibonico,009.2025,ext.partner.386,Ctto Marco,base.main_company
+ext.contract.010_2025,010.2025 - Empresa Municipal de Servicios Comunales Taguasco,010.2025,ext.partner.490,Ctto Marco,base.main_company
+ext.contract.011_2025,011.2025 - UP Emisora Mcpal de Radio La Voz de Cabaiguan,011.2025,ext.partner.772,Ctto Marco,base.main_company
+ext.contract.012_2025,012.2025 - UP Emisora Mcpal de Radio Fomento,012.2025,ext.partner.775,Ctto Marco,base.main_company
+ext.contract.013_2025,013.2025 - Empresa Municipal de Servicios Comunales Trinidad,013.2025,ext.partner.197,Ctto Marco,base.main_company
+ext.contract.014_2025,014.2025 - Sociedad ComplejoMix Detalles SRL,014.2025,ext.partner.762,Ctto Marco,base.main_company
+ext.contract.015_2025,015.2025 - TCP Agnie Fernández González,015.2025,ext.partner.763,Ctto Marco,base.main_company
+ext.contract.016_2025,016.2025 - Emisora Municipal Radio Vitral,016.2025,ext.partner.764,Ctto Marco,base.main_company
+ext.contract.017_2025,017.2025 - Mipyme Carbonell SURL,017.2025,ext.partner.765,Ctto Marco,base.main_company
+ext.contract.018_2025,018.2025 - LopSant S.U.R.L,018.2025,ext.partner.766,Ctto Marco,base.main_company
+ext.contract.019_2025,019.2025 - MPM Jomar SRL,019.2025,ext.partner.768,Ctto Marco,base.main_company
+ext.contract.020_2025,020.2025 - Luna S.U.R.L,020.2025,ext.partner.769,Ctto Marco,base.main_company
+ext.contract.021_2025,021.2025 - Menozero PLUS,021.2025,ext.partner.770,Ctto Marco,base.main_company
+ext.contract.022_2025,022.2025 - Unidad presupuestada Emisora Municipal Radio Trinidad,022.2025,ext.partner.771,Ctto Marco,base.main_company
+ext.contract.023_2025,023.2025 - Unidad presupuestada Emisora Municipal Radio Jatibonico,023.2025,ext.partner.767,Ctto Marco,base.main_company
+ext.contract.024_2025,024.2025 - Empresa  Municipal Servicios Comunales La Sierpe,024.2025,ext.partner.368,Ctto Marco,base.main_company
+ext.contract.025_2025,025.2025 - TI TODO TRANSPORTE SIT S.R.L,025.2025,ext.partner.773,Ctto Marco,base.main_company
+ext.contract.026_2025,026.2025 - Sociedad Mercantil Gran Cubaya  S.U.R.L,026.2025,ext.partner.579,Ctto Marco,base.main_company
+ext.contract.027_2025,027.2025 - Empresa Municipal Servicios Comunales Cabaiguán,027.2025,ext.partner.783,Ctto Marco,base.main_company
+ext.contract.028_2025,028.2025 - CPA Mártirez de Neira,028.2025,ext.partner.776,Ctto Marco,base.main_company
+ext.contract.029_2025,029.2025 - MPM TRANSVALCAR SRL,029.2025,ext.partner.777,Ctto Marco,base.main_company
+ext.contract.030_2025,030.2025 - TCP Pedro Alberto Jiménez Alonso,030.2025,ext.partner.778,Ctto Marco,base.main_company
+ext.contract.031_2025,031.2025 - TCP Dayron Javiel Barrios Rodríguez,031.2025,ext.partner.779,Ctto Marco,base.main_company
+ext.contract.032_2025,032.2025 - MPM Al Medio SURL,032.2025,ext.partner.780,Ctto Marco,base.main_company
+ext.contract.033_2025,033.2025 - Sociedad Mercantil TriniCuba SRL,033.2025,ext.partner.792,Ctto Marco,base.main_company
+ext.contract.34_2025,34.2025 - YURICARL S.R.L,34.2025,ext.partner.784,Ctto Marco,base.main_company
+ext.contract.035_2025,035.2025 - Sociedad Mercantil Rohi SRL,035.2025,ext.partner.791,Ctto Marco,base.main_company
+ext.contract.036_2025,036.2025 - UEB Torrefactora Café de Sancti Spíritus,036.2025,ext.partner.366,Ctto Marco,base.main_company
+ext.contract.037_2025,037.2025 - MPM los Ñatos SURL,037.2025,ext.partner.785,Ctto Marco,base.main_company
+ext.contract.038_2025,038.2025 - EES Emp Prov. De Alojamiento Ssptus. UEB La Cabaña,038.2025,ext.partner.786,Ctto Marco,base.main_company
+ext.contract.039_2025,039.2025 - Sucursal Comercial Caracol Sancti Spíritus,039.2025,ext.partner.573,Ctto Marco,base.main_company
+ext.contract.040_2025,"040,2025 - Fundación ""Antonio Nuñez Jiménez""","040,2025",ext.partner.787,Ctto Marco,base.main_company
+ext.contract.041_2025,"041.2025 - Empresa Provincial de Producciones Varias S.S, UEB Producciones Varias Cabaiguán",041.2025,ext.partner.466,Ctto Marco,base.main_company
+ext.contract.042_2025,"042.2025 - Empresa Provincial de la Industria Alimentaria SS, UEB Alimentaria Sancti Spíritus",042.2025,ext.partner.788,Ctto Marco,base.main_company
+ext.contract.043_2025,043.2025 - Empresa Agroforestal Tdad UEB Agricultura Urbana,043.2025,ext.partner.789,Ctto Marco,base.main_company
+ext.contract.044_2025,044.2025 - Empresa Agroforestal Tdad UEB Beneficio y Comercialización,044.2025,ext.partner.790,Ctto Marco,base.main_company
+ext.contract.045_2025,045.2025 - MPM 369 Reformas y decoraciones SRL,045.2025,ext.partner.793,Ctto Marco,base.main_company
+ext.contract.046_2025,046.2025 - Sociedad Mercantil La Colonia,046.2025,ext.partner.794,Ctto Marco,base.main_company
+ext.contract.047_2025,047.2025 - Sociedad Mercantil Electricidad 10 SURL,047.2025,ext.partner.795,Ctto Marco,base.main_company
+ext.contract.048_2025,"048.2025 - PDL ""Confecciones Conde""",048.2025,ext.partner.796,Ctto Marco,base.main_company
+ext.contract.049_2025,049.2025 - MPM Triunfo Victoria S.R.L,049.2025,ext.partner.804,Ctto Marco,base.main_company
+ext.contract.050_2025,050.2025 - Sociedad Merantil MyL S.R.L,050.2025,ext.partner.805,Ctto Marco,base.main_company
+ext.contract.051_2025,051.2025 - Arledayán Pérez Sosa,051.2025,ext.partner.806,Ctto Marco,base.main_company
+ext.contract.052_2025,052.2025 - Jesus David López Castillo,052.2025,ext.partner.807,Ctto Marco,base.main_company
+ext.contract.053_2025,053.2025 - Maylín Suarez González,053.2025,ext.partner.808,Ctto Marco,base.main_company
+ext.contract.054_2025,054.2025 - Yadiel Enrique Pino González,054.2025,ext.partner.809,Ctto Marco,base.main_company
+ext.contract.055_2025,"055.2025 - Empresa Servicios Técnicos Industriales ZETI, Sucursal Sancti Spiritus",055.2025,ext.partner.383,Ctto Marco,base.main_company
+ext.contract.56_2025,56.2025 - Sociedad Mercantil SEBIOSAN-Semillas Biotecnológicas Ssptus,56.2025,ext.partner.810,Ctto Marco,base.main_company
+ext.contract.057_2025,057.2025 - Sociedad Mercantil Carpintería SCAPHACO S.U.R.L,057.2025,ext.partner.811,Ctto Marco,base.main_company
+ext.contract.058_2025,058.2025 - TCP Jorge Felix Machado Rivero,058.2025,ext.partner.812,Ctto Marco,base.main_company
+ext.contract.59_2025,59.2025 - Centro Meteorológico Provincial de sancti Spíritus,59.2025,ext.partner.233,Ctto Marco,base.main_company
+ext.contract.060_2025,060.2025 - La Sociedad Mercantil Cocas Meca S.R.L,060.2025,ext.partner.813,Ctto Marco,base.main_company
+ext.contract.061_2025,061.2025 - La Sociedad Mercantil Maranahata S.U.R.L,061.2025,ext.partner.814,Ctto Marco,base.main_company
+ext.contract.062_2025,062.2025 - Unidad Presupuestada Emisora Municipal de Radio Yaguajay,062.2025,ext.partner.816,Ctto Marco,base.main_company
+ext.contract.063_2025,063.2025 - YOISCONS SURL,063.2025,ext.partner.817,Ctto Marco,base.main_company
+ext.contract.064_2025,064.2025 - Hotel La Popa Trinidad,064.2025,ext.partner.204,Ctto Marco,base.main_company
+ext.contract.centro_provincial_de_vialidad,Centro Provincial de Vialidad,,ext.partner.6,,base.main_company
+ext.contract.ueb_integral_agropecuaria_ss,UEB Integral Agropecuaria SS,,ext.partner.549,,base.main_company
+ext.contract.poder_popular_municipal_sancti_spíritus,Poder Popular Municipal Sancti Spíritus,,ext.partner.46,,base.main_company
+ext.contract.dirección_municipal_de_servicios_comunales,Dirección Municipal de Servicios Comunales,,ext.partner.99,,base.main_company
+ext.contract.emp__prov__construcciones__dir_empresa,Emp. Prov. Construcciones (Dir.Empresa),,ext.partner.361,,base.main_company
+ext.contract.ppp__di,PPP (DI),,ext.partner.15,,base.main_company
+ext.contract.empresa_porcina_ss,Empresa Porcina SS,,ext.partner.133,,base.main_company
+ext.contract.grupo_empresarial_comercio__emp__prov_de_alojamiento,Grupo Empresarial Comercio (Emp. Prov de Alojamiento),,ext.partner.314,,base.main_company
+ext.contract.empresa_filial_de_camiones_ssptus__emcarga,Empresa Filial de Camiones Ssptus. EMCARGA,,ext.partner.141,,base.main_company
+ext.contract.cimex,Cimex,,ext.partner.98,,base.main_company
+ext.contract.emp_construccion_y_montaje__consolidadora,Emp.Construccion y Montaje (Consolidadora),,ext.partner.430,,base.main_company
+ext.contract.emp_construccion_y_montaje__udad_base_transporte,Emp.Construccion y Montaje (Udad Base Transporte),,ext.partner.430,,base.main_company
+ext.contract.emp_construccion_y_montaje___servicio_a_trabajadores,Emp.Construccion y Montaje  (Servicio a Trabajadores),,ext.partner.430,,base.main_company
+ext.contract.centro_provincial_de_meteorología,Centro Provincial de Meteorología,,ext.partner.233,,base.main_company
+ext.contract.delegación_minag,Delegación MINAG,,ext.partner.357,,base.main_company
+ext.contract.unidad_provincial_servicios_necrológicos,Unidad Provincial Servicios Necrológicos,,ext.partner.153,,base.main_company
+ext.contract.poder_popular_prov___dpfp___oficina_prov,Poder Popular Prov. (DPFP) (Oficina Prov.),,ext.partner.15,,base.main_company
+ext.contract.poder_popular_municipal_sancti_spíritus__occm,Poder Popular Municipal Sancti Spíritus (OCCM),,ext.partner.46,,base.main_company
+ext.contract.poder_popular_prov___di,Poder Popular Prov. (DI),,ext.partner.15,,base.main_company
+ext.contract.emp__aseg__y_servicio_al_grupo_agrícola,Emp. Aseg. y Servicio al Grupo Agrícola,,ext.partner.511,,base.main_company
+ext.contract.empresa_de_correos,Empresa de Correos,,ext.partner.163,,base.main_company
+ext.contract.filial_copextel_ssptus_sa,Filial Copextel Ssptus SA,,ext.partner.50,,base.main_company
+ext.contract.empresa_apicola__ueb_ss,Empresa Apicola (UEB SS),,ext.partner.231,,base.main_company
+ext.contract.empresa_frutas_selectas,Empresa Frutas Selectas,,ext.partner.269,,base.main_company
+ext.contract.epase,EPASE,,ext.partner.271,,base.main_company
+ext.contract.sociedad_mercantil_garaje_mecánico,Sociedad mercantil garaje mecánico,,ext.partner.209,,base.main_company
+ext.contract.emprova_s_s__dir_empresa,Emprova S.S (Dir.Empresa),,ext.partner.20,,base.main_company
+ext.contract.direccion_prov__de_justicia,Direccion Prov. de Justicia,,ext.partner.9,,base.main_company
+ext.contract.contraloria_provincial_s_s,Contraloria Provincial S.S,,ext.partner.74,,base.main_company
+ext.contract.emp__recuperacion_de_materias_primas_s_s,Emp. Recuperacion de Materias Primas S.S,,ext.partner.109,,base.main_company
+ext.contract.emp__mcpal_gastronomía_ss__ueb_café_central,Emp. Mcpal Gastronomía SS. UEB Café Central,,ext.partner.216,,base.main_company
+ext.contract.ppp__economia_y_planificacion,PPP (Economia y Planificacion),,ext.partner.15,,base.main_company
+ext.contract.ppm_s_s__occm,PPM S.S (OCCM),,ext.partner.46,,base.main_company
+ext.contract.emisora_radio_sancti_spíritus,Emisora Radio Sancti Spíritus,,ext.partner.104,,base.main_company
+ext.contract.empresa_electrica,Empresa Electrica,,ext.partner.415,,base.main_company
+ext.contract.avícola__comercializadora,Avícola (Comercializadora),,ext.partner.339,,base.main_company
+ext.contract.avícola__comercializadora__el_producto_no_se_está_usando,Avícola (Comercializadora) el producto no se está usando,,ext.partner.339,,base.main_company
+ext.contract.emp_prov_produccion_de_materiales_de_la_construccion_ss__empresa,Emp.Prov.Produccion de Materiales de la Construccion SS (Empresa),,ext.partner.323,,base.main_company
+ext.contract.dirección_provincial_de_planificación_física,Dirección Provincial de Planificación Física,,ext.partner.88,,base.main_company
+ext.contract.empresa_integral_agropecuaria,Empresa Integral Agropecuaria,,ext.partner.501,,base.main_company
+ext.contract.empresa_municipal_de_comercio,Empresa Municipal de Comercio,,ext.partner.182,,base.main_company
+ext.contract.upr_hogar_provincial_del_adulto_mayor_ssptus,UPR Hogar Provincial del Adulto Mayor Ssptus,,ext.partner.510,,base.main_company
+ext.contract.avícola__empresa,Avícola (Empresa),,ext.partner.339,,base.main_company
+ext.contract.emp__tecnologías_de_la_información_y_automática,Emp. Tecnologías de la Información y Automática.,,ext.partner.375,,base.main_company
+ext.contract.tribunal_provincial,Tribunal Provincial,,ext.partner.124,,base.main_company
+ext.contract.emp_aseg__logística_hidráulica,Emp Aseg. Logística Hidráulica,,ext.partner.258,,base.main_company
+ext.contract.up_provincial_de_instituciones_educacionales,Up Provincial de Instituciones Educacionales,,ext.partner.90,,base.main_company
+ext.contract.emp_proy__de_arquit__e_ingeniería_s_s,Emp.Proy. de Arquit. e Ingeniería S.S,,ext.partner.156,,base.main_company
+ext.contract.ueb_tabaco_en_rama,UEB Tabaco en Rama,,ext.partner.396,,base.main_company
+ext.contract.unidad_básica_comercial__comercio_militar,Unidad Básica Comercial (Comercio Militar),,ext.partner.298,,base.main_company
+ext.contract.emp__mcpal_gastronomia_ss,Emp. Mcpal Gastronomia SS,,ext.partner.73,,base.main_company
+ext.contract.panelec_ssptus_surl,PANELEC Ssptus SURL,,ext.partner.760,,base.main_company
+ext.contract.hospital_pediátrico_docente_provincial_ssptus,Hospital Pediátrico Docente Provincial Ssptus,,ext.partner.160,,base.main_company
+ext.contract.centro_servicicos_ambientales_ssptus,Centro Servicicos Ambientales Ssptus,,ext.partner.656,,base.main_company
+ext.contract.empresa_provincial_abastecimiento_técnico_material_sancti_spíritus__atm,Empresa Provincial Abastecimiento Técnico Material Sancti Spíritus (ATM),,ext.partner.320,,base.main_company
+ext.contract.ees_empresa_municipal_de_gast__ueb_complejo_servc_garaita,EES Empresa Municipal de Gast. UEB Complejo Servc Garaita,,ext.partner.208,,base.main_company
+ext.contract.construccionesorta_srl,ConstruccionesOrta SRL,,ext.partner.190,,base.main_company
+ext.contract.ees_empresa_municipal_de_gast__ueb_delicias_rotonda,EES Empresa Municipal de Gast. UEB Delicias Rotonda,,ext.partner.217,,base.main_company
+ext.contract.sociedad_mercantil_jimaguas_srl,Sociedad mercantil Jimaguas SRL,,ext.partner.229,,base.main_company
+ext.contract.sociedad_mercantil_mch_energía_surl,Sociedad mercantil MCH Energía SURL,,ext.partner.228,,base.main_company
+ext.contract.empresa_de_construcción_y_montaje__ueb_transporte,Empresa de Construcción y Montaje. UEB Transporte,,ext.partner.106,,base.main_company
+ext.contract.centro_de_información_y_gestión_tecnológica_ss,Centro de Información y Gestión Tecnológica SS,,ext.partner.33,,base.main_company

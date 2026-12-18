@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. module: password_security
+#: model:ir.model.fields,help:password_security.field_res_config_settings__password_minimum
+msgid "Number of hours until a user may change password again"
+msgstr "Número de horas que deben pasar para que un usuario pueda volver a cambiar la contraseña"

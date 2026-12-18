@@ -1,0 +1,397 @@
+D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\module.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+2026-12-05 03:38:00,901 7244 INFO ? odoo: Odoo version 17.0 
+2026-12-05 03:38:00,902 7244 INFO ? odoo: Using configuration file at D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo.conf 
+2026-12-05 03:38:00,902 7244 INFO ? odoo: addons paths: ['D:\\ODOO\\Util para poner odoo17 funcional\\odoo17_clean\\odoo\\addons', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\.odoo_data\\addons\\17.0', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\addons', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\extra_addons', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\addons_utils_17', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\odoo\\addons'] 
+2026-12-05 03:38:00,902 7244 INFO ? odoo: database: odoo@localhost:5432 
+2026-12-05 03:38:01,168 7244 INFO ? odoo.addons.base.models.ir_actions_report: You need Wkhtmltopdf to print a pdf version of the reports. 
+2026-12-05 03:38:01,560 7244 INFO test17 odoo.modules.loading: loading 1 modules... 
+2026-12-05 03:38:01,563 7244 INFO test17 odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra) 
+2026-12-05 03:38:01,585 7244 INFO test17 odoo.modules.loading: updating modules list 
+2026-12-05 03:38:01,589 7244 INFO test17 odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a 
+2026-12-05 03:38:03,387 7244 INFO test17 odoo.addons.base.models.ir_module: ALLOW access to module.button_install on ['Account Financial Reports', 'MIS Builder', 'BI View Editor', 'MIS Builder Budget', 'Py3o Report Engine'] to user __system__ #1 via n/a 
+2026-12-05 03:38:03,471 7244 INFO test17 odoo.modules.loading: loading 60 modules... 
+2026-12-05 03:38:04,165 7244 WARNING test17 py.warnings: D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\part.py:2: DeprecationWarning: 'imghdr' is deprecated and slated for removal in Python 3.13
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo-bin", line 8, in <module>
+    odoo.cli.main()
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\cli\command.py", line 66, in main
+    o.run(args)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\cli\server.py", line 184, in run
+    main(args)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\cli\server.py", line 177, in main
+    rc = odoo.service.server.start(preload=preload, stop=stop)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\service\server.py", line 1429, in start
+    rc = server.run(preload, stop)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\service\server.py", line 596, in run
+    rc = preload_registries(preload)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\service\server.py", line 1329, in preload_registries
+    registry = Registry.new(dbname, update_module=update_module)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\tools\func.py", line 87, in locked
+    return func(inst, *args, **kwargs)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\registry.py", line 110, in new
+    odoo.modules.load_modules(registry, force_demo, status, update_module)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\loading.py", line 478, in load_modules
+    processed_modules += load_marked_modules(env, graph,
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\loading.py", line 366, in load_marked_modules
+    loaded, processed = load_module_graph(
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\loading.py", line 187, in load_module_graph
+    load_openerp_module(package.name)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\module.py", line 395, in load_openerp_module
+    __import__(qualname)
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\__init__.py", line 4, in <module>
+    from . import models
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\models\__init__.py", line 7, in <module>
+    from . import models
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\models\models.py", line 9, in <module>
+    from odoo.addons.mail.tools.alias_error import AliasError
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\tools\__init__.py", line 7, in <module>
+    from . import mail_validation
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\tools\mail_validation.py", line 12, in <module>
+    from flanker.addresslib import address
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\addresslib\address.py", line 56, in <module>
+    from flanker.mime.message.headers.encodedword import mime_to_unicode
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\__init__.py", line 62, in <module>
+    from flanker.mime.message.errors import DecodingError, EncodingError, MimeError
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\__init__.py", line 1, in <module>
+    from flanker.mime.message.scanner import ContentType
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\scanner.py", line 10, in <module>
+    from flanker.mime.message.part import MimePart, Stream
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\part.py", line 2, in <module>
+    import imghdr
+ 
+2026-12-05 03:38:04,965 7244 INFO test17 odoo.modules.loading: 60 modules loaded in 1.49s, 0 queries (+0 extra) 
+2026-12-05 03:38:04,969 7244 INFO test17 odoo.modules.loading: loading 79 modules... 
+2026-12-05 03:38:04,969 7244 INFO test17 odoo.modules.loading: Loading module onboarding (15/79) 
+2026-12-05 03:38:05,060 7244 INFO test17 odoo.modules.registry: module onboarding: creating or updating database tables 
+2026-12-05 03:38:05,331 7244 INFO test17 odoo.modules.loading: loading onboarding/views/onboarding_templates.xml 
+2026-12-05 03:38:05,354 7244 INFO test17 odoo.modules.loading: loading onboarding/views/onboarding_views.xml 
+2026-12-05 03:38:05,382 7244 INFO test17 odoo.modules.loading: loading onboarding/views/onboarding_menus.xml 
+2026-12-05 03:38:05,397 7244 INFO test17 odoo.modules.loading: loading onboarding/security/ir.model.access.csv 
+2026-12-05 03:38:05,452 7244 INFO test17 odoo.modules.loading: Module onboarding loaded in 0.48s, 238 queries (+238 other) 
+2026-12-05 03:38:05,452 7244 INFO test17 odoo.modules.loading: Loading module report_py3o (16/79) 
+2026-12-05 03:38:05,640 7244 INFO test17 odoo.modules.registry: module report_py3o: creating or updating database tables 
+2026-12-05 03:38:05,741 7244 INFO test17 odoo.modules.loading: loading report_py3o/security/ir.model.access.csv 
+2026-12-05 03:38:05,757 7244 INFO test17 odoo.modules.loading: loading report_py3o/views/py3o_template.xml 
+2026-12-05 03:38:05,778 7244 INFO test17 odoo.modules.loading: loading report_py3o/views/ir_actions_report.xml 
+2026-12-05 03:38:05,792 7244 INFO test17 odoo.modules.loading: Module report_py3o: loading demo 
+2026-12-05 03:38:05,792 7244 INFO test17 odoo.modules.loading: loading report_py3o/demo/report_py3o.xml 
+2026-12-05 03:38:05,824 7244 INFO test17 odoo.modules.loading: Module report_py3o loaded in 0.37s, 163 queries (+163 other) 
+2026-12-05 03:38:05,824 7244 INFO test17 odoo.modules.loading: Loading module product (39/79) 
+2026-12-05 03:38:06,098 7244 INFO test17 odoo.modules.registry: module product: creating or updating database tables 
+2026-12-05 03:38:06,962 7244 INFO test17 odoo.modules.loading: loading product/data/product_data.xml 
+2026-12-05 03:38:06,987 7244 INFO test17 odoo.modules.loading: loading product/security/product_security.xml 
+2026-12-05 03:38:07,106 7244 INFO test17 odoo.modules.loading: loading product/security/ir.model.access.csv 
+2026-12-05 03:38:07,149 7244 INFO test17 odoo.modules.loading: loading product/wizard/product_label_layout_views.xml 
+2026-12-05 03:38:07,163 7244 INFO test17 odoo.modules.loading: loading product/views/product_tag_views.xml 
+2026-12-05 03:38:07,176 7244 INFO test17 odoo.modules.loading: loading product/views/product_views.xml 
+2026-12-05 03:38:07,278 7244 INFO test17 odoo.modules.loading: loading product/views/res_config_settings_views.xml 
+2026-12-05 03:38:07,309 7244 INFO test17 odoo.modules.loading: loading product/views/product_attribute_views.xml 
+2026-12-05 03:38:07,339 7244 INFO test17 odoo.modules.loading: loading product/views/product_attribute_value_views.xml 
+2026-12-05 03:38:07,345 7244 INFO test17 odoo.modules.loading: loading product/views/product_category_views.xml 
+2026-12-05 03:38:07,432 7244 INFO test17 odoo.modules.loading: loading product/views/product_document_views.xml 
+2026-12-05 03:38:07,454 7244 INFO test17 odoo.modules.loading: loading product/views/product_packaging_views.xml 
+2026-12-05 03:38:07,478 7244 INFO test17 odoo.modules.loading: loading product/views/product_pricelist_item_views.xml 
+2026-12-05 03:38:07,502 7244 INFO test17 odoo.modules.loading: loading product/views/product_pricelist_views.xml 
+2026-12-05 03:38:07,526 7244 INFO test17 odoo.modules.loading: loading product/views/product_supplierinfo_views.xml 
+2026-12-05 03:38:07,554 7244 INFO test17 odoo.modules.loading: loading product/views/product_template_views.xml 
+2026-12-05 03:38:07,593 7244 INFO test17 odoo.modules.loading: loading product/views/res_country_group_views.xml 
+2026-12-05 03:38:07,600 7244 INFO test17 odoo.modules.loading: loading product/views/res_partner_views.xml 
+2026-12-05 03:38:07,615 7244 INFO test17 odoo.modules.loading: loading product/report/product_reports.xml 
+2026-12-05 03:38:07,656 7244 INFO test17 odoo.modules.loading: loading product/report/product_product_templates.xml 
+2026-12-05 03:38:07,684 7244 INFO test17 odoo.modules.loading: loading product/report/product_template_templates.xml 
+2026-12-05 03:38:07,702 7244 INFO test17 odoo.modules.loading: loading product/report/product_packaging.xml 
+2026-12-05 03:38:07,708 7244 INFO test17 odoo.modules.loading: loading product/report/product_pricelist_report_templates.xml 
+2026-12-05 03:38:07,719 7244 INFO test17 odoo.modules.loading: Module product: loading demo 
+2026-12-05 03:38:07,719 7244 INFO test17 odoo.modules.loading: loading product/data/product_demo.xml 
+2026-12-05 03:38:08,328 7244 INFO test17 odoo.models.unlink: User #1 deleted mail.message records with IDs: [253] 
+2026-12-05 03:38:08,345 7244 INFO test17 odoo.models.unlink: User #1 deleted ir.property records with IDs: [11] 
+2026-12-05 03:38:08,345 7244 INFO test17 odoo.models.unlink: User #1 deleted product.product records with IDs: [9] 
+2026-12-05 03:38:08,431 7244 INFO test17 odoo.models.unlink: User #1 deleted mail.message records with IDs: [255, 254] 
+2026-12-05 03:38:08,437 7244 INFO test17 odoo.models.unlink: User #1 deleted product.product records with IDs: [10, 11] 
+2026-12-05 03:38:09,206 7244 INFO test17 odoo.models.unlink: User #1 deleted mail.message records with IDs: [273] 
+2026-12-05 03:38:09,216 7244 INFO test17 odoo.models.unlink: User #1 deleted ir.property records with IDs: [21] 
+2026-12-05 03:38:09,217 7244 INFO test17 odoo.models.unlink: User #1 deleted product.product records with IDs: [22] 
+2026-12-05 03:38:09,337 7244 INFO test17 odoo.models.unlink: User #1 deleted mail.message records with IDs: [259] 
+2026-12-05 03:38:09,342 7244 INFO test17 odoo.models.unlink: User #1 deleted product.product records with IDs: [15] 
+2026-12-05 03:38:10,422 7244 INFO test17 odoo.modules.loading: Module product loaded in 4.60s, 3227 queries (+3227 other) 
+2026-12-05 03:38:10,422 7244 INFO test17 odoo.modules.loading: Loading module payment (58/79) 
+2026-12-05 03:38:10,564 7244 INFO test17 odoo.modules.registry: module payment: creating or updating database tables 
+2026-12-05 03:38:11,061 7244 INFO test17 odoo.modules.loading: loading payment/data/onboarding_data.xml 
+2026-12-05 03:38:11,070 7244 INFO test17 odoo.modules.loading: loading payment/data/payment_method_data.xml 
+2026-12-05 03:38:13,380 7244 INFO test17 odoo.modules.loading: loading payment/data/payment_provider_data.xml 
+2026-12-05 03:38:13,543 7244 INFO test17 odoo.modules.loading: loading payment/data/payment_cron.xml 
+2026-12-05 03:38:14,340 7244 INFO test17 odoo.modules.loading: loading payment/views/express_checkout_templates.xml 
+2026-12-05 03:38:14,348 7244 INFO test17 odoo.modules.loading: loading payment/views/payment_form_templates.xml 
+2026-12-05 03:38:14,370 7244 INFO test17 odoo.modules.loading: loading payment/views/portal_templates.xml 
+2026-12-05 03:38:14,405 7244 INFO test17 odoo.modules.loading: loading payment/views/payment_provider_views.xml 
+2026-12-05 03:38:14,427 7244 INFO test17 odoo.modules.loading: loading payment/views/payment_method_views.xml 
+2026-12-05 03:38:14,445 7244 INFO test17 odoo.modules.loading: loading payment/views/payment_transaction_views.xml 
+2026-12-05 03:38:14,468 7244 INFO test17 odoo.modules.loading: loading payment/views/payment_token_views.xml 
+2026-12-05 03:38:14,484 7244 INFO test17 odoo.modules.loading: loading payment/views/res_partner_views.xml 
+2026-12-05 03:38:14,495 7244 INFO test17 odoo.modules.loading: loading payment/security/ir.model.access.csv 
+2026-12-05 03:38:14,514 7244 INFO test17 odoo.modules.loading: loading payment/security/payment_security.xml 
+2026-12-05 03:38:14,540 7244 INFO test17 odoo.modules.loading: loading payment/wizards/payment_capture_wizard_views.xml 
+2026-12-05 03:38:14,547 7244 INFO test17 odoo.modules.loading: loading payment/wizards/payment_link_wizard_views.xml 
+2026-12-05 03:38:14,552 7244 INFO test17 odoo.modules.loading: loading payment/wizards/payment_onboarding_views.xml 
+2026-12-05 03:38:14,596 7244 INFO test17 odoo.modules.loading: Module payment loaded in 4.17s, 2214 queries (+2214 other) 
+2026-12-05 03:38:14,596 7244 INFO test17 odoo.modules.loading: Loading module spreadsheet (60/79) 
+2026-12-05 03:38:14,667 7244 INFO test17 odoo.modules.registry: module spreadsheet: creating or updating database tables 
+2026-12-05 03:38:14,726 7244 INFO test17 odoo.modules.loading: loading spreadsheet/views/public_readonly_spreadsheet_templates.xml 
+2026-12-05 03:38:14,746 7244 INFO test17 odoo.modules.loading: Module spreadsheet loaded in 0.15s, 83 queries (+83 other) 
+2026-12-05 03:38:14,746 7244 INFO test17 odoo.modules.loading: Loading module account (61/79) 
+2026-12-05 03:38:15,033 7244 INFO test17 odoo.modules.registry: module account: creating or updating database tables 
+2026-12-05 03:38:15,104 7244 INFO test17 odoo.models: Prepare computation of res.partner.bank.has_iban_warning 
+2026-12-05 03:38:15,104 7244 INFO test17 odoo.models: Prepare computation of res.partner.bank.has_money_transfer_warning 
+2026-12-05 03:38:15,552 7244 INFO test17 odoo.models: Prepare computation of res.company.account_fiscal_country_id 
+2026-12-05 03:38:15,552 7244 INFO test17 odoo.models: Prepare computation of res.company.invoice_terms_html 
+2026-12-05 03:38:17,760 7244 INFO test17 odoo.modules.loading: loading account/security/account_security.xml 
+2026-12-05 03:38:18,182 7244 INFO test17 odoo.modules.loading: loading account/security/ir.model.access.csv 
+2026-12-05 03:38:18,285 7244 INFO test17 odoo.modules.loading: loading account/data/account_data.xml 
+2026-12-05 03:38:18,354 7244 INFO test17 odoo.modules.loading: loading account/data/digest_data.xml 
+2026-12-05 03:38:18,363 7244 INFO test17 odoo.modules.loading: loading account/views/account_report.xml 
+2026-12-05 03:38:18,393 7244 INFO test17 odoo.modules.loading: loading account/data/mail_template_data.xml 
+2026-12-05 03:38:18,409 7244 INFO test17 odoo.modules.loading: loading account/data/onboarding_data.xml 
+2026-12-05 03:38:18,464 7244 INFO test17 odoo.modules.loading: loading account/views/account_payment_view.xml 
+2026-12-05 03:38:18,529 7244 INFO test17 odoo.modules.loading: loading account/wizard/account_automatic_entry_wizard_views.xml 
+2026-12-05 03:38:18,539 7244 INFO test17 odoo.modules.loading: loading account/wizard/account_unreconcile_view.xml 
+2026-12-05 03:38:18,548 7244 INFO test17 odoo.modules.loading: loading account/wizard/account_move_reversal_view.xml 
+2026-12-05 03:38:18,558 7244 INFO test17 odoo.modules.loading: loading account/wizard/account_resequence_views.xml 
+2026-12-05 03:38:18,567 7244 INFO test17 odoo.modules.loading: loading account/wizard/account_payment_register_views.xml 
+2026-12-05 03:38:18,575 7244 INFO test17 odoo.modules.loading: loading account/views/account_move_views.xml 
+2026-12-05 03:38:18,891 7244 INFO test17 odoo.modules.loading: loading account/wizard/setup_wizards_view.xml 
+2026-12-05 03:38:18,906 7244 INFO test17 odoo.modules.loading: loading account/views/account_account_views.xml 
+2026-12-05 03:38:18,930 7244 INFO test17 odoo.modules.loading: loading account/views/account_group_views.xml 
+2026-12-05 03:38:18,942 7244 INFO test17 odoo.modules.loading: loading account/views/account_journal_views.xml 
+2026-12-05 03:38:18,983 7244 INFO test17 odoo.modules.loading: loading account/views/account_account_tag_views.xml 
+2026-12-05 03:38:18,995 7244 INFO test17 odoo.modules.loading: loading account/views/account_bank_statement_views.xml 
+2026-12-05 03:38:19,022 7244 INFO test17 odoo.modules.loading: loading account/views/account_reconcile_model_views.xml 
+2026-12-05 03:38:19,047 7244 INFO test17 odoo.modules.loading: loading account/views/account_tax_views.xml 
+2026-12-05 03:38:19,092 7244 INFO test17 odoo.modules.loading: loading account/views/account_full_reconcile_views.xml 
+2026-12-05 03:38:19,098 7244 INFO test17 odoo.modules.loading: loading account/views/account_payment_term_views.xml 
+2026-12-05 03:38:19,116 7244 INFO test17 odoo.modules.loading: loading account/views/account_payment_method.xml 
+2026-12-05 03:38:19,123 7244 INFO test17 odoo.modules.loading: loading account/views/res_partner_bank_views.xml 
+2026-12-05 03:38:19,146 7244 INFO test17 odoo.modules.loading: loading account/views/report_statement.xml 
+2026-12-05 03:38:19,158 7244 INFO test17 odoo.modules.loading: loading account/views/terms_template.xml 
+2026-12-05 03:38:19,169 7244 INFO test17 odoo.modules.loading: loading account/wizard/account_validate_move_view.xml 
+2026-12-05 03:38:19,177 7244 INFO test17 odoo.modules.loading: loading account/views/res_company_views.xml 
+2026-12-05 03:38:19,200 7244 INFO test17 odoo.modules.loading: loading account/views/product_view.xml 
+2026-12-05 03:38:19,224 7244 INFO test17 odoo.modules.loading: loading account/views/account_analytic_plan_views.xml 
+2026-12-05 03:38:19,232 7244 INFO test17 odoo.modules.loading: loading account/views/account_analytic_account_views.xml 
+2026-12-05 03:38:19,246 7244 INFO test17 odoo.modules.loading: loading account/views/account_analytic_distribution_model_views.xml 
+2026-12-05 03:38:19,259 7244 INFO test17 odoo.modules.loading: loading account/views/account_analytic_line_views.xml 
+2026-12-05 03:38:19,288 7244 INFO test17 odoo.modules.loading: loading account/views/report_invoice.xml 
+2026-12-05 03:38:19,320 7244 INFO test17 odoo.modules.loading: loading account/report/account_invoice_report_view.xml 
+2026-12-05 03:38:19,363 7244 INFO test17 odoo.modules.loading: loading account/views/account_cash_rounding_view.xml 
+2026-12-05 03:38:19,379 7244 INFO test17 odoo.modules.loading: loading account/views/ir_module_views.xml 
+2026-12-05 03:38:19,388 7244 INFO test17 odoo.modules.loading: loading account/views/res_config_settings_views.xml 
+2026-12-05 03:38:19,425 7244 INFO test17 odoo.modules.loading: loading account/views/partner_view.xml 
+2026-12-05 03:38:19,488 7244 INFO test17 odoo.modules.loading: loading account/views/account_journal_dashboard_view.xml 
+2026-12-05 03:38:19,510 7244 INFO test17 odoo.modules.loading: loading account/views/account_portal_templates.xml 
+2026-12-05 03:38:19,547 7244 INFO test17 odoo.modules.loading: loading account/views/report_payment_receipt_templates.xml 
+2026-12-05 03:38:19,556 7244 INFO test17 odoo.modules.loading: loading account/data/service_cron.xml 
+2026-12-05 03:38:19,571 7244 INFO test17 odoo.modules.loading: loading account/views/account_incoterms_view.xml 
+2026-12-05 03:38:19,587 7244 INFO test17 odoo.modules.loading: loading account/data/account_incoterms_data.xml 
+2026-12-05 03:38:19,606 7244 INFO test17 odoo.modules.loading: loading account/views/digest_views.xml 
+2026-12-05 03:38:19,617 7244 INFO test17 odoo.modules.loading: loading account/wizard/account_move_send_views.xml 
+2026-12-05 03:38:19,630 7244 INFO test17 odoo.modules.loading: loading account/report/account_hash_integrity_templates.xml 
+2026-12-05 03:38:19,637 7244 INFO test17 odoo.modules.loading: loading account/views/res_currency.xml 
+2026-12-05 03:38:19,645 7244 INFO test17 odoo.modules.loading: loading account/views/account_menuitem.xml 
+2026-12-05 03:38:19,867 7244 INFO test17 odoo.modules.loading: loading account/wizard/account_tour_upload_bill.xml 
+2026-12-05 03:38:19,877 7244 INFO test17 odoo.modules.loading: loading account/wizard/accrued_orders.xml 
+2026-12-05 03:38:19,884 7244 INFO test17 odoo.modules.loading: loading account/views/bill_preview_template.xml 
+2026-12-05 03:38:19,893 7244 INFO test17 odoo.modules.loading: loading account/data/account_reports_data.xml 
+2026-12-05 03:38:20,911 7244 INFO test17 odoo.modules.loading: loading account/views/uom_uom_views.xml 
+2026-12-05 03:38:20,919 7244 INFO test17 odoo.modules.loading: Module account: loading demo 
+2026-12-05 03:38:20,919 7244 INFO test17 odoo.modules.loading: loading account/demo/account_demo.xml 
+2026-12-05 03:38:22,969 7244 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:38:22,969 7244 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 45 and Message-Id '<158628376148399.1796441902.885849237442017-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:38:23,000 7244 INFO test17 odoo.models.unlink: User #1 deleted mail.mail records with IDs: [45] 
+2026-12-05 03:38:23,000 7244 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:38:23,059 7244 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:38:23,059 7244 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 46 and Message-Id '<212212920416640.1796441903.008798122406006-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:38:23,068 7244 INFO test17 odoo.models.unlink: User #1 deleted mail.mail records with IDs: [46] 
+2026-12-05 03:38:23,068 7244 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:38:23,129 7244 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:38:23,129 7244 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 47 and Message-Id '<462203180922999.1796441903.076632738113403-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:38:23,139 7244 INFO test17 odoo.models.unlink: User #1 deleted mail.mail records with IDs: [47] 
+2026-12-05 03:38:23,139 7244 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:38:23,171 7244 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:38:23,171 7244 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 48 and Message-Id '<319530491899931.1796441903.146677017211914-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:38:23,181 7244 INFO test17 odoo.models.unlink: User #1 deleted mail.mail records with IDs: [48] 
+2026-12-05 03:38:23,181 7244 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:38:23,836 7244 INFO test17 odoo.addons.base.models.ir_module: ALLOW access to module.button_install on ['Check Printing Base'] to user __system__ #1 via n/a 
+2026-12-05 03:38:24,146 7244 INFO test17 odoo.modules.loading: Module account loaded in 9.40s, 8629 queries (+8630 other) 
+2026-12-05 03:38:24,146 7244 INFO test17 odoo.modules.loading: Loading module spreadsheet_dashboard (64/79) 
+2026-12-05 03:38:24,241 7244 INFO test17 odoo.modules.registry: module spreadsheet_dashboard: creating or updating database tables 
+2026-12-05 03:38:24,464 7244 INFO test17 odoo.modules.loading: loading spreadsheet_dashboard/security/security.xml 
+2026-12-05 03:38:24,536 7244 INFO test17 odoo.modules.loading: loading spreadsheet_dashboard/security/ir.model.access.csv 
+2026-12-05 03:38:24,553 7244 INFO test17 odoo.modules.loading: loading spreadsheet_dashboard/views/spreadsheet_dashboard_views.xml 
+2026-12-05 03:38:24,569 7244 INFO test17 odoo.modules.loading: loading spreadsheet_dashboard/views/menu_views.xml 
+2026-12-05 03:38:24,599 7244 INFO test17 odoo.modules.loading: loading spreadsheet_dashboard/data/dashboard.xml 
+2026-12-05 03:38:24,630 7244 INFO test17 odoo.modules.loading: Module spreadsheet_dashboard loaded in 0.48s, 267 queries (+267 other) 
+2026-12-05 03:38:24,630 7244 INFO test17 odoo.modules.loading: Loading module account_edi_ubl_cii (65/79) 
+2026-12-05 03:38:24,848 7244 INFO test17 odoo.modules.registry: module account_edi_ubl_cii: creating or updating database tables 
+2026-12-05 03:38:24,880 7244 INFO test17 odoo.models: Prepare computation of res.partner.ubl_cii_format 
+2026-12-05 03:38:24,880 7244 INFO test17 odoo.models: Prepare computation of res.partner.peppol_endpoint 
+2026-12-05 03:38:24,880 7244 INFO test17 odoo.models: Prepare computation of res.partner.peppol_eas 
+2026-12-05 03:38:25,041 7244 INFO test17 odoo.modules.loading: loading account_edi_ubl_cii/data/cii_22_templates.xml 
+2026-12-05 03:38:25,068 7244 INFO test17 odoo.modules.loading: loading account_edi_ubl_cii/data/ubl_20_templates.xml 
+2026-12-05 03:38:25,139 7244 INFO test17 odoo.modules.loading: loading account_edi_ubl_cii/data/ubl_21_templates.xml 
+2026-12-05 03:38:25,166 7244 INFO test17 odoo.modules.loading: loading account_edi_ubl_cii/views/res_config_settings_views.xml 
+2026-12-05 03:38:25,181 7244 INFO test17 odoo.modules.loading: loading account_edi_ubl_cii/views/res_partner_views.xml 
+2026-12-05 03:38:25,211 7244 INFO test17 odoo.modules.loading: loading account_edi_ubl_cii/wizard/account_move_send_views.xml 
+2026-12-05 03:38:25,238 7244 INFO test17 odoo.modules.loading: Module account_edi_ubl_cii loaded in 0.61s, 421 queries (+421 other) 
+2026-12-05 03:38:25,238 7244 INFO test17 odoo.modules.loading: Loading module account_financial_report (66/79) 
+2026-12-05 03:38:25,479 7244 INFO test17 odoo.modules.registry: module account_financial_report: creating or updating database tables 
+2026-12-05 03:38:25,501 7244 INFO test17 odoo.models: Constraint name 'account_age_report_configuration_line_unique_name_config_combination' has more than 63 characters, internal PG identifier is 'account_age_report_configuration_line_unique_name_conf_adb1131c' 
+2026-12-05 03:38:25,534 7244 INFO test17 odoo.models: Prepare computation of account.move.line.analytic_account_ids 
+2026-12-05 03:38:26,063 7244 INFO test17 odoo.modules.loading: loading account_financial_report/security/ir.model.access.csv 
+2026-12-05 03:38:26,081 7244 INFO test17 odoo.modules.loading: loading account_financial_report/security/security.xml 
+2026-12-05 03:38:26,089 7244 INFO test17 odoo.modules.loading: loading account_financial_report/wizard/aged_partner_balance_wizard_view.xml 
+2026-12-05 03:38:26,099 7244 INFO test17 odoo.modules.loading: loading account_financial_report/wizard/general_ledger_wizard_view.xml 
+2026-12-05 03:38:26,114 7244 INFO test17 odoo.modules.loading: loading account_financial_report/wizard/journal_ledger_wizard_view.xml 
+2026-12-05 03:38:26,124 7244 INFO test17 odoo.modules.loading: loading account_financial_report/wizard/open_items_wizard_view.xml 
+2026-12-05 03:38:26,136 7244 INFO test17 odoo.modules.loading: loading account_financial_report/wizard/trial_balance_wizard_view.xml 
+2026-12-05 03:38:26,145 7244 INFO test17 odoo.modules.loading: loading account_financial_report/wizard/vat_report_wizard_view.xml 
+2026-12-05 03:38:26,153 7244 INFO test17 odoo.modules.loading: loading account_financial_report/view/account_age_report_configuration_views.xml 
+2026-12-05 03:38:26,163 7244 INFO test17 odoo.modules.loading: loading account_financial_report/menuitems.xml 
+2026-12-05 03:38:26,192 7244 INFO test17 odoo.modules.loading: loading account_financial_report/reports.xml 
+2026-12-05 03:38:26,247 7244 INFO test17 odoo.modules.loading: loading account_financial_report/report/templates/layouts.xml 
+2026-12-05 03:38:26,256 7244 INFO test17 odoo.modules.loading: loading account_financial_report/report/templates/aged_partner_balance.xml 
+2026-12-05 03:38:26,284 7244 INFO test17 odoo.modules.loading: loading account_financial_report/report/templates/general_ledger.xml 
+2026-12-05 03:38:26,308 7244 INFO test17 odoo.modules.loading: loading account_financial_report/report/templates/journal_ledger.xml 
+2026-12-05 03:38:26,340 7244 INFO test17 odoo.modules.loading: loading account_financial_report/report/templates/open_items.xml 
+2026-12-05 03:38:26,361 7244 INFO test17 odoo.modules.loading: loading account_financial_report/report/templates/trial_balance.xml 
+2026-12-05 03:38:26,386 7244 INFO test17 odoo.modules.loading: loading account_financial_report/report/templates/vat_report.xml 
+2026-12-05 03:38:26,398 7244 INFO test17 odoo.modules.loading: loading account_financial_report/view/account_view.xml 
+2026-12-05 03:38:26,404 7244 INFO test17 odoo.modules.loading: loading account_financial_report/view/report_general_ledger.xml 
+2026-12-05 03:38:26,409 7244 INFO test17 odoo.modules.loading: loading account_financial_report/view/report_journal_ledger.xml 
+2026-12-05 03:38:26,415 7244 INFO test17 odoo.modules.loading: loading account_financial_report/view/report_trial_balance.xml 
+2026-12-05 03:38:26,419 7244 INFO test17 odoo.modules.loading: loading account_financial_report/view/report_open_items.xml 
+2026-12-05 03:38:26,425 7244 INFO test17 odoo.modules.loading: loading account_financial_report/view/report_aged_partner_balance.xml 
+2026-12-05 03:38:26,430 7244 INFO test17 odoo.modules.loading: loading account_financial_report/view/report_vat_report.xml 
+2026-12-05 03:38:26,434 7244 INFO test17 odoo.modules.loading: loading account_financial_report/view/res_config_settings_views.xml 
+2026-12-05 03:38:26,502 7244 INFO test17 odoo.modules.loading: Module account_financial_report loaded in 1.26s, 1043 queries (+1043 other) 
+2026-12-05 03:38:26,502 7244 INFO test17 odoo.modules.loading: Loading module account_payment (67/79) 
+2026-12-05 03:38:26,620 7244 INFO test17 odoo.modules.registry: module account_payment: creating or updating database tables 
+2026-12-05 03:38:26,659 7244 INFO test17 odoo.models: Prepare computation of account.payment.method.line.payment_provider_id 
+2026-12-05 03:38:26,843 7244 INFO test17 odoo.modules.loading: loading account_payment/data/ir_config_parameter.xml 
+2026-12-05 03:38:26,851 7244 INFO test17 odoo.modules.loading: loading account_payment/data/onboarding_data.xml 
+2026-12-05 03:38:26,867 7244 INFO test17 odoo.modules.loading: loading account_payment/security/ir.model.access.csv 
+2026-12-05 03:38:26,881 7244 INFO test17 odoo.modules.loading: loading account_payment/security/ir_rules.xml 
+2026-12-05 03:38:26,890 7244 INFO test17 odoo.modules.loading: loading account_payment/views/account_payment_menus.xml 
+2026-12-05 03:38:26,912 7244 INFO test17 odoo.modules.loading: loading account_payment/views/account_portal_templates.xml 
+2026-12-05 03:38:27,025 7244 INFO test17 odoo.modules.loading: loading account_payment/views/account_move_views.xml 
+2026-12-05 03:38:27,038 7244 INFO test17 odoo.modules.loading: loading account_payment/views/account_journal_views.xml 
+2026-12-05 03:38:27,047 7244 INFO test17 odoo.modules.loading: loading account_payment/views/account_payment_views.xml 
+2026-12-05 03:38:27,055 7244 INFO test17 odoo.modules.loading: loading account_payment/views/payment_provider_views.xml 
+2026-12-05 03:38:27,063 7244 INFO test17 odoo.modules.loading: loading account_payment/views/payment_transaction_views.xml 
+2026-12-05 03:38:27,070 7244 INFO test17 odoo.modules.loading: loading account_payment/wizards/account_payment_register_views.xml 
+2026-12-05 03:38:27,078 7244 INFO test17 odoo.modules.loading: loading account_payment/wizards/payment_link_wizard_views.xml 
+2026-12-05 03:38:27,084 7244 INFO test17 odoo.modules.loading: loading account_payment/wizards/payment_refund_wizard_views.xml 
+2026-12-05 03:38:27,090 7244 INFO test17 odoo.modules.loading: loading account_payment/wizards/res_config_settings_views.xml 
+2026-12-05 03:38:27,150 7244 INFO test17 odoo.modules.loading: Module account_payment loaded in 0.65s, 477 queries (+477 other) 
+2026-12-05 03:38:27,150 7244 INFO test17 odoo.modules.loading: Loading module account_payment_term (68/79) 
+2026-12-05 03:38:27,241 7244 INFO test17 odoo.modules.registry: module account_payment_term: creating or updating database tables 
+2026-12-05 03:38:27,288 7244 INFO test17 odoo.modules.loading: loading account_payment_term/views/account_payment_term_views.xml 
+2026-12-05 03:38:27,302 7244 INFO test17 odoo.modules.loading: Module account_payment_term: loading demo 
+2026-12-05 03:38:27,302 7244 INFO test17 odoo.modules.loading: loading account_payment_term/demo/account_payment_term_demo.xml 
+2026-12-05 03:38:27,328 7244 INFO test17 odoo.modules.loading: Module account_payment_term loaded in 0.18s, 64 queries (+64 other) 
+2026-12-05 03:38:27,328 7244 INFO test17 odoo.modules.loading: Loading module bi_view_editor (69/79) 
+2026-12-05 03:38:27,551 7244 INFO test17 odoo.modules.registry: module bi_view_editor: creating or updating database tables 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_date_diff_date_start_datetime, condition_date_diff_date_start_date) of generic.condition() have the same label: Date start. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_date_diff_date_end_datetime, condition_date_diff_date_end_date) of generic.condition() have the same label: Date end. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_char, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_float, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_integer, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_selection, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_date, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_datetime, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_number_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_string_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_string_operator_html, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_date_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_related_field_field_id, condition_simple_field_field_id) of generic.condition() have the same label: Check field. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_related_field_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_related_field_value_id, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_value, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_value_currency_id, condition_monetary_currency_field_id) of generic.condition() have the same label: Currency. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_curency_date_type, type) of generic.condition() have the same label: Type. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_curency_date_field_id, condition_monetary_field_id) of generic.condition() have the same label: Field. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:28,757 7244 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_find_search_model_name, based_on) of generic.condition() have the same label: Model. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:38:29,522 7244 INFO test17 odoo.modules.loading: loading bi_view_editor/security/res_groups.xml 
+2026-12-05 03:38:29,561 7244 INFO test17 odoo.modules.loading: loading bi_view_editor/security/ir.model.access.csv 
+2026-12-05 03:38:29,586 7244 INFO test17 odoo.modules.loading: loading bi_view_editor/security/rules.xml 
+2026-12-05 03:38:29,595 7244 INFO test17 odoo.modules.loading: loading bi_view_editor/views/bve_view.xml 
+2026-12-05 03:38:29,665 7244 INFO test17 odoo.modules.loading: Module bi_view_editor loaded in 2.34s, 2991 queries (+2991 other) 
+2026-12-05 03:38:29,665 7244 INFO test17 odoo.modules.loading: Loading module board (70/79) 
+2026-12-05 03:38:29,826 7244 INFO test17 odoo.modules.registry: module board: creating or updating database tables 
+2026-12-05 03:38:29,869 7244 INFO test17 odoo.modules.loading: loading board/security/ir.model.access.csv 
+2026-12-05 03:38:29,881 7244 INFO test17 odoo.modules.loading: loading board/views/board_views.xml 
+2026-12-05 03:38:29,912 7244 INFO test17 odoo.modules.loading: Module board loaded in 0.25s, 67 queries (+67 other) 
+2026-12-05 03:38:29,913 7244 INFO test17 odoo.modules.loading: Loading module project_account (72/79) 
+2026-12-05 03:38:30,029 7244 INFO test17 odoo.modules.registry: module project_account: creating or updating database tables 
+2026-12-05 03:38:30,070 7244 INFO test17 odoo.modules.loading: loading project_account/views/account_analytic_line_views.xml 
+2026-12-05 03:38:30,115 7244 INFO test17 odoo.modules.loading: loading project_account/views/project_project_views.xml 
+2026-12-05 03:38:30,134 7244 INFO test17 odoo.modules.loading: loading project_account/views/project_task_views.xml 
+2026-12-05 03:38:30,153 7244 INFO test17 odoo.modules.loading: loading project_account/views/project_sharing_project_task_views.xml 
+2026-12-05 03:38:30,174 7244 INFO test17 odoo.modules.loading: Module project_account loaded in 0.26s, 117 queries (+117 other) 
+2026-12-05 03:38:30,174 7244 INFO test17 odoo.modules.loading: Loading module snailmail_account (75/79) 
+2026-12-05 03:38:30,293 7244 INFO test17 odoo.modules.registry: module snailmail_account: creating or updating database tables 
+2026-12-05 03:38:30,403 7244 INFO test17 odoo.modules.loading: loading snailmail_account/views/res_config_settings_views.xml 
+2026-12-05 03:38:30,426 7244 INFO test17 odoo.modules.loading: loading snailmail_account/wizard/account_move_send_views.xml 
+2026-12-05 03:38:30,448 7244 INFO test17 odoo.modules.loading: Module snailmail_account loaded in 0.27s, 130 queries (+130 other) 
+2026-12-05 03:38:30,448 7244 INFO test17 odoo.modules.loading: Loading module spreadsheet_account (76/79) 
+2026-12-05 03:38:30,544 7244 INFO test17 odoo.modules.registry: module spreadsheet_account: creating or updating database tables 
+2026-12-05 03:38:30,616 7244 INFO test17 odoo.modules.loading: Module spreadsheet_account loaded in 0.17s, 53 queries (+53 other) 
+2026-12-05 03:38:30,616 7244 INFO test17 odoo.modules.loading: Loading module spreadsheet_dashboard_account (77/79) 
+2026-12-05 03:38:30,806 7244 INFO test17 odoo.modules.loading: loading spreadsheet_dashboard_account/data/dashboards.xml 
+2026-12-05 03:38:30,857 7244 INFO test17 odoo.modules.loading: Module spreadsheet_dashboard_account loaded in 0.24s, 27 queries (+27 other) 
+2026-12-05 03:38:30,857 7244 INFO test17 odoo.modules.loading: Loading module mis_builder (78/79) 
+2026-12-05 03:38:31,102 7244 INFO test17 odoo.modules.registry: module mis_builder: creating or updating database tables 
+2026-12-05 03:38:31,675 7244 INFO test17 odoo.modules.loading: loading mis_builder/security/res_groups.xml 
+2026-12-05 03:38:31,739 7244 INFO test17 odoo.modules.loading: loading mis_builder/wizard/mis_builder_dashboard.xml 
+2026-12-05 03:38:31,751 7244 INFO test17 odoo.modules.loading: loading mis_builder/views/mis_report.xml 
+2026-12-05 03:38:31,783 7244 INFO test17 odoo.modules.loading: loading mis_builder/views/mis_report_instance.xml 
+2026-12-05 03:38:31,829 7244 INFO test17 odoo.modules.loading: loading mis_builder/views/mis_report_style.xml 
+2026-12-05 03:38:31,846 7244 INFO test17 odoo.modules.loading: loading mis_builder/datas/ir_cron.xml 
+2026-12-05 03:38:31,858 7244 INFO test17 odoo.modules.loading: loading mis_builder/security/ir.model.access.csv 
+2026-12-05 03:38:31,903 7244 INFO test17 odoo.modules.loading: loading mis_builder/security/mis_builder_security.xml 
+2026-12-05 03:38:31,914 7244 INFO test17 odoo.modules.loading: loading mis_builder/report/mis_report_instance_qweb.xml 
+2026-12-05 03:38:31,928 7244 INFO test17 odoo.modules.loading: loading mis_builder/report/mis_report_instance_xlsx.xml 
+2026-12-05 03:38:31,984 7244 INFO test17 odoo.modules.loading: Module mis_builder loaded in 1.13s, 723 queries (+723 other) 
+2026-12-05 03:38:31,984 7244 INFO test17 odoo.modules.loading: Loading module mis_builder_budget (79/79) 
+2026-12-05 03:38:32,120 7244 INFO test17 odoo.modules.registry: module mis_builder_budget: creating or updating database tables 
+2026-12-05 03:38:32,421 7244 INFO test17 odoo.modules.loading: loading mis_builder_budget/views/mis_report_instance_period.xml 
+2026-12-05 03:38:32,433 7244 INFO test17 odoo.modules.loading: loading mis_builder_budget/views/mis_report.xml 
+2026-12-05 03:38:32,445 7244 INFO test17 odoo.modules.loading: loading mis_builder_budget/security/mis_budget_item.xml 
+2026-12-05 03:38:32,460 7244 INFO test17 odoo.modules.loading: loading mis_builder_budget/views/mis_budget_item.xml 
+2026-12-05 03:38:32,473 7244 INFO test17 odoo.modules.loading: loading mis_builder_budget/security/mis_budget.xml 
+2026-12-05 03:38:32,488 7244 INFO test17 odoo.modules.loading: loading mis_builder_budget/views/mis_budget.xml 
+2026-12-05 03:38:32,506 7244 INFO test17 odoo.modules.loading: loading mis_builder_budget/security/mis_budget_by_account_item.xml 
+2026-12-05 03:38:32,521 7244 INFO test17 odoo.modules.loading: loading mis_builder_budget/views/mis_budget_by_account_item.xml 
+2026-12-05 03:38:32,532 7244 INFO test17 odoo.modules.loading: loading mis_builder_budget/security/mis_budget_by_account.xml 
+2026-12-05 03:38:32,545 7244 INFO test17 odoo.modules.loading: loading mis_builder_budget/views/mis_budget_by_account.xml 
+2026-12-05 03:38:32,599 7244 INFO test17 odoo.modules.loading: Module mis_builder_budget loaded in 0.62s, 439 queries (+439 other) 
+2026-12-05 03:38:32,599 7244 INFO test17 odoo.modules.loading: 79 modules loaded in 27.63s, 21373 queries (+21374 extra) 
+2026-12-05 03:38:32,601 7244 INFO test17 odoo.modules.loading: loading 80 modules... 
+2026-12-05 03:38:32,601 7244 INFO test17 odoo.modules.loading: Loading module account_check_printing (65/80) 
+2026-12-05 03:38:32,737 7244 INFO test17 odoo.modules.registry: module account_check_printing: creating or updating database tables 
+2026-12-05 03:38:32,991 7244 INFO test17 odoo.modules.loading: loading account_check_printing/security/ir.model.access.csv 
+2026-12-05 03:38:33,006 7244 INFO test17 odoo.modules.loading: loading account_check_printing/data/account_check_printing_data.xml 
+2026-12-05 03:38:33,029 7244 INFO test17 odoo.modules.loading: loading account_check_printing/views/account_journal_views.xml 
+2026-12-05 03:38:33,049 7244 INFO test17 odoo.modules.loading: loading account_check_printing/views/account_move_views.xml 
+2026-12-05 03:38:33,059 7244 INFO test17 odoo.modules.loading: loading account_check_printing/views/account_payment_views.xml 
+2026-12-05 03:38:33,079 7244 INFO test17 odoo.modules.loading: loading account_check_printing/views/res_config_settings_views.xml 
+2026-12-05 03:38:33,095 7244 INFO test17 odoo.modules.loading: loading account_check_printing/views/res_partner_views.xml 
+2026-12-05 03:38:33,118 7244 INFO test17 odoo.modules.loading: loading account_check_printing/wizard/print_prenumbered_checks_views.xml 
+2026-12-05 03:38:33,162 7244 INFO test17 odoo.modules.loading: Module account_check_printing loaded in 0.56s, 345 queries (+345 other) 
+2026-12-05 03:38:33,163 7244 INFO test17 odoo.modules.loading: 80 modules loaded in 0.56s, 345 queries (+345 extra) 
+2026-12-05 03:38:34,319 7244 INFO test17 odoo.modules.loading: Modules loaded. 
+2026-12-05 03:38:34,536 7244 INFO test17 odoo.modules.registry: Registry loaded in 33.029s 
+2026-12-05 03:38:34,536 7244 INFO test17 odoo.service.server: Initiating shutdown 
+2026-12-05 03:38:34,536 7244 INFO test17 odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-05 03:38:34,537 7244 INFO test17 odoo.sql_db: ConnectionPool(used=0/count=0/max=64): Closed 1 connections  

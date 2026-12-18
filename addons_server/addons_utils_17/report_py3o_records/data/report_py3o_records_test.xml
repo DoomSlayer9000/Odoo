@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="report_py3o_records_test" model="ir.actions.report">
+        <field name="name">Prueba de informe Py3o con opciones</field>
+        <field name="type">ir.actions.report</field>
+        <field name="model">res.partner</field>
+        <field name="report_name">report_py3o_records_test</field>
+        <field name="report_type">py3o</field>
+        <field name="py3o_filetype">odt</field>
+        <field name="module">report_py3o_records</field>
+        <field name="py3o_template_fallback">templates/contactos_seleccionados.odt</field>
+        <field name="py3o_multi_in_one" eval="True" />
+    </record>
+</odoo>

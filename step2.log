@@ -1,0 +1,587 @@
+D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\module.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+2026-12-05 03:24:40,874 9560 INFO ? odoo: Odoo version 17.0 
+2026-12-05 03:24:40,877 9560 INFO ? odoo: Using configuration file at D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo.conf 
+2026-12-05 03:24:40,877 9560 INFO ? odoo: addons paths: ['D:\\ODOO\\Util para poner odoo17 funcional\\odoo17_clean\\odoo\\addons', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\.odoo_data\\addons\\17.0', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\addons', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\extra_addons', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\addons_utils_17', 'd:\\odoo\\util para poner odoo17 funcional\\odoo17_clean\\odoo\\addons'] 
+2026-12-05 03:24:40,877 9560 INFO ? odoo: database: odoo@localhost:5432 
+2026-12-05 03:24:41,094 9560 INFO ? odoo.addons.base.models.ir_actions_report: You need Wkhtmltopdf to print a pdf version of the reports. 
+2026-12-05 03:24:41,447 9560 INFO test17 odoo.modules.loading: loading 1 modules... 
+2026-12-05 03:24:41,449 9560 INFO test17 odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra) 
+2026-12-05 03:24:41,470 9560 INFO test17 odoo.modules.loading: updating modules list 
+2026-12-05 03:24:41,472 9560 INFO test17 odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a 
+2026-12-05 03:24:43,165 9560 INFO test17 odoo.addons.base.models.ir_module: ALLOW access to module.button_install on ['Documents Knowledge', 'Management System', 'Document Page', 'Document Page Approval', 'Document Management - Wiki - Procedures', 'Document Page Project', 'Quality Manual', 'Document Management - Wiki - Work Instructions', 'URL attachment', 'Management System - Action', 'Management System - Manual', 'Management System - Nonconformity', 'Management System - Review', 'Management System - Survey'] to user __system__ #1 via n/a 
+2026-12-05 03:24:43,238 9560 INFO test17 odoo.modules.loading: loading 33 modules... 
+2026-12-05 03:24:43,756 9560 WARNING test17 py.warnings: D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\part.py:2: DeprecationWarning: 'imghdr' is deprecated and slated for removal in Python 3.13
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo-bin", line 8, in <module>
+    odoo.cli.main()
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\cli\command.py", line 66, in main
+    o.run(args)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\cli\server.py", line 184, in run
+    main(args)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\cli\server.py", line 177, in main
+    rc = odoo.service.server.start(preload=preload, stop=stop)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\service\server.py", line 1429, in start
+    rc = server.run(preload, stop)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\service\server.py", line 596, in run
+    rc = preload_registries(preload)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\service\server.py", line 1329, in preload_registries
+    registry = Registry.new(dbname, update_module=update_module)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\tools\func.py", line 87, in locked
+    return func(inst, *args, **kwargs)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\registry.py", line 110, in new
+    odoo.modules.load_modules(registry, force_demo, status, update_module)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\loading.py", line 478, in load_modules
+    processed_modules += load_marked_modules(env, graph,
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\loading.py", line 366, in load_marked_modules
+    loaded, processed = load_module_graph(
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\loading.py", line 187, in load_module_graph
+    load_openerp_module(package.name)
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\odoo\modules\module.py", line 395, in load_openerp_module
+    __import__(qualname)
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\__init__.py", line 4, in <module>
+    from . import models
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\models\__init__.py", line 7, in <module>
+    from . import models
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\models\models.py", line 9, in <module>
+    from odoo.addons.mail.tools.alias_error import AliasError
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\tools\__init__.py", line 7, in <module>
+    from . import mail_validation
+  File "d:\odoo\util para poner odoo17 funcional\odoo17_clean\addons\mail\tools\mail_validation.py", line 12, in <module>
+    from flanker.addresslib import address
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\addresslib\address.py", line 56, in <module>
+    from flanker.mime.message.headers.encodedword import mime_to_unicode
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\__init__.py", line 62, in <module>
+    from flanker.mime.message.errors import DecodingError, EncodingError, MimeError
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\__init__.py", line 1, in <module>
+    from flanker.mime.message.scanner import ContentType
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\scanner.py", line 10, in <module>
+    from flanker.mime.message.part import MimePart, Stream
+  File "D:\ODOO\Util para poner odoo17 funcional\odoo17_clean\venv\Lib\site-packages\flanker\mime\message\part.py", line 2, in <module>
+    import imghdr
+ 
+2026-12-05 03:24:44,146 9560 INFO test17 odoo.modules.loading: 33 modules loaded in 0.91s, 0 queries (+0 extra) 
+2026-12-05 03:24:44,149 9560 INFO test17 odoo.modules.loading: loading 60 modules... 
+2026-12-05 03:24:44,150 9560 INFO test17 odoo.modules.loading: Loading module document_knowledge (2/60) 
+2026-12-05 03:24:44,251 9560 INFO test17 odoo.modules.registry: module document_knowledge: creating or updating database tables 
+2026-12-05 03:24:44,321 9560 INFO test17 odoo.modules.loading: loading document_knowledge/data/ir_module_category.xml 
+2026-12-05 03:24:44,328 9560 INFO test17 odoo.modules.loading: loading document_knowledge/security/document_knowledge_security.xml 
+2026-12-05 03:24:44,384 9560 INFO test17 odoo.modules.loading: loading document_knowledge/data/res_users.xml 
+2026-12-05 03:24:44,416 9560 INFO test17 odoo.modules.loading: loading document_knowledge/views/document_knowledge.xml 
+2026-12-05 03:24:44,453 9560 INFO test17 odoo.modules.loading: loading document_knowledge/views/res_config.xml 
+2026-12-05 03:24:44,475 9560 INFO test17 odoo.modules.loading: Module document_knowledge: loading demo 
+2026-12-05 03:24:44,475 9560 INFO test17 odoo.modules.loading: loading document_knowledge/demo/document_knowledge.xml 
+2026-12-05 03:24:44,511 9560 INFO test17 odoo.modules.loading: Module document_knowledge loaded in 0.36s, 277 queries (+277 other) 
+2026-12-05 03:24:44,511 9560 INFO test17 odoo.modules.loading: Loading module mgmtsystem (4/60) 
+2026-12-05 03:24:44,557 9560 INFO test17 odoo.modules.registry: module mgmtsystem: creating or updating database tables 
+2026-12-05 03:24:44,638 9560 INFO test17 odoo.modules.loading: loading mgmtsystem/security/mgmtsystem_security.xml 
+2026-12-05 03:24:44,744 9560 INFO test17 odoo.modules.loading: loading mgmtsystem/security/ir.model.access.csv 
+2026-12-05 03:24:44,757 9560 INFO test17 odoo.modules.loading: loading mgmtsystem/views/menus.xml 
+2026-12-05 03:24:44,786 9560 INFO test17 odoo.modules.loading: loading mgmtsystem/views/mgmtsystem_system.xml 
+2026-12-05 03:24:44,805 9560 INFO test17 odoo.modules.loading: loading mgmtsystem/views/res_config.xml 
+2026-12-05 03:24:44,845 9560 INFO test17 odoo.modules.loading: Module mgmtsystem loaded in 0.33s, 316 queries (+316 other) 
+2026-12-05 03:24:44,845 9560 INFO test17 odoo.modules.loading: Loading module uom (5/60) 
+2026-12-05 03:24:44,884 9560 INFO test17 odoo.modules.registry: module uom: creating or updating database tables 
+2026-12-05 03:24:44,987 9560 INFO test17 odoo.modules.loading: loading uom/data/uom_data.xml 
+2026-12-05 03:24:45,056 9560 INFO test17 odoo.modules.loading: loading uom/security/uom_security.xml 
+2026-12-05 03:24:45,075 9560 INFO test17 odoo.modules.loading: loading uom/security/ir.model.access.csv 
+2026-12-05 03:24:45,088 9560 INFO test17 odoo.modules.loading: loading uom/views/uom_uom_views.xml 
+2026-12-05 03:24:45,132 9560 INFO test17 odoo.modules.loading: Module uom loaded in 0.29s, 280 queries (+280 other) 
+2026-12-05 03:24:45,133 9560 INFO test17 odoo.modules.loading: Loading module resource (16/60) 
+2026-12-05 03:24:45,204 9560 INFO test17 odoo.modules.registry: module resource: creating or updating database tables 
+2026-12-05 03:24:45,399 9560 INFO test17 odoo.modules.loading: loading resource/data/resource_data.xml 
+2026-12-05 03:24:45,426 9560 INFO test17 odoo.modules.loading: loading resource/security/ir.model.access.csv 
+2026-12-05 03:24:45,439 9560 INFO test17 odoo.modules.loading: loading resource/security/resource_security.xml 
+2026-12-05 03:24:45,463 9560 INFO test17 odoo.modules.loading: loading resource/views/resource_resource_views.xml 
+2026-12-05 03:24:45,484 9560 INFO test17 odoo.modules.loading: loading resource/views/resource_calendar_leaves_views.xml 
+2026-12-05 03:24:45,514 9560 INFO test17 odoo.modules.loading: loading resource/views/resource_calendar_attendance_views.xml 
+2026-12-05 03:24:45,523 9560 INFO test17 odoo.modules.loading: loading resource/views/resource_calendar_views.xml 
+2026-12-05 03:24:45,540 9560 INFO test17 odoo.modules.loading: loading resource/views/menuitems.xml 
+2026-12-05 03:24:45,558 9560 INFO test17 odoo.modules.loading: Module resource: loading demo 
+2026-12-05 03:24:45,558 9560 INFO test17 odoo.modules.loading: loading resource/data/resource_demo.xml 
+2026-12-05 03:24:45,599 9560 INFO test17 odoo.modules.loading: Module resource loaded in 0.47s, 425 queries (+425 other) 
+2026-12-05 03:24:45,600 9560 INFO test17 odoo.modules.loading: Loading module analytic (23/60) 
+2026-12-05 03:24:45,658 9560 INFO test17 odoo.modules.registry: module analytic: creating or updating database tables 
+2026-12-05 03:24:45,899 9560 INFO test17 odoo.modules.loading: loading analytic/security/analytic_security.xml 
+2026-12-05 03:24:45,936 9560 INFO test17 odoo.modules.loading: loading analytic/security/ir.model.access.csv 
+2026-12-05 03:24:45,957 9560 INFO test17 odoo.modules.loading: loading analytic/views/analytic_line_views.xml 
+2026-12-05 03:24:45,992 9560 INFO test17 odoo.modules.loading: loading analytic/views/analytic_account_views.xml 
+2026-12-05 03:24:46,020 9560 INFO test17 odoo.modules.loading: loading analytic/views/analytic_plan_views.xml 
+2026-12-05 03:24:46,037 9560 INFO test17 odoo.modules.loading: loading analytic/views/analytic_distribution_model_views.xml 
+2026-12-05 03:24:46,048 9560 INFO test17 odoo.modules.loading: loading analytic/data/analytic_data.xml 
+2026-12-05 03:24:46,104 9560 INFO test17 odoo.modules.loading: Module analytic: loading demo 
+2026-12-05 03:24:46,104 9560 INFO test17 odoo.modules.loading: loading analytic/data/analytic_account_demo.xml 
+2026-12-05 03:24:46,511 9560 INFO test17 odoo.modules.loading: Module analytic loaded in 0.91s, 642 queries (+642 other) 
+2026-12-05 03:24:46,511 9560 INFO test17 odoo.modules.loading: Loading module document_page (27/60) 
+2026-12-05 03:24:46,574 9560 INFO test17 odoo.modules.registry: module document_page: creating or updating database tables 
+2026-12-05 03:24:46,749 9560 INFO test17 odoo.modules.loading: loading document_page/security/document_page_security.xml 
+2026-12-05 03:24:46,871 9560 INFO test17 odoo.modules.loading: loading document_page/security/ir.model.access.csv 
+2026-12-05 03:24:46,888 9560 INFO test17 odoo.modules.loading: loading document_page/wizard/document_page_create_menu.xml 
+2026-12-05 03:24:46,898 9560 INFO test17 odoo.modules.loading: loading document_page/wizard/document_page_show_diff.xml 
+2026-12-05 03:24:46,907 9560 INFO test17 odoo.modules.loading: loading document_page/views/document_page.xml 
+2026-12-05 03:24:46,938 9560 INFO test17 odoo.modules.loading: loading document_page/views/document_page_category.xml 
+2026-12-05 03:24:46,960 9560 INFO test17 odoo.modules.loading: loading document_page/views/document_page_history.xml 
+2026-12-05 03:24:46,979 9560 INFO test17 odoo.modules.loading: loading document_page/views/report_document_page.xml 
+2026-12-05 03:24:46,990 9560 INFO test17 odoo.modules.loading: Module document_page: loading demo 
+2026-12-05 03:24:46,990 9560 INFO test17 odoo.modules.loading: loading document_page/demo/document_page.xml 
+2026-12-05 03:24:47,074 9560 INFO test17 odoo.modules.loading: Module document_page loaded in 0.56s, 503 queries (+503 other) 
+2026-12-05 03:24:47,074 9560 INFO test17 odoo.modules.loading: Loading module document_url (28/60) 
+2026-12-05 03:24:47,125 9560 INFO test17 odoo.modules.registry: module document_url: creating or updating database tables 
+2026-12-05 03:24:47,179 9560 INFO test17 odoo.modules.loading: loading document_url/security/ir.model.access.csv 
+2026-12-05 03:24:47,192 9560 INFO test17 odoo.modules.loading: loading document_url/view/document_url_view.xml 
+2026-12-05 03:24:47,213 9560 INFO test17 odoo.modules.loading: Module document_url loaded in 0.14s, 75 queries (+75 other) 
+2026-12-05 03:24:47,213 9560 INFO test17 odoo.modules.loading: Loading module gamification (29/60) 
+2026-12-05 03:24:47,339 9560 INFO test17 odoo.modules.registry: module gamification: creating or updating database tables 
+2026-12-05 03:24:47,448 9560 INFO test17 odoo.models: Prepare computation of res.users.karma 
+2026-12-05 03:24:47,813 9560 INFO test17 odoo.modules.loading: loading gamification/wizard/update_goal.xml 
+2026-12-05 03:24:47,826 9560 INFO test17 odoo.modules.loading: loading gamification/wizard/grant_badge.xml 
+2026-12-05 03:24:47,834 9560 INFO test17 odoo.modules.loading: loading gamification/views/res_users_views.xml 
+2026-12-05 03:24:47,851 9560 INFO test17 odoo.modules.loading: loading gamification/views/gamification_karma_rank_views.xml 
+2026-12-05 03:24:47,864 9560 INFO test17 odoo.modules.loading: loading gamification/views/gamification_karma_tracking_views.xml 
+2026-12-05 03:24:47,879 9560 INFO test17 odoo.modules.loading: loading gamification/views/gamification_badge_views.xml 
+2026-12-05 03:24:47,901 9560 INFO test17 odoo.modules.loading: loading gamification/views/gamification_badge_user_views.xml 
+2026-12-05 03:24:47,907 9560 INFO test17 odoo.modules.loading: loading gamification/views/gamification_goal_views.xml 
+2026-12-05 03:24:47,930 9560 INFO test17 odoo.modules.loading: loading gamification/views/gamification_goal_definition_views.xml 
+2026-12-05 03:24:47,945 9560 INFO test17 odoo.modules.loading: loading gamification/views/gamification_challenge_views.xml 
+2026-12-05 03:24:47,971 9560 INFO test17 odoo.modules.loading: loading gamification/views/gamification_challenge_line_views.xml 
+2026-12-05 03:24:47,976 9560 INFO test17 odoo.modules.loading: loading gamification/views/gamification_menus.xml 
+2026-12-05 03:24:48,003 9560 INFO test17 odoo.modules.loading: loading gamification/security/gamification_security.xml 
+2026-12-05 03:24:48,020 9560 INFO test17 odoo.modules.loading: loading gamification/security/ir.model.access.csv 
+2026-12-05 03:24:48,052 9560 INFO test17 odoo.modules.loading: loading gamification/data/ir_cron_data.xml 
+2026-12-05 03:24:48,068 9560 INFO test17 odoo.modules.loading: loading gamification/data/mail_template_data.xml 
+2026-12-05 03:24:48,086 9560 INFO test17 odoo.modules.loading: loading gamification/data/gamification_badge_data.xml 
+2026-12-05 03:24:48,143 9560 INFO test17 odoo.modules.loading: loading gamification/data/gamification_challenge_data.xml 
+2026-12-05 03:24:48,185 9560 INFO test17 odoo.modules.loading: loading gamification/data/gamification_karma_rank_data.xml 
+2026-12-05 03:24:48,237 9560 INFO test17 odoo.modules.loading: Module gamification: loading demo 
+2026-12-05 03:24:48,237 9560 INFO test17 odoo.modules.loading: loading gamification/data/gamification_karma_rank_demo.xml 
+2026-12-05 03:24:48,247 9560 INFO test17 odoo.modules.loading: loading gamification/data/gamification_karma_tracking_demo.xml 
+2026-12-05 03:24:48,616 9560 INFO test17 odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [12676] 
+2026-12-05 03:24:48,616 9560 INFO test17 odoo.models.unlink: User #1 deleted gamification.karma.tracking records with IDs: [2] 
+2026-12-05 03:24:48,657 9560 INFO test17 odoo.modules.loading: Module gamification loaded in 1.44s, 1107 queries (+1107 other) 
+2026-12-05 03:24:48,657 9560 INFO test17 odoo.modules.loading: Loading module mgmtsystem_action (34/60) 
+2026-12-05 03:24:48,725 9560 INFO test17 odoo.modules.registry: module mgmtsystem_action: creating or updating database tables 
+2026-12-05 03:24:48,876 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_action/data/mgmtsystem_action_stage.xml 
+2026-12-05 03:24:48,887 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_action/data/automated_reminder.xml 
+2026-12-05 03:24:48,895 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_action/data/email_template.xml 
+2026-12-05 03:24:48,903 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_action/security/ir.model.access.csv 
+2026-12-05 03:24:48,925 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_action/security/mgmtsystem_action_security.xml 
+2026-12-05 03:24:48,931 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_action/data/action_sequence.xml 
+2026-12-05 03:24:48,939 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_action/views/mgmtsystem_action.xml 
+2026-12-05 03:24:48,963 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_action/views/mgmtsystem_action_stage.xml 
+2026-12-05 03:24:48,973 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_action/views/mgmtsystem_action_tag.xml 
+2026-12-05 03:24:48,985 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_action/reports/mgmtsystem_action_report.xml 
+2026-12-05 03:24:48,995 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_action/views/menus.xml 
+2026-12-05 03:24:49,020 9560 INFO test17 odoo.modules.loading: Module mgmtsystem_action: loading demo 
+2026-12-05 03:24:49,020 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_action/demo/mgmtsystem_action.xml 
+2026-12-05 03:24:49,064 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:24:49,064 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 3 and Message-Id '<916371044974068.1796441089.049777269363403-openerp-1-mgmtsystem.action@DESKTOP-NE7SS40>' from 'info@yourcompany.com' to (redacted) 'o****ot@example.com' successfully sent 
+2026-12-05 03:24:49,072 9560 INFO test17 odoo.models.unlink: User #1 deleted mail.mail records with IDs: [3] 
+2026-12-05 03:24:49,092 9560 INFO test17 odoo.models.unlink: User #1 deleted mail.message records with IDs: [70] 
+2026-12-05 03:24:49,092 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:24:49,117 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:24:49,119 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 4 and Message-Id '<696300971866411.1796441089.108954906463623-openerp-2-mgmtsystem.action@DESKTOP-NE7SS40>' from 'info@yourcompany.com' to (redacted) 'o****ot@example.com' successfully sent 
+2026-12-05 03:24:49,123 9560 INFO test17 odoo.models.unlink: User #1 deleted mail.mail records with IDs: [4] 
+2026-12-05 03:24:49,129 9560 INFO test17 odoo.models.unlink: User #1 deleted mail.message records with IDs: [72] 
+2026-12-05 03:24:49,129 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:24:49,154 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:24:49,154 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 5 and Message-Id '<807793050676217.1796441089.146049499511719-openerp-3-mgmtsystem.action@DESKTOP-NE7SS40>' from 'info@yourcompany.com' to (redacted) 'o****ot@example.com' successfully sent 
+2026-12-05 03:24:49,159 9560 INFO test17 odoo.models.unlink: User #1 deleted mail.mail records with IDs: [5] 
+2026-12-05 03:24:49,165 9560 INFO test17 odoo.models.unlink: User #1 deleted mail.message records with IDs: [74] 
+2026-12-05 03:24:49,165 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:24:49,189 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:24:49,189 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 6 and Message-Id '<601937051648218.1796441089.181155681610107-openerp-4-mgmtsystem.action@DESKTOP-NE7SS40>' from 'info@yourcompany.com' to (redacted) 'o****ot@example.com' successfully sent 
+2026-12-05 03:24:49,193 9560 INFO test17 odoo.models.unlink: User #1 deleted mail.mail records with IDs: [6] 
+2026-12-05 03:24:49,199 9560 INFO test17 odoo.models.unlink: User #1 deleted mail.message records with IDs: [76] 
+2026-12-05 03:24:49,199 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:24:49,220 9560 INFO test17 odoo.modules.loading: Module mgmtsystem_action loaded in 0.56s, 512 queries (+512 other) 
+2026-12-05 03:24:49,220 9560 INFO test17 odoo.modules.loading: Loading module rating (37/60) 
+2026-12-05 03:24:49,308 9560 INFO test17 odoo.modules.registry: module rating: creating or updating database tables 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_date_diff_date_start_datetime, condition_date_diff_date_start_date) of generic.condition() have the same label: Date start. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_date_diff_date_end_datetime, condition_date_diff_date_end_date) of generic.condition() have the same label: Date end. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_char, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_float, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_integer, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_selection, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_date, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_datetime, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_number_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_string_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_string_operator_html, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_date_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_related_field_field_id, condition_simple_field_field_id) of generic.condition() have the same label: Check field. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_related_field_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_related_field_value_id, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_value, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_value_currency_id, condition_monetary_currency_field_id) of generic.condition() have the same label: Currency. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_curency_date_type, type) of generic.condition() have the same label: Type. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_curency_date_field_id, condition_monetary_field_id) of generic.condition() have the same label: Field. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,392 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_find_search_model_name, based_on) of generic.condition() have the same label: Model. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:49,525 9560 INFO test17 odoo.modules.loading: loading rating/views/rating_rating_views.xml 
+2026-12-05 03:24:49,580 9560 INFO test17 odoo.modules.loading: loading rating/views/rating_templates.xml 
+2026-12-05 03:24:49,588 9560 INFO test17 odoo.modules.loading: loading rating/views/mail_message_views.xml 
+2026-12-05 03:24:49,594 9560 INFO test17 odoo.modules.loading: loading rating/security/ir.model.access.csv 
+2026-12-05 03:24:49,626 9560 INFO test17 odoo.modules.loading: Module rating loaded in 0.41s, 391 queries (+391 other) 
+2026-12-05 03:24:49,626 9560 INFO test17 odoo.modules.loading: Loading module document_page_approval (41/60) 
+2026-12-05 03:24:49,689 9560 INFO test17 odoo.modules.registry: module document_page_approval: creating or updating database tables 
+2026-12-05 03:24:49,697 9560 INFO test17 odoo.models: Prepare computation of document.page.approved_uid 
+2026-12-05 03:24:49,697 9560 INFO test17 odoo.models: Prepare computation of document.page.approved_date 
+2026-12-05 03:24:49,774 9560 INFO test17 odoo.modules.loading: loading document_page_approval/data/email_template.xml 
+2026-12-05 03:24:49,780 9560 INFO test17 odoo.modules.loading: loading document_page_approval/views/document_page_approval.xml 
+2026-12-05 03:24:49,828 9560 INFO test17 odoo.modules.loading: loading document_page_approval/security/document_page_security.xml 
+2026-12-05 03:24:49,899 9560 INFO test17 odoo.addons.document_page_approval.hooks: Setting history to approved. 
+2026-12-05 03:24:49,911 9560 INFO test17 odoo.modules.loading: Module document_page_approval loaded in 0.28s, 251 queries (+251 other) 
+2026-12-05 03:24:49,911 9560 INFO test17 odoo.modules.loading: Loading module document_page_procedure (42/60) 
+2026-12-05 03:24:49,961 9560 INFO test17 odoo.modules.loading: loading document_page_procedure/data/document_page_procedure.xml 
+2026-12-05 03:24:49,995 9560 INFO test17 odoo.modules.loading: loading document_page_procedure/views/document_page_procedure.xml 
+2026-12-05 03:24:50,010 9560 INFO test17 odoo.modules.loading: Module document_page_procedure: loading demo 
+2026-12-05 03:24:50,010 9560 INFO test17 odoo.modules.loading: loading document_page_procedure/demo/document_page_procedure.xml 
+2026-12-05 03:24:50,064 9560 INFO test17 odoo.modules.loading: Module document_page_procedure loaded in 0.15s, 106 queries (+106 other) 
+2026-12-05 03:24:50,064 9560 INFO test17 odoo.modules.loading: Loading module document_page_quality_manual (43/60) 
+2026-12-05 03:24:50,114 9560 INFO test17 odoo.modules.loading: loading document_page_quality_manual/data/document_page.xml 
+2026-12-05 03:24:50,156 9560 INFO test17 odoo.modules.loading: Module document_page_quality_manual loaded in 0.09s, 28 queries (+28 other) 
+2026-12-05 03:24:50,156 9560 INFO test17 odoo.modules.loading: Loading module document_page_work_instruction (44/60) 
+2026-12-05 03:24:50,211 9560 INFO test17 odoo.modules.loading: loading document_page_work_instruction/data/document_page.xml 
+2026-12-05 03:24:50,292 9560 INFO test17 odoo.modules.loading: loading document_page_work_instruction/views/document_page_work_instructions.xml 
+2026-12-05 03:24:50,320 9560 INFO test17 odoo.modules.loading: Module document_page_work_instruction loaded in 0.16s, 60 queries (+60 other) 
+2026-12-05 03:24:50,320 9560 INFO test17 odoo.modules.loading: Loading module mgmtsystem_manual (45/60) 
+2026-12-05 03:24:50,365 9560 INFO test17 odoo.modules.registry: module mgmtsystem_manual: creating or updating database tables 
+2026-12-05 03:24:50,407 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_manual/data/mgmtsystem_manual.xml 
+2026-12-05 03:24:50,426 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_manual/views/mgmtsystem_manual.xml 
+2026-12-05 03:24:50,441 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_manual/views/document_page.xml 
+2026-12-05 03:24:50,459 9560 INFO test17 odoo.modules.loading: Module mgmtsystem_manual loaded in 0.14s, 98 queries (+98 other) 
+2026-12-05 03:24:50,459 9560 INFO test17 odoo.modules.loading: Loading module portal (47/60) 
+2026-12-05 03:24:50,526 9560 INFO test17 odoo.modules.registry: module portal: creating or updating database tables 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_date_diff_date_start_datetime, condition_date_diff_date_start_date) of generic.condition() have the same label: Date start. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_date_diff_date_end_datetime, condition_date_diff_date_end_date) of generic.condition() have the same label: Date end. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_char, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_float, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_integer, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_selection, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_date, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_datetime, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_number_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_string_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_string_operator_html, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_date_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_related_field_field_id, condition_simple_field_field_id) of generic.condition() have the same label: Check field. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_related_field_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_related_field_value_id, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_value, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_value_currency_id, condition_monetary_currency_field_id) of generic.condition() have the same label: Currency. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_curency_date_type, type) of generic.condition() have the same label: Type. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_curency_date_field_id, condition_monetary_field_id) of generic.condition() have the same label: Field. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,650 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_find_search_model_name, based_on) of generic.condition() have the same label: Model. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:50,796 9560 INFO test17 odoo.modules.loading: loading portal/security/ir.model.access.csv 
+2026-12-05 03:24:50,810 9560 INFO test17 odoo.modules.loading: loading portal/data/mail_template_data.xml 
+2026-12-05 03:24:50,817 9560 INFO test17 odoo.modules.loading: loading portal/data/mail_templates.xml 
+2026-12-05 03:24:50,824 9560 INFO test17 odoo.modules.loading: loading portal/views/mail_templates_public.xml 
+2026-12-05 03:24:50,831 9560 INFO test17 odoo.modules.loading: loading portal/views/portal_templates.xml 
+2026-12-05 03:24:50,921 9560 INFO test17 odoo.modules.loading: loading portal/views/res_config_settings_views.xml 
+2026-12-05 03:24:50,935 9560 INFO test17 odoo.modules.loading: loading portal/wizard/portal_share_views.xml 
+2026-12-05 03:24:50,945 9560 INFO test17 odoo.modules.loading: loading portal/wizard/portal_wizard_views.xml 
+2026-12-05 03:24:50,982 9560 INFO test17 odoo.modules.loading: Module portal loaded in 0.52s, 530 queries (+530 other) 
+2026-12-05 03:24:50,982 9560 INFO test17 odoo.modules.loading: Loading module survey (50/60) 
+2026-12-05 03:24:51,151 9560 INFO test17 odoo.modules.registry: module survey: creating or updating database tables 
+2026-12-05 03:24:51,248 9560 INFO test17 odoo.models: Prepare computation of gamification.badge.survey_id 
+2026-12-05 03:24:51,582 9560 INFO test17 odoo.modules.loading: loading survey/report/survey_templates.xml 
+2026-12-05 03:24:51,597 9560 INFO test17 odoo.modules.loading: loading survey/report/survey_reports.xml 
+2026-12-05 03:24:51,607 9560 INFO test17 odoo.modules.loading: loading survey/data/mail_message_subtype_data.xml 
+2026-12-05 03:24:51,613 9560 INFO test17 odoo.modules.loading: loading survey/data/mail_template_data.xml 
+2026-12-05 03:24:51,624 9560 INFO test17 odoo.modules.loading: loading survey/security/survey_security.xml 
+2026-12-05 03:24:51,832 9560 INFO test17 odoo.modules.loading: loading survey/security/ir.model.access.csv 
+2026-12-05 03:24:51,859 9560 INFO test17 odoo.modules.loading: loading survey/views/survey_menus.xml 
+2026-12-05 03:24:51,875 9560 INFO test17 odoo.modules.loading: loading survey/views/survey_survey_views.xml 
+2026-12-05 03:24:51,923 9560 INFO test17 odoo.modules.loading: loading survey/views/survey_user_views.xml 
+2026-12-05 03:24:51,959 9560 INFO test17 odoo.modules.loading: loading survey/views/survey_question_views.xml 
+2026-12-05 03:24:52,005 9560 INFO test17 odoo.modules.loading: loading survey/views/survey_templates.xml 
+2026-12-05 03:24:52,070 9560 INFO test17 odoo.modules.loading: loading survey/views/survey_templates_management.xml 
+2026-12-05 03:24:52,096 9560 INFO test17 odoo.modules.loading: loading survey/views/survey_templates_print.xml 
+2026-12-05 03:24:52,107 9560 INFO test17 odoo.modules.loading: loading survey/views/survey_templates_statistics.xml 
+2026-12-05 03:24:52,148 9560 INFO test17 odoo.modules.loading: loading survey/views/survey_templates_user_input_session.xml 
+2026-12-05 03:24:52,170 9560 INFO test17 odoo.modules.loading: loading survey/views/gamification_badge_views.xml 
+2026-12-05 03:24:52,174 9560 INFO test17 odoo.modules.loading: loading survey/wizard/survey_invite_views.xml 
+2026-12-05 03:24:52,182 9560 INFO test17 odoo.modules.loading: loading survey/views/res_partner_views.xml 
+2026-12-05 03:24:52,197 9560 INFO test17 odoo.modules.loading: Module survey: loading demo 
+2026-12-05 03:24:52,198 9560 INFO test17 odoo.modules.loading: loading survey/data/gamification_badge_demo.xml 
+2026-12-05 03:24:52,216 9560 INFO test17 odoo.modules.loading: loading survey/data/res_users_demo.xml 
+2026-12-05 03:24:52,254 9560 INFO test17 odoo.modules.loading: loading survey/data/survey_demo_feedback.xml 
+2026-12-05 03:24:52,341 9560 INFO test17 odoo.modules.loading: loading survey/data/survey_demo_feedback_user_input.xml 
+2026-12-05 03:24:52,387 9560 INFO test17 odoo.modules.loading: loading survey/data/survey_demo_feedback_user_input_line.xml 
+2026-12-05 03:24:52,450 9560 INFO test17 odoo.modules.loading: loading survey/data/survey_demo_certification.xml 
+2026-12-05 03:24:52,570 9560 INFO test17 odoo.modules.loading: loading survey/data/survey_demo_certification_user_input.xml 
+2026-12-05 03:24:52,609 9560 INFO test17 odoo.modules.loading: loading survey/data/survey_demo_certification_user_input_line.xml 
+2026-12-05 03:24:52,736 9560 INFO test17 odoo.modules.loading: loading survey/data/survey_demo_quiz.xml 
+2026-12-05 03:24:53,048 9560 INFO test17 odoo.modules.loading: loading survey/data/survey_demo_quiz_user_input.xml 
+2026-12-05 03:24:53,101 9560 INFO test17 odoo.modules.loading: loading survey/data/survey_demo_quiz_user_input_line.xml 
+2026-12-05 03:24:53,243 9560 INFO test17 odoo.modules.loading: loading survey/data/survey_demo_conditional.xml 
+2026-12-05 03:24:53,595 9560 INFO test17 odoo.modules.loading: Module survey loaded in 2.61s, 3216 queries (+3216 other) 
+2026-12-05 03:24:53,595 9560 INFO test17 odoo.modules.loading: Loading module auth_totp_portal (51/60) 
+2026-12-05 03:24:53,652 9560 INFO test17 odoo.modules.registry: module auth_totp_portal: creating or updating database tables 
+2026-12-05 03:24:53,685 9560 INFO test17 odoo.modules.loading: loading auth_totp_portal/security/security.xml 
+2026-12-05 03:24:53,701 9560 INFO test17 odoo.modules.loading: loading auth_totp_portal/views/templates.xml 
+2026-12-05 03:24:53,723 9560 INFO test17 odoo.modules.loading: Module auth_totp_portal loaded in 0.13s, 66 queries (+66 other) 
+2026-12-05 03:24:53,724 9560 INFO test17 odoo.modules.loading: Loading module digest (52/60) 
+2026-12-05 03:24:53,794 9560 INFO test17 odoo.modules.registry: module digest: creating or updating database tables 
+2026-12-05 03:24:53,939 9560 INFO test17 odoo.modules.loading: loading digest/security/ir.model.access.csv 
+2026-12-05 03:24:54,014 9560 INFO test17 odoo.modules.loading: loading digest/data/digest_data.xml 
+2026-12-05 03:24:54,033 9560 INFO test17 odoo.modules.loading: loading digest/data/digest_tips_data.xml 
+2026-12-05 03:24:54,052 9560 INFO test17 odoo.modules.loading: loading digest/data/ir_cron_data.xml 
+2026-12-05 03:24:54,062 9560 INFO test17 odoo.modules.loading: loading digest/data/res_config_settings_data.xml 
+2026-12-05 03:24:54,068 9560 INFO test17 odoo.modules.loading: loading digest/views/digest_views.xml 
+2026-12-05 03:24:54,105 9560 INFO test17 odoo.modules.loading: loading digest/views/digest_templates.xml 
+2026-12-05 03:24:54,110 9560 INFO test17 odoo.modules.loading: loading digest/views/res_config_settings_views.xml 
+2026-12-05 03:24:54,152 9560 INFO test17 odoo.modules.loading: Module digest loaded in 0.43s, 296 queries (+296 other) 
+2026-12-05 03:24:54,152 9560 INFO test17 odoo.modules.loading: Loading module mgmtsystem_nonconformity (53/60) 
+2026-12-05 03:24:54,233 9560 INFO test17 odoo.modules.registry: module mgmtsystem_nonconformity: creating or updating database tables 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_date_diff_date_start_datetime, condition_date_diff_date_start_date) of generic.condition() have the same label: Date start. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_date_diff_date_end_datetime, condition_date_diff_date_end_date) of generic.condition() have the same label: Date end. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_char, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_float, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_integer, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_selection, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_date, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_value_datetime, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_number_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_string_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_string_operator_html, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_simple_field_date_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_related_field_field_id, condition_simple_field_field_id) of generic.condition() have the same label: Check field. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_related_field_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_related_field_value_id, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_operator, condition_simple_field_selection_operator) of generic.condition() have the same label: Operator. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_value, condition_simple_field_value_boolean) of generic.condition() have the same label: Value. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_value_currency_id, condition_monetary_currency_field_id) of generic.condition() have the same label: Currency. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_curency_date_type, type) of generic.condition() have the same label: Type. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_monetary_curency_date_field_id, condition_monetary_field_id) of generic.condition() have the same label: Field. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,379 9560 WARNING test17 odoo.addons.base.models.ir_model: Two fields (condition_find_search_model_name, based_on) of generic.condition() have the same label: Model. [Modules: generic_condition and generic_condition] 
+2026-12-05 03:24:54,632 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_nonconformity/security/ir.model.access.csv 
+2026-12-05 03:24:54,654 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_nonconformity/security/mgmtsystem_nonconformity_security.xml 
+2026-12-05 03:24:54,662 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_nonconformity/views/mgmtsystem_nonconformity.xml 
+2026-12-05 03:24:54,697 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_nonconformity/views/mgmtsystem_origin.xml 
+2026-12-05 03:24:54,715 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_nonconformity/views/mgmtsystem_cause.xml 
+2026-12-05 03:24:54,735 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_nonconformity/views/mgmtsystem_severity.xml 
+2026-12-05 03:24:54,749 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_nonconformity/views/mgmtsystem_action.xml 
+2026-12-05 03:24:54,757 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_nonconformity/views/mgmtsystem_nonconformity_stage.xml 
+2026-12-05 03:24:54,772 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_nonconformity/data/sequence.xml 
+2026-12-05 03:24:54,778 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_nonconformity/data/mgmtsystem_nonconformity_severity.xml 
+2026-12-05 03:24:54,785 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_nonconformity/data/mgmtsystem_nonconformity_origin.xml 
+2026-12-05 03:24:54,800 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_nonconformity/data/mgmtsystem_nonconformity_cause.xml 
+2026-12-05 03:24:54,821 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_nonconformity/data/mgmtsystem_nonconformity_stage.xml 
+2026-12-05 03:24:54,833 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_nonconformity/data/mail_message_subtype.xml 
+2026-12-05 03:24:54,840 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_nonconformity/reports/mgmtsystem_nonconformity_report.xml 
+2026-12-05 03:24:54,854 9560 INFO test17 odoo.modules.loading: Module mgmtsystem_nonconformity: loading demo 
+2026-12-05 03:24:54,855 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_nonconformity/demo/mgmtsystem_nonconformity_origin.xml 
+2026-12-05 03:24:54,859 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_nonconformity/demo/mgmtsystem_nonconformity_cause.xml 
+2026-12-05 03:24:54,862 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_nonconformity/demo/mgmtsystem_nonconformity.xml 
+2026-12-05 03:24:54,925 9560 INFO test17 odoo.modules.loading: Module mgmtsystem_nonconformity loaded in 0.77s, 813 queries (+813 other) 
+2026-12-05 03:24:54,925 9560 INFO test17 odoo.modules.loading: Loading module mgmtsystem_survey (54/60) 
+2026-12-05 03:24:54,993 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_survey/views/survey_survey.xml 
+2026-12-05 03:24:55,024 9560 INFO test17 odoo.modules.loading: Module mgmtsystem_survey loaded in 0.10s, 35 queries (+35 other) 
+2026-12-05 03:24:55,025 9560 INFO test17 odoo.modules.loading: Loading module portal_rating (55/60) 
+2026-12-05 03:24:55,103 9560 INFO test17 odoo.modules.registry: module portal_rating: creating or updating database tables 
+2026-12-05 03:24:55,168 9560 INFO test17 odoo.modules.loading: loading portal_rating/views/rating_rating_views.xml 
+2026-12-05 03:24:55,178 9560 INFO test17 odoo.modules.loading: loading portal_rating/views/portal_templates.xml 
+2026-12-05 03:24:55,185 9560 INFO test17 odoo.modules.loading: loading portal_rating/views/rating_templates.xml 
+2026-12-05 03:24:55,204 9560 INFO test17 odoo.modules.loading: Module portal_rating loaded in 0.18s, 104 queries (+104 other) 
+2026-12-05 03:24:55,204 9560 INFO test17 odoo.modules.loading: Loading module mgmtsystem_review (56/60) 
+2026-12-05 03:24:55,269 9560 INFO test17 odoo.modules.registry: module mgmtsystem_review: creating or updating database tables 
+2026-12-05 03:24:55,393 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_review/security/ir.model.access.csv 
+2026-12-05 03:24:55,406 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_review/security/mgmtsystem_review_security.xml 
+2026-12-05 03:24:55,416 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_review/data/ir_sequence.xml 
+2026-12-05 03:24:55,422 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_review/views/mgmtsystem_review.xml 
+2026-12-05 03:24:55,457 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_review/views/res_users.xml 
+2026-12-05 03:24:55,463 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_review/report/review.xml 
+2026-12-05 03:24:55,469 9560 INFO test17 odoo.modules.loading: loading mgmtsystem_review/report/report.xml 
+2026-12-05 03:24:55,497 9560 INFO test17 odoo.modules.loading: Module mgmtsystem_review loaded in 0.29s, 222 queries (+222 other) 
+2026-12-05 03:24:55,497 9560 INFO test17 odoo.modules.loading: Loading module project (57/60) 
+2026-12-05 03:24:55,759 9560 INFO test17 odoo.modules.registry: module project: creating or updating database tables 
+2026-12-05 03:24:56,486 9560 INFO test17 odoo.modules.loading: loading project/security/project_security.xml 
+2026-12-05 03:24:56,893 9560 INFO test17 odoo.modules.loading: loading project/security/ir.model.access.csv 
+2026-12-05 03:24:56,944 9560 INFO test17 odoo.modules.loading: loading project/security/ir.model.access.xml 
+2026-12-05 03:24:56,950 9560 INFO test17 odoo.modules.loading: loading project/data/digest_data.xml 
+2026-12-05 03:24:56,962 9560 INFO test17 odoo.modules.loading: loading project/report/project_task_burndown_chart_report_views.xml 
+2026-12-05 03:24:56,977 9560 INFO test17 odoo.modules.loading: loading project/views/account_analytic_account_views.xml 
+2026-12-05 03:24:56,987 9560 INFO test17 odoo.modules.loading: loading project/views/digest_digest_views.xml 
+2026-12-05 03:24:56,996 9560 INFO test17 odoo.modules.loading: loading project/views/rating_rating_views.xml 
+2026-12-05 03:24:57,075 9560 INFO test17 odoo.modules.loading: loading project/views/project_update_views.xml 
+2026-12-05 03:24:57,099 9560 INFO test17 odoo.modules.loading: loading project/views/project_update_templates.xml 
+2026-12-05 03:24:57,109 9560 INFO test17 odoo.modules.loading: loading project/views/project_project_stage_views.xml 
+2026-12-05 03:24:57,144 9560 INFO test17 odoo.modules.loading: loading project/wizard/project_share_wizard_views.xml 
+2026-12-05 03:24:57,160 9560 INFO test17 odoo.modules.loading: loading project/views/project_collaborator_views.xml 
+2026-12-05 03:24:57,174 9560 INFO test17 odoo.modules.loading: loading project/views/project_task_type_views.xml 
+2026-12-05 03:24:57,215 9560 INFO test17 odoo.modules.loading: loading project/views/project_project_views.xml 
+2026-12-05 03:24:57,369 9560 INFO test17 odoo.modules.loading: loading project/views/project_task_views.xml 
+2026-12-05 03:24:57,616 9560 INFO test17 odoo.modules.loading: loading project/views/project_tags_views.xml 
+2026-12-05 03:24:57,635 9560 INFO test17 odoo.modules.loading: loading project/views/project_milestone_views.xml 
+2026-12-05 03:24:57,647 9560 INFO test17 odoo.modules.loading: loading project/views/res_partner_views.xml 
+2026-12-05 03:24:57,663 9560 INFO test17 odoo.modules.loading: loading project/views/res_config_settings_views.xml 
+2026-12-05 03:24:57,685 9560 INFO test17 odoo.modules.loading: loading project/views/mail_activity_plan_views.xml 
+2026-12-05 03:24:57,707 9560 INFO test17 odoo.modules.loading: loading project/views/mail_activity_type_views.xml 
+2026-12-05 03:24:57,713 9560 INFO test17 odoo.modules.loading: loading project/views/project_sharing_project_task_views.xml 
+2026-12-05 03:24:57,774 9560 INFO test17 odoo.modules.loading: loading project/views/project_portal_project_project_templates.xml 
+2026-12-05 03:24:57,797 9560 INFO test17 odoo.modules.loading: loading project/views/project_portal_project_task_templates.xml 
+2026-12-05 03:24:57,847 9560 INFO test17 odoo.modules.loading: loading project/views/project_task_templates.xml 
+2026-12-05 03:24:57,853 9560 INFO test17 odoo.modules.loading: loading project/views/project_sharing_project_task_templates.xml 
+2026-12-05 03:24:57,865 9560 INFO test17 odoo.modules.loading: loading project/report/project_report_views.xml 
+2026-12-05 03:24:57,887 9560 INFO test17 odoo.modules.loading: loading project/data/ir_cron_data.xml 
+2026-12-05 03:24:57,897 9560 INFO test17 odoo.modules.loading: loading project/data/mail_message_subtype_data.xml 
+2026-12-05 03:24:57,947 9560 INFO test17 odoo.modules.loading: loading project/data/mail_template_data.xml 
+2026-12-05 03:24:57,962 9560 INFO test17 odoo.modules.loading: loading project/data/project_data.xml 
+2026-12-05 03:24:57,973 9560 INFO test17 odoo.modules.loading: loading project/wizard/project_task_type_delete_views.xml 
+2026-12-05 03:24:57,988 9560 INFO test17 odoo.modules.loading: loading project/wizard/project_project_stage_delete_views.xml 
+2026-12-05 03:24:57,999 9560 INFO test17 odoo.modules.loading: loading project/views/project_menus.xml 
+2026-12-05 03:24:58,078 9560 INFO test17 odoo.modules.loading: Module project: loading demo 
+2026-12-05 03:24:58,078 9560 INFO test17 odoo.modules.loading: loading project/data/mail_template_demo.xml 
+2026-12-05 03:24:58,084 9560 INFO test17 odoo.modules.loading: loading project/data/project_demo.xml 
+2026-12-05 03:24:58,419 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:24:58,420 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 7 and Message-Id '<718611110468432.1796441098.327210187911987-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:24:58,437 9560 INFO test17 odoo.models.unlink: User #1 deleted mail.mail records with IDs: [7] 
+2026-12-05 03:24:58,437 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:24:58,657 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:24:58,657 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 8 and Message-Id '<783465938501118.1796441098.622281074523926-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'm*********23@example.com' successfully sent 
+2026-12-05 03:24:58,659 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:24:58,814 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:24:58,815 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 9 and Message-Id '<006701712544212.1796441098.706750154495239-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:24:58,815 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:24:58,923 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:24:58,923 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 10 and Message-Id '<591636756256955.1796441098.896037340164185-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:24:58,925 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:24:58,970 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:24:58,970 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 11 and Message-Id '<246653784556764.1796441098.942800998687744-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:24:59,123 9560 INFO test17 odoo.models.unlink: User #1 deleted mail.mail records with IDs: [11] 
+2026-12-05 03:24:59,123 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:24:59,195 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:24:59,195 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 12 and Message-Id '<856944237955808.1796441099.162317037582397-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:24:59,196 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:24:59,243 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:24:59,244 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 13 and Message-Id '<461525013472652.1796441099.218975543975830-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:24:59,275 9560 INFO test17 odoo.models.unlink: User #1 deleted mail.mail records with IDs: [13] 
+2026-12-05 03:24:59,275 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:24:59,343 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:24:59,347 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 14 and Message-Id '<321806468516760.1796441099.316401243209839-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:24:59,348 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:24:59,413 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:24:59,413 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 15 and Message-Id '<213815184913630.1796441099.386597871780396-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'm*********23@example.com' successfully sent 
+2026-12-05 03:24:59,416 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:24:59,483 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:24:59,483 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 16 and Message-Id '<054678920098235.1796441099.459866523742676-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'm*********23@example.com' successfully sent 
+2026-12-05 03:24:59,483 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:24:59,519 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:24:59,519 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 17 and Message-Id '<896388865630907.1796441099.497563362121582-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'm*********23@example.com' successfully sent 
+2026-12-05 03:24:59,593 9560 INFO test17 odoo.models.unlink: User #1 deleted mail.mail records with IDs: [17] 
+2026-12-05 03:24:59,593 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:24:59,660 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:24:59,661 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 18 and Message-Id '<051955500787924.1796441099.633673906326294-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:24:59,663 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:24:59,718 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:24:59,719 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 19 and Message-Id '<634367126737963.1796441099.692986011505127-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:24:59,720 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:24:59,775 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:24:59,776 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 20 and Message-Id '<328998649122916.1796441099.749195575714111-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:24:59,777 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:00,012 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:00,012 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 21 and Message-Id '<426611582137800.1796441099.983106851577759-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:25:00,013 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:00,090 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:00,091 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 22 and Message-Id '<565601484678348.1796441100.068472385406494-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:25:00,093 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:00,119 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:00,120 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 23 and Message-Id '<022912047263720.1796441100.093168497085571-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'm*********23@example.com' successfully sent 
+2026-12-05 03:25:00,121 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:00,188 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:00,188 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 24 and Message-Id '<858672829843507.1796441100.164191484451294-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:25:00,190 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:00,256 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:00,257 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 25 and Message-Id '<828141541953429.1796441100.232747316360474-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:25:00,258 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:00,282 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:00,282 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 26 and Message-Id '<511917062783775.1796441100.259085655212402-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'm*********23@example.com' successfully sent 
+2026-12-05 03:25:00,284 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:00,365 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:00,367 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 27 and Message-Id '<483559584691731.1796441100.339790582656860-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:25:00,368 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:00,425 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:00,427 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 28 and Message-Id '<174494532544566.1796441100.401649236679077-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'm*********23@example.com' successfully sent 
+2026-12-05 03:25:00,428 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:00,521 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:00,521 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 29 and Message-Id '<357413420808429.1796441100.497283935546875-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:25:00,522 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:00,548 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:00,549 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 30 and Message-Id '<203526739529966.1796441100.523046970367432-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'm*********23@example.com' successfully sent 
+2026-12-05 03:25:00,550 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:00,618 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:00,618 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 31 and Message-Id '<704797851028076.1796441100.595123529434204-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:25:00,618 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:00,645 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:00,645 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 32 and Message-Id '<720963419432523.1796441100.622180700302124-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'm*********23@example.com' successfully sent 
+2026-12-05 03:25:00,645 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:00,713 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:00,713 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 33 and Message-Id '<082901316352508.1796441100.685332059860229-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:25:00,715 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:00,741 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:00,742 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 34 and Message-Id '<755737501950015.1796441100.716938495635986-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'm*********23@example.com' successfully sent 
+2026-12-05 03:25:00,743 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:00,825 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:00,825 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 35 and Message-Id '<258693010391902.1796441100.797793626785278-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:25:00,826 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:00,877 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:00,879 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 36 and Message-Id '<894131009324211.1796441100.853500366210938-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'm*********23@example.com' successfully sent 
+2026-12-05 03:25:00,880 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:00,937 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:00,938 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 37 and Message-Id '<659911007219785.1796441100.909389257431030-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:25:00,939 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:01,014 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:01,014 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 38 and Message-Id '<416008505287154.1796441100.986815452575684-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:25:01,015 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:01,069 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:01,069 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 39 and Message-Id '<248663565601480.1796441101.043143749237061-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:25:01,069 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:01,123 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:01,124 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 40 and Message-Id '<374738843468411.1796441101.096382141113281-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'm*********23@example.com' successfully sent 
+2026-12-05 03:25:01,125 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:01,173 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:01,173 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 41 and Message-Id '<935374475358100.1796441101.150250434875488-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:25:01,177 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:01,228 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:01,228 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 42 and Message-Id '<189041998495915.1796441101.205176353454590-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'a****@yourcompany.example.com' successfully sent 
+2026-12-05 03:25:01,228 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:01,278 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:01,278 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 43 and Message-Id '<613120926796931.1796441101.255582809448242-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'm*********23@example.com' successfully sent 
+2026-12-05 03:25:01,280 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:01,327 9560 INFO test17 odoo.tests: skip sending email in test mode 
+2026-12-05 03:25:01,327 9560 INFO test17 odoo.addons.mail.models.mail_mail: Mail with ID 44 and Message-Id '<516283519603816.1796441101.304740190505981-openerp-message-notify@DESKTOP-NE7SS40>' from 'odoobot@example.com' to (redacted) 'm*********23@example.com' successfully sent 
+2026-12-05 03:25:01,328 9560 INFO test17 odoo.addons.mail.models.mail_mail: Sent batch 1 emails via mail server ID #False 
+2026-12-05 03:25:02,237 9560 INFO test17 odoo.modules.loading: Module project loaded in 6.74s, 5715 queries (+5716 other) 
+2026-12-05 03:25:02,237 9560 INFO test17 odoo.modules.loading: Loading module document_page_project (58/60) 
+2026-12-05 03:25:02,337 9560 INFO test17 odoo.modules.registry: module document_page_project: creating or updating database tables 
+2026-12-05 03:25:02,408 9560 INFO test17 odoo.modules.loading: loading document_page_project/views/document_page_views.xml 
+2026-12-05 03:25:02,436 9560 INFO test17 odoo.modules.loading: loading document_page_project/views/project_project_views.xml 
+2026-12-05 03:25:02,471 9560 INFO test17 odoo.modules.loading: Module document_page_project loaded in 0.23s, 105 queries (+105 other) 
+2026-12-05 03:25:02,472 9560 INFO test17 odoo.modules.loading: Loading module project_sms (59/60) 
+2026-12-05 03:25:02,574 9560 INFO test17 odoo.modules.registry: module project_sms: creating or updating database tables 
+2026-12-05 03:25:02,667 9560 INFO test17 odoo.modules.loading: loading project_sms/views/project_stage_views.xml 
+2026-12-05 03:25:02,692 9560 INFO test17 odoo.modules.loading: loading project_sms/views/project_task_type_views.xml 
+2026-12-05 03:25:02,720 9560 INFO test17 odoo.modules.loading: loading project_sms/views/project_project_views.xml 
+2026-12-05 03:25:02,727 9560 INFO test17 odoo.modules.loading: loading project_sms/views/project_task_views.xml 
+2026-12-05 03:25:02,733 9560 INFO test17 odoo.modules.loading: loading project_sms/security/ir.model.access.csv 
+2026-12-05 03:25:02,746 9560 INFO test17 odoo.modules.loading: loading project_sms/security/project_sms_security.xml 
+2026-12-05 03:25:02,771 9560 INFO test17 odoo.modules.loading: Module project_sms loaded in 0.30s, 193 queries (+193 other) 
+2026-12-05 03:25:02,771 9560 INFO test17 odoo.modules.loading: Loading module project_todo (60/60) 
+2026-12-05 03:25:02,879 9560 INFO test17 odoo.modules.registry: module project_todo: creating or updating database tables 
+2026-12-05 03:25:02,975 9560 INFO test17 odoo.modules.loading: loading project_todo/security/ir.model.access.csv 
+2026-12-05 03:25:02,996 9560 INFO test17 odoo.modules.loading: loading project_todo/security/project_todo_security.xml 
+2026-12-05 03:25:03,047 9560 INFO test17 odoo.modules.loading: loading project_todo/data/mail_activity_type_data.xml 
+2026-12-05 03:25:03,058 9560 INFO test17 odoo.modules.loading: loading project_todo/data/todo_template.xml 
+2026-12-05 03:25:03,066 9560 INFO test17 odoo.modules.loading: loading project_todo/views/project_task_views.xml 
+2026-12-05 03:25:03,125 9560 INFO test17 odoo.modules.loading: loading project_todo/views/project_todo_menus.xml 
+2026-12-05 03:25:03,141 9560 INFO test17 odoo.modules.loading: loading project_todo/wizard/mail_activity_todo_create.xml 
+2026-12-05 03:25:03,171 9560 INFO test17 odoo.modules.loading: Module project_todo loaded in 0.40s, 262 queries (+262 other) 
+2026-12-05 03:25:03,171 9560 INFO test17 odoo.modules.loading: 60 modules loaded in 19.02s, 16628 queries (+16629 extra) 
+2026-12-05 03:25:03,890 9560 INFO test17 odoo.modules.loading: Modules loaded. 
+2026-12-05 03:25:03,894 9560 INFO test17 odoo.modules.registry: Registry loaded in 22.498s 
+2026-12-05 03:25:03,894 9560 INFO test17 odoo.service.server: Initiating shutdown 
+2026-12-05 03:25:03,894 9560 INFO test17 odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-05 03:25:03,894 9560 INFO test17 odoo.sql_db: ConnectionPool(used=0/count=0/max=64): Closed 1 connections  

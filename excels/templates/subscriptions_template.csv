@@ -1,0 +1,2 @@
+External ID,Name,Customer/External ID,Start Date,Next Invoice Date,Recurrence,Subscription Template,Lines/Product,Lines/Description,Lines/Quantity,Lines/Price Unit
+ext.sub.001,Contrato Soporte 2025 - Empresa Ejemplo,ext.partner.0001,2025-01-06,2025-02-06,Monthly,Basic Monthly,Servicio de Soporte Anual,Soporte y suscripción mensual,1,100.00
